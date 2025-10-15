@@ -1,0 +1,83 @@
+{
+    "default": true,
+    "MD001": {
+        "level_increment": 1
+    },
+    "MD002": {
+        "level": 1
+    },
+    "MD003": {
+        "style": "atx"
+    },
+    "MD004": {
+        "style": "dash"
+    },
+    "MD005": true,
+    "MD006": true,
+    "MD007": {
+        "indent": 4
+    },
+    "MD009": {
+        "br_spaces": 2
+    },
+    "MD010": {
+        "code_blocks": false
+    },
+    "MD012": {
+        "maximum": 1
+    },
+    "MD013": {
+        "line_length": 700,
+        "code_blocks": false,
+        "tables": false
+    },
+    "MD014": true,
+    "MD019": true,
+    "MD022": true,
+    "MD023": true,
+    "MD024": {
+        "siblings_only": true
+    },
+    "MD025": true,
+    "MD026": {
+        "punctuation": ".,;:!"
+    },
+    "MD027": true,
+    "MD028": true,
+    "MD029": {
+        "style": "ordered"
+    },
+    "MD030": {
+        "ul_single": 1,
+        "ol_single": 1,
+        "ul_multi": 1,
+        "ol_multi": 1
+    },
+    "MD031": true,
+    "MD032": true,
+    "MD033": {
+        "allowed_elements": [
+            "img",
+            "cite"
+        ]
+    },
+    "MD034": true,
+    "MD036": false,
+    "MD037": true,
+    "MD038": true,
+    "MD039": true,
+    "MD040": true,
+    "MD041": {
+        "level": 1,
+        "front_matter_title": ""
+    },
+    "MD042": true,
+    "MD043": true,
+    "MD044": true,
+    "MD045": false,
+    "MD046": true,
+    "MD047": true,
+    "MD048": {
+        "style": "backtick"
+    }
+}

@@ -1,0 +1,70 @@
+variables:
+  PANDOC_COMMAND: "pandoc --pdf-engine=xelatex -V geometry:a4paper -V geometry:margin=1in --template eisvogel.latex --toc --toc-depth=2 --top-level-division=chapter -s "
+  FILES: "title.md emptyline.txt intro.md emptyline.txt -o soft-arch-2025.pdf"
+default:
+  tags: 
+    - k8s-etu
+  image: 
+    name: registry.etu-k8s.lan/docker-hub/danteev/texlive
+
+stages:
+  - test
+  - build
+  - deploy
+
+cspell_duplicates:
+  image: registry.etu-k8s.lan/docker-hub/leberre/java11gccpython
+  stage: test
+  script:
+    - python3 find_duplicates.py cspell.json
+  rules:
+    - when: always
+
+orthographe:
+  image: registry.etu-k8s.lan/docker-hub/mvochoa/cspell-checker
+  stage: test
+  script: 
+    - cspell --config cspell.json -e forgehowto.md *.md
+  rules:
+    - if: '($CI_JOB_NAME == "orthographe")'
+      when: on_success
+  
+linter:
+  image: registry.etu-k8s.lan/docker-hub/tmknom/markdownlint
+  stage: test
+  before_script:
+    - 'if [ -z "$LINTER_DEST" ]; then export LINTER_DEST="file1.md file2.md"; fi'
+  script:
+    - echo "$LINTER_DEST"
+    - markdownlint -c .markdownlint.json $LINTER_DEST
+  rules:
+    - when: always
+
+livrable:
+  stage: build
+  script: 
+    - $PANDOC_COMMAND -V documentdate:"$(date "+%A %d %B %Y %R")" $FILES
+  artifacts:
+    paths:
+      - soft-arch-2025.pdf
+  except:
+    - main
+
+verification:
+  stage: build
+  script: 
+    - $PANDOC_COMMAND -V documentdate:"$(date "+%A %d %B %Y %R")" $FILES
+  only:
+    - main
+  except:
+    - merge_requests
+
+mrlivrable:
+  stage: deploy
+  script: 
+    - $PANDOC_COMMAND -V documentdate:"$(date "+%A %d %B %Y %R")" $FILES
+  artifacts:
+    paths:
+      - soft-arch-2025.pdf
+  only:
+    - merge_requests
