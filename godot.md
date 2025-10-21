@@ -5,7 +5,7 @@
 > the current issues, ideally the road map, are available to anybody
 > interested (so the project is hosted on a platform such as github or gitlab). 
 
-Nathan Fastyn, Whitney Wable, Laura Yapo, Thomas Dubleumortier 
+*Nathan Fastyn, Whitney Wable, Laura Yapo, Thomas Dubleumortier *
 
 ## Context
 
