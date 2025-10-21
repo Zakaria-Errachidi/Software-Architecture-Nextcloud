@@ -5,7 +5,7 @@
 > the current issues, ideally the road map, are available to anybody
 > interested (so the project is hosted on a platform such as github or gitlab). 
 
-*Noah HENOCH - Tom Ouvry - Enzo Courcel - Dubart Anthony*
+*Noah HENOCH - Tom OUVRY - Enzo COURCEL - Anthony DUBART*
 
 ## Context
 
