@@ -1,4 +1,4 @@
-# LibreOffice
+# LibreOffice 
 
 > This work assumes that the open source software is also
 > openly developed, which means that the software under development,
@@ -6,6 +6,8 @@
 > interested (so the project is hosted on a platform such as github or gitlab). 
 
 *Noah HENOCH - Tom OUVRY - Enzo COURCEL - Anthony DUBART*
+
+[LibreOffice source](https://github.com/LibreOffice/core/tree/master)
 
 ## Context
 
