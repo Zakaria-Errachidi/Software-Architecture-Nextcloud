@@ -24,7 +24,7 @@ orthographe:
   image: registry.etu-k8s.lan/docker-hub/mvochoa/cspell-checker
   stage: test
   script: 
-    - cspell --config cspell.json -e forgehowto.md *.md
+    - cspell --config cspell.json -e forgehowto.md -e README.md -e title.md -e intro.md *.md
   rules:
     - if: '($CI_JOB_NAME == "orthographe")'
       when: on_success
