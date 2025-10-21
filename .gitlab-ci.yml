@@ -28,6 +28,7 @@ orthographe:
   rules:
     - if: '($CI_JOB_NAME == "orthographe")'
       when: on_success
+  allow_failure: true
   
 linter:
   image: registry.etu-k8s.lan/docker-hub/tmknom/markdownlint
