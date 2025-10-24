@@ -5,6 +5,7 @@
 *Berrah Yacine*
 *Oulamara Amayas*
 
+[GIMP] (https://gitlab.gnome.org/GNOME/gimp)
 ## Context
 
 + - C'est un logiciel libre de retouche, de composition et de création d’images numériques.
@@ -15,8 +16,8 @@
   - Voici l'interface graphique : GTK (GIMP Toolkit)
   - Voici les plateformes supportées : Windows, macOS, Linux
   [source1](https://www.gimp.org/docs/python/index.html)[source2](https://fr.wikipedia.org/wiki/GDK)[source3](https://www.gimp.org/downloads)
-+ Malheureusement pas renseigné
-+ GIMP a été largement adopté par des professionnels et des créateurs indépendants. Par exemple, Carl Hermansen, un designer et    gestionnaire  d’entreprise, partagé comment GIMP lui a permis de créer du matériel graphique pour des marques, des publicités sur les  réseaux sociaux, des logos, des bannières, des sites web, des vêtements, des planches de skate, des albums photo, des plans d’étage, des affiches d’événements, des cartes de visite, des portfolios, des coupons, des panneaux “ouvert/fermé”, et bien plus encore. Il souligne que GIMP lui a permis de rester créatif tout en équilibrant son travail en entreprise, et qu’il a pu transformer ses intérêts artistiques en un revenu, un pas qu’il n’aurait probablement pas franchi s’il avait dû acheter un Mac et la suite Adobe complète. Il attribue également à GIMP l’ouverture du monde du logiciel libre pour lui, malgré l’absence de formation en informatique ou en programmation. Il a même animé des tutoriels de base sur GIMP pour ses amis, dont un agent immobilier cherchant à améliorer sa présence sur les réseaux sociaux, un coordinateur d’événements pour Engineers Without Borders, et un responsable de magasin de détail qui l’utilise quotidiennement pour mettre à jour les informations et les cartes de produits. [source](https://opensource.com/article/17/6/gimp-10-ways)
++ pas renseigné
++ GIMP a été largement adopté par des professionnels et des créateurs indépendants. Par exemple, Carl Hermansen, un designer et    gestionnaire  d’entreprise, partagé comment GIMP lui a permis de créer du matériel graphique pour des marques, des publicités sur les  réseaux sociaux, des logos, des bannières, des sites web, des vêtements, des planches de skate, des albums photo, des plans d’étage, des affiches d’événements, des cartes de visite, des portfolios, des coupons, des panneaux “ouvert/fermé”, et bien plus encore. Il souligne que GIMP lui a permis de rester créatif tout en équilibrant son travail en entreprise, et qu’il a pu transformer ses intérêts artistiques en un revenu, un pas qu’il n’aurait probablement pas franchi s’il avait dû acheter un MacBook et la suite Adobe complète. Il attribue également à GIMP l’ouverture du monde du logiciel libre pour lui, malgré l’absence de formation en informatique ou en programmation. Il a même animé des tutoriels de base sur GIMP pour ses amis, dont un agent immobilier cherchant à améliorer sa présence sur les réseaux sociaux, un coordinateur d’événements pour Engineers Without Borders, et un responsable de magasin de détail qui l’utilise quotidiennement pour mettre à jour les informations et les cartes de produits. [source](https://opensource.com/article/17/6/gimp-10-ways)
 
 
 ## Stakeholders
