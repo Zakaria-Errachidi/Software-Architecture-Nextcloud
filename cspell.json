@@ -5,8 +5,14 @@
         "openhub",
         "gitlab",
         "Office",
-        "Godot"
+        "Godot",
+        "Odoo",
+        "odoo",
+        "Werkzeug",
+        "Cardon",
+        "Clément",
+        "Danquigny",
+        "Torok"
     ],
     "flagWords": []
 }
-
