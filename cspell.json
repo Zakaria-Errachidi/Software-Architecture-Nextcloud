@@ -2,15 +2,15 @@
     "version": "0.1",
     "language": "en",
     "words": [
-        "openhub",
-        "gitlab",
-        "Office",
-        "Godot",
         "HENOCH",
         "OUVRY",
         "Enzo",
         "COURCEL",
-        "DUBART"
+        "DUBART",
+        "openhub",
+        "gitlab",
+        "Office",
+        "Godot"
     ],
     "flagWords": []
 }
