@@ -1,9 +1,9 @@
 # GIMP(GNU Image Manipulation Program)
 
-*Er Rabhi Ilies*
-*Ouzani Mohamed*
-*Berrah Yacine*
-*Oulamara Amayas*
+- *Er Rabhi Ilies*
+- *Ouzani Mohamed*
+- *Berrah Yacine*
+- *Oulamara Amayas*
 
 [GIMP](https://gitlab.gnome.org/GNOME/gimp)
 ## Context
