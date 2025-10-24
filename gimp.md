@@ -22,10 +22,34 @@
 
 ## Stakeholders
 
-+ Who initiated the project?
-+ Who are the main current contributors?
-+ Who are the main users?
-+ How is organized the community? (forums, mailing list, web site, etc)
++ **Qui a initié le projet ?**  
+  Le projet a été initié en **1995** par **Spencer Kimball** et **Peter Mattis**, deux étudiants de l’**Université de Californie à Berkeley**.  
+  Ils ont créé GIMP comme une alternative libre et open source aux logiciels de retouche d’images commerciaux tels qu’Adobe Photoshop.  
+  Le projet est ensuite devenu partie du **projet GNU**, et est officiellement connu sous le nom de **GNU Image Manipulation Program**.
+
++ **Qui sont les principaux contributeurs actuels ?**  
+  Les principaux contributeurs sont des développeurs bénévoles et membres de l’**équipe de développement GIMP**, ainsi que des membres de la **Fondation GNOME** et du **projet GNU** qui soutiennent l’infrastructure et la gouvernance.  
+  Contributeurs notables de longue date :  
+  - **Michael Natterer (mitch)** — Développeur principal et mainteneur.  
+  - **Jehan Pagès** — Développeur principal et coordinateur du projet.  
+  - **Øyvind Kolås** — Développeur de la bibliothèque **GEGL**, utilisée comme moteur de traitement d’images de GIMP.  
+
++ **Qui sont les principaux utilisateurs ?**  
+  Les principaux utilisateurs sont :  
+  - **Graphistes et artistes numériques** utilisant GIMP pour la retouche photo et la création artistique.  
+  - **Photographes** pour la retouche et la correction des couleurs.  
+  - **Concepteurs web** pour créer des icônes et des graphismes pour sites web.  
+  - **Enseignants et étudiants** qui utilisent GIMP comme outil gratuit d’apprentissage.  
+  - **Passionnés de logiciels libres** soutenant l’écosystème open source.  
+
++ **Comment la communauté est-elle organisée ? (forums, listes de diffusion, site web, etc)**  
+  La communauté GIMP est mondiale et ouverte, organisée via plusieurs plateformes en ligne :  
+  - **Site officiel :** [https://www.gimp.org/](https://www.gimp.org/) — pour les téléchargements, la documentation et les actualités.  
+  - **Plateforme de développement (GitLab) :** [https://gitlab.gnome.org/GNOME/gimp](https://gitlab.gnome.org/GNOME/gimp) — héberge le code source, le suivi des problèmes et les *merge requests*.  
+  - **Listes de diffusion :** pour les développeurs, les utilisateurs et les contributeurs à la documentation.  
+  - **IRC / Chat :** canaux `#gimp` et `#gimp-dev` sur **Libera.Chat** pour les discussions en temps réel.  
+  - **Forums et réseaux sociaux :** GIMP Chat, Reddit, Mastodon et Twitter pour partager des créations, des retours et de l’aide.  
+  La communauté travaille de manière collaborative et transparente, et accueille les contributions de tous à travers le monde 
 
 ## Evolution of the project
 
