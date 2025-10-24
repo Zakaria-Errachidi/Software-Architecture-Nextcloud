@@ -5,7 +5,7 @@
 *Berrah Yacine*
 *Oulamara Amayas*
 
-[GIMP] (https://gitlab.gnome.org/GNOME/gimp)
+[GIMP](https://gitlab.gnome.org/GNOME/gimp)
 ## Context
 
 + - C'est un logiciel libre de retouche, de composition et de création d’images numériques.
