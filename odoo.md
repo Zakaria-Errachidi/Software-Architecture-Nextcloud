@@ -3,7 +3,7 @@
 > This work assumes that the open source software is also
 > openly developed, which means that the software under development,
 > the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab). 
+> interested (so the project is hosted on a platform such as github or gitlab).
 
 **Cardon Clément - Danquigny Mathis - Torok Dylan**
 
@@ -16,10 +16,10 @@
   It helps companies manage sales, accounting, inventory, manufacturing, human resources, and more.
 
 - **Main technologies used:**  
-  - Backend: Python  
-  - Web framework: Odoo Framework (based on Werkzeug)  
-  - Frontend: JavaScript (OWL framework), XML, QWeb templates  
-  - Database: PostgreSQL  
+    - Backend: Python  
+    - Web framework: Odoo Framework (based on Werkzeug)  
+    - Frontend: JavaScript (OWL framework), XML, QWeb templates  
+    - Database: PostgreSQL  
 
 - **Approximate number of users:**  
   Odoo claims more than 15 million users worldwide (source: [odoo.com](https://www.odoo.com)).
@@ -31,17 +31,17 @@
 
 ## Stakeholders
 
-+ Who initiated the project?
-+ Who are the main current contributors?
-+ Who are the main users?
-+ How is organized the community? (forums, mailing list, web site, etc)
+- Who initiated the project?
+- Who are the main current contributors?
+- Who are the main users?
+- How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
-+ Project timeline (with key dates)
-+ Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-+ Main technical changes over time
-+ Main functional changes over time
+- Project timeline (with key dates)
+- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+- Main technical changes over time
+- Main functional changes over time
 
 ## Development process
 
