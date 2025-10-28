@@ -1,17 +1,35 @@
-# Software name
+# Mattermost
 
 > This work assumes that the open source software is also
 > openly developed, which means that the software under development,
 > the current issues, ideally the road map, are available to anybody
 > interested (so the project is hosted on a platform such as github or gitlab).
 
-*name of the students working on that analysis.*
+Analysis provided by :
+- LEPETZ Thimothée
+- LEVRAULT Léa
+- ADJADA Obine
+- JOAO Ethan
 
 ## Context
 
 - What is the purpose of the software?
 - What are the main technologies used?
 - Approximate number of users (if possible)
+
+    - Mattermost is used by over 800 organizations all around the world.
+    Amidst those organizations, some are well renowned, such as
+    [NASA](https://www.nasa.gov/),[Samsoung](https://www.samsung.com/),
+    [Bosch](https://www.bosch.fr/) or even the
+    [U.S. Air Force](https://www.airforce.com/).
+    - Unfortunately, no precise number of users is available on the net, since
+    each organization using Mattermost is not particularly willing to
+    communicate the number of employees regularly using Mattermost.
+    Furthermore, some organizations may use Mattermost internally without
+    informing the company responsible for the software's development and
+    its commercial use.
+    - Sources : [Mattermost's official website](https://mattermost.com/customers/)
+
 - Success story: one particularly successful use of the software
 
 ## Stakeholders
