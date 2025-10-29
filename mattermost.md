@@ -11,6 +11,15 @@
 
 - What is the purpose of the software?
 - What are the main technologies used?
+
+    - Backend: Written in Go, providing high performance and concurrent processing
+    - Frontend: React-based web application and mobile apps
+    - Database: PostgreSQL for primary data storage
+    - Search: Elasticsearch (optional) for advanced search capabilities
+    - File Storage: Local filesystem or cloud storage (S3, MinIO) for media and attachments
+    - Caching: Built-in support for Redis for enhanced performance
+    - Source : [Mattermost Documentation website](https://docs.mattermost.com/deployment-guide/server/server-deployment-planning.html)
+
 - Approximate number of users (if possible)
 - Success story: one particularly successful use of the software
 
