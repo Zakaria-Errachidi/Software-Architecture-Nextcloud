@@ -1,11 +1,9 @@
-<file name=0 path=/Users/errabhii/Documents/uartois/GP/software-architecture/gimp.md># GIMP(GNU Image Manipulation Program)
+[GIMP](https://gitlab.gnome.org/GNOME/gimp)
 
 - *Er Rabhi Ilies*
 - *Ouzani Mohamed*
 - *Berrah Yacine*
 - *Oulamara Amayas*
-
-[GIMP](https://gitlab.gnome.org/GNOME/gimp)
 
 ## Context
 
