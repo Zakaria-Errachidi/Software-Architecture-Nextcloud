@@ -1,6 +1,6 @@
 {
     "version": "0.1",
-    "language": "fr",
+    "language": "fr,en",
     "dictionaries": ["fr", "en"],
     "words": [
         "HENOCH",
