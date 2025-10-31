@@ -60,15 +60,6 @@ Il attribue également à GIMP l’ouverture du monde du logiciel libre pour lui
 - Main technical changes over time
 - Main functional changes over time
 
-## Software name
-
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
-
-*name of the students working on that analysis.*
-
 ## Development process
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
