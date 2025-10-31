@@ -1,6 +1,7 @@
 {
     "version": "0.1",
-    "language": "en",
+    "language": "ft",
+    "dictionaries": ["fr", "en"],
     "words": [
         "HENOCH",
         "OUVRY",
