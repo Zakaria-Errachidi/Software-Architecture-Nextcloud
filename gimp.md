@@ -1,4 +1,5 @@
 # GIMP (GNU Image Manipulation Program)
+
 [GIMP](https://gitlab.gnome.org/GNOME/gimp)
 
 - *Er Rabhi Ilies*
@@ -85,5 +86,5 @@ Il attribue également à GIMP l’ouverture du monde du logiciel libre pour lui
 
 ## Conclusion
 
-*Your opinion about the software, its design, its evolution, etc. 
+*Your opinion about the software, its design, its evolution, etc.
 Was it easy to contribute?*
