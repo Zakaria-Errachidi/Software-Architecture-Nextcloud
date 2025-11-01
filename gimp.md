@@ -19,7 +19,6 @@
     - Voici les plateformes supportées : Windows, macOS, Linux
 Source : [source1](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [source2](https://fr.wikipedia.org/wiki/GDK) / [source3](https://www.gimp.org/downloads/)
 
-
 ## Stakeholders
 
 - **Qui a initié le projet ?**
