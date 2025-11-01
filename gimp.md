@@ -14,6 +14,11 @@
     - C’est l’alternative libre et open source à Adobe Photoshop.
     - GIMP est utilisé aussi bien par des graphistes, photographes, illustrateurs que des développeurs pour le traitement d’images.
 
+- C'est principalement écrit en langage C,il y aussi Python, Scheme, Script-Fu, Perl
+    - Voici l'interface graphique : GTK (GIMP Toolkit)
+    - Voici les plateformes supportées : Windows, macOS, Linux
+Source : [source1](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [source2](https://fr.wikipedia.org/wiki/GDK) / [source3](https://www.gimp.org/downloads/)
+
 
 ## Stakeholders
 
