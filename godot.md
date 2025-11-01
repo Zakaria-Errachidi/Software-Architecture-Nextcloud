@@ -11,6 +11,49 @@
 
 + What is the purpose of the software?
 + What are the main technologies used?
+
+
+
+    Godot is an engine made using C++ as its main language, but built with SCons and not the typical Cmake,
+    because they wanted the most *cross platform and language* friendly possible.
+
+    https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons
+    https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html
+
+
+    However, because of the philosophie of the engine, the supported languages are way more diverse, we can use: 
+
+    - C++
+    - C#
+    - GDScript, an independent homemade language, who look like Python but optimized for the Godot Engine.
+
+    https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
+    https://en.wikipedia.org/wiki/Godot_(game_engine)
+    https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html
+
+
+    In addition, there are A LOT of other community supported languages made using the official GDExtension, such as: 
+
+    - Python
+    - Rust
+    - JavaScript
+    - D
+    - Nim
+    - Lua, and others...
+
+    https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
+    https://en.wikipedia.org/wiki/Godot_(game_engine)
+
+
+    Again Godot aims to be usable on any kind of device, so they decided to use the most platform independent Rendering Engine:
+
+    - OpenGL
+    - Vulkan
+    - Direct3D 12 
+
+    https://docs.godotengine.org/en/stable/about/faq.html
+
+
 + Approximate number of users (if possible)
 + Success story: one particularly successful use of the software
 
