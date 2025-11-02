@@ -10,6 +10,17 @@
 ## Context
 
 + What is the purpose of the software?
+    Godot is a 3D/2D game engine designed to cater to most type of project, as a general purpose engine.
+
+    While you can create console games with it, there is no open source consol export due to licensing problems making such use of Godot very hard.
+    Godot has a fully fledged game editor alongside many tools to help  answer most common needs,
+    such as a animation editor, a code editor, a debugger or a shader editor.
+
+    Godot also support external programs' works, like 3D scenes from blender or even has plugins to code in vscode for GDScript and C#.
+    Godot enable you to code in GDScript wich is a Godot specific language, C# or even C++ or other language if you have GDExtension.
+
+    source:(https://docs.godotengine.org/en/stable/getting_started/introduction/learn_to_code_with_gdscript)
+    
 + What are the main technologies used?
 
 
