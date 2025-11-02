@@ -1,18 +1,41 @@
-# Scratch
-
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab). 
+# Scratch editor
 
 *Leroy Kylian, Nassiri Paul, Michalak Theo, Castre Theo*
 
+[Scratch editor](https://github.com/scratchfoundation/scratch-editor)
+
 ## Context
 
-+ What is the purpose of the software?
-+ What are the main technologies used?
-+ Approximate number of users (if possible)
-+ Success story: one particularly successful use of the software
+### What is the purpose of the software?
+
+Scratch is a high-level, block-based visual programming language and website aimed primarily at children as an
+educational tool, that helps them understand the fundamentals of programming in a simple and enjoyable way.
+
+Scratch promotes creativity and imagination, as users can create their own interactive stories, animations,
+and games, as well as collaboration and community, because through its online platform,
+users can share their creations, explore other users' projects, and get inspired by them.
+
+Scracth also encourages logical thinking and problem-solving as users naturally learn how to break problems into
+smaller steps, plan, and fix errors through debugging while building and testing their project.
+
+### What are the main technologies used?
+
+Scratch is developped using JavaScript, HTML5, and CSS for its interface and functionality.
+
+The main visual programming environement, where users drag and slot coding blocks together,
+is made using Blockly, a javascript open source library created by Google that adds a visual code editor to web
+and mobile apps and uses their own Scratch virtual machine represent, run, and maintain the state of computer programs
+written with those blocks
+
+### Approximate number of users (if possible)
+
+According to the [Scratch annual report](https://annualreport.scratchfoundation.org/),
+as of the end of 2024, Scratch had 140 million registered users.
+
+### Success story: one particularly successful use of the software
+
+As Scratch is primarily a learning tool for children and beginner programmer, it shines when used to teach,
+as [this study](https://www.researchgate.net/publication/378975555) shows.
 
 ## Stakeholders
 
