@@ -81,7 +81,13 @@
         source : https://steamdb.info/app/404790/charts/ 
 
 + Success story: one particularly successful use of the software
-
+   One notable success using the Godot engine is Cassette Beasts, an open-world RPG developed 
+   by Bytten Studio and released in 2023. The game received strong critical acclaim for its visual design, 
+   innovative monster-fusion system, and overall gameplay quality. It was entirely developed using the Godot engine,
+   demonstrating that the open-source tool can deliver professional, commercial-level projects.
+   Cassette Beasts became a reference point in the Godot community and helped increase visibility and credibility for 
+   the engine among indie developers. (PC Gamer)
+source : https://www.pcgamer.com/cassette-beasts-is-the-best-pokemon-game-in-years-and-its-not-even-a-pokemon-game/
 ## Stakeholders
 
 + Who initiated the project?
@@ -90,7 +96,7 @@
 + How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
-
+tu
 + Project timeline (with key dates)
 + Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 + Main technical changes over time
