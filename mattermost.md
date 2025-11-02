@@ -45,6 +45,7 @@ Sources: [https://mattermost.com/platform-overview/](https://mattermost.com/plat
     - Sources : [Mattermost's official website](https://mattermost.com/customers/)
 
 - Success story: one particularly successful use of the software
+
 ### USAF improves mission information availability by 4x with mattermost.
 
 From feature tickets to flight plans, information sharing is an essential part of daily operations across the U.S. Department of Defense. But with a highly distributed team and heavy compliance and security demands, sharing communication and documents can become a significant challenge. After using the free Community version of Mattermost for a year and receiving positive feedback from users, Platform One upgraded to Mattermost Enterprise to help support a large-scale modernization of communication and collaboration across the Department.
@@ -52,7 +53,7 @@ From feature tickets to flight plans, information sharing is an essential part o
 Mattermost was perfect for that because of it's high availability and scalability, mattermost being open source was also a big plus since they can inspect source code, evaluate security risks, and adapt solutions to meet the DoD’s strict compliance requirements.
 
 
-https://mattermost.com/customers/us-department-of-defense/
+Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customers/us-department-of-defense/)
 
 ## Stakeholders
 
