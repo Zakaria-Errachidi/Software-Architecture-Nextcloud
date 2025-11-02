@@ -6,6 +6,7 @@
 > interested (so the project is hosted on a platform such as github or gitlab).
 
 Analysis provided by :
+
 - LEPETZ Thimothée
 - LEVRAULT Léa
 - ADJADA Obine
@@ -15,7 +16,8 @@ Analysis provided by :
 
 - What is the purpose of the software?
 
-Mattermost is an open-source collaboration platform designed for teams that need secure, reliable, and mission-critical communication. It brings together messaging, file sharing, and workflow tools in one place, helping teams stay organized and focused. What makes Mattermost stand out is its flexibility and full control unlike traditional platforms such as Slack or Teams, it can be fully customized and self-hosted. This means organizations can integrate their own tools, build custom apps, and keep their data entirely on-premises for maximum privacy. Security is at the heart of Mattermost. It’s trusted by highly sensitive organizations, including the U.S. Navy and companies in regulated industries, because of its strong encryption, compliance features, and private cloud options. Beyond chat, it also supports audio calls, runbooks, and DevSecOps integrations to streamline CI/CD workflows, cybersecurity operations, and IT incident responses. In short, Mattermost is more than just a chat app, it’s a secure and adaptable communication hub built for serious work. It helps teams coordinate efficiently, protect their information, and stay resilient even in demanding or sensitive environments.
+Mattermost is an open-source collaboration platform designed for teams that need secure, reliable, and mission-critical communication. It brings together messaging, file sharing, and workflow tools in one place, helping teams stay organized and focused. What makes Mattermost stand out is its flexibility and full control unlike traditional platforms such as Slack or Teams, it can be fully customized and self-hosted. This means organizations can integrate their own tools, build custom apps, and keep their data entirely on-premises for maximum privacy. Security is at the heart of Mattermost.
+It’s trusted by highly sensitive organizations, including the U.S. Navy and companies in regulated industries, because of its strong encryption, compliance features, and private cloud options. Beyond chat, it also supports audio calls, runbooks, and DevSecOps integrations to streamline CI/CD workflows, cybersecurity operations, and IT incident responses. In short, Mattermost is more than just a chat app, it’s a secure and adaptable communication hub built for serious work. It helps teams coordinate efficiently, protect their information, and stay resilient even in demanding or sensitive environments.
 
 Sources: [https://mattermost.com/platform-overview/](https://mattermost.com/platform-overview/)
 
@@ -46,12 +48,11 @@ Sources: [https://mattermost.com/platform-overview/](https://mattermost.com/plat
 
 - Success story: one particularly successful use of the software
 
-### USAF improves mission information availability by 4x with mattermost.
+### USAF improves mission information availability by 4x with mattermost
 
 From feature tickets to flight plans, information sharing is an essential part of daily operations across the U.S. Department of Defense. But with a highly distributed team and heavy compliance and security demands, sharing communication and documents can become a significant challenge. After using the free Community version of Mattermost for a year and receiving positive feedback from users, Platform One upgraded to Mattermost Enterprise to help support a large-scale modernization of communication and collaboration across the Department.
 
 Mattermost was perfect for that because of it's high availability and scalability, mattermost being open source was also a big plus since they can inspect source code, evaluate security risks, and adapt solutions to meet the DoD’s strict compliance requirements.
-
 
 Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customers/us-department-of-defense/)
 
