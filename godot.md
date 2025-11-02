@@ -19,7 +19,7 @@
     Godot also supports assets from external programs, like 3D scenes from Blender or even has plugins to code in VS code for GDScript and C#.
     Godot enables you to code in GDScript which is a Godot specific language, C# or even C++ or other languages if you have GDExtension.
 
-    source: https://docs.godotengine.org/en/stable/getting_started/introduction/learn_to_code_with_gdscript
+    source: https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html
     
 
 + What are the main technologies used?
