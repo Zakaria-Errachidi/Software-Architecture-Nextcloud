@@ -67,6 +67,19 @@
 
 
 + Approximate number of users (if possible)
+
+    - The exact number of Godot engine users is not officially published. On Android, there are more than 300 applications using the Godot library in 2025. (AppBrain)
+
+        source : https://www.appbrain.com/stats/libraries/details/godot/godot
+
+    - A 2025 report estimated that Godot usage had increased by +144% since 2020, demonstrating strong adoption among developers worldwide. (VG Insights)
+
+        source : https://app.sensortower.com/vgi/assets/reports/The_Big_Game_Engines_Report_of_2025.pdf 
+
+    - On Steam, there are between 450,000 and 1.3 million owners of the Godot engine. (SteamDB)
+
+        source : https://steamdb.info/app/404790/charts/ 
+
 + Success story: one particularly successful use of the software
 
 ## Stakeholders
