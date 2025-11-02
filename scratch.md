@@ -15,14 +15,14 @@ Scratch promotes creativity and imagination, as users can create their own inter
 and games, as well as collaboration and community, because through its online platform,
 users can share their creations, explore other users' projects, and get inspired by them.
 
-Scracth also encourages logical thinking and problem-solving as users naturally learn how to break problems into
+Scratch also encourages logical thinking and problem-solving as users naturally learn how to break problems into
 smaller steps, plan, and fix errors through debugging while building and testing their project.
 
 ### What are the main technologies used?
 
-Scratch is developped using JavaScript, HTML5, and CSS for its interface and functionality.
+Scratch is developed using JavaScript, HTML5, and CSS for its interface and functionality.
 
-The main visual programming environement, where users drag and slot coding blocks together,
+The main visual programming environnement, where users drag and slot coding blocks together,
 is made using Blockly, a javascript open source library created by Google that adds a visual code editor to web
 and mobile apps and uses their own Scratch virtual machine represent, run, and maintain the state of computer programs
 written with those blocks
