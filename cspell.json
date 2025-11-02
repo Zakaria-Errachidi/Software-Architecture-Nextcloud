@@ -2,6 +2,14 @@
     "version": "0.1",
     "language": "en",
     "words": [
+        "LEPETZ",
+        "Thimothée",
+        "LEVRAULT",
+        "Léa",
+        "ADJADA",
+        "Obine",
+        "JOAO",
+        "Ethan",
         "HENOCH",
         "OUVRY",
         "Enzo",
@@ -10,7 +18,8 @@
         "openhub",
         "gitlab",
         "Office",
-        "Godot"
+        "Godot",
+        "runbooks"
     ],
     "flagWords": []
 }
