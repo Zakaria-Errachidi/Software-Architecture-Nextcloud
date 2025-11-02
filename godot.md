@@ -96,7 +96,7 @@
 + How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
-tu
+
 + Project timeline (with key dates)
 + Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 + Main technical changes over time
