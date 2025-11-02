@@ -10,17 +10,18 @@
 ## Context
 
 + What is the purpose of the software?
-    Godot is a 3D/2D game engine designed to cater to most type of project, as a general purpose engine.
+    Godot is a 3D/2D game engine designed to cater to most types of projects, as a general purpose engine.
 
-    While you can create console games with it, there is no open source consol export due to licensing problems making such use of Godot very hard.
-    Godot has a fully fledged game editor alongside many tools to help  answer most common needs,
-    such as a animation editor, a code editor, a debugger or a shader editor.
+    While you can create console games with it, there is no open source console export due to licensing problems making such use of Godot very hard.
+    Godot has a fully fledged game editor alongside many tools to help answer most common needs,
+    such as an animation editor, a code editor, a debugger or a shader editor.
 
-    Godot also support external programs' works, like 3D scenes from blender or even has plugins to code in vscode for GDScript and C#.
-    Godot enable you to code in GDScript wich is a Godot specific language, C# or even C++ or other language if you have GDExtension.
+    Godot also supports assets from external programs, like 3D scenes from Blender or even has plugins to code in VS code for GDScript and C#.
+    Godot enables you to code in GDScript which is a Godot specific language, C# or even C++ or other languages if you have GDExtension.
 
-    source:(https://docs.godotengine.org/en/stable/getting_started/introduction/learn_to_code_with_gdscript)
+    source: https://docs.godotengine.org/en/stable/getting_started/introduction/learn_to_code_with_gdscript
     
+
 + What are the main technologies used?
 
 
@@ -28,7 +29,7 @@
     Godot is an engine made using C++ as its main language, but built with SCons and not the typical Cmake,
     because they wanted the most *cross platform and language* friendly possible.
 
-    https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons
+    source: https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons
     https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html
 
 
@@ -38,7 +39,7 @@
     - C#
     - GDScript, an independent homemade language, who look like Python but optimized for the Godot Engine.
 
-    https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
+    source: https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
     https://en.wikipedia.org/wiki/Godot_(game_engine)
     https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html
 
@@ -52,7 +53,7 @@
     - Nim
     - Lua, and others...
 
-    https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
+    source: https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
     https://en.wikipedia.org/wiki/Godot_(game_engine)
 
 
@@ -62,7 +63,7 @@
     - Vulkan
     - Direct3D 12 
 
-    https://docs.godotengine.org/en/stable/about/faq.html
+    source: https://docs.godotengine.org/en/stable/about/faq.html
 
 
 + Approximate number of users (if possible)
