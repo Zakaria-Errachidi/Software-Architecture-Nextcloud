@@ -13,6 +13,16 @@
 
 + What is the purpose of the software?
 + What are the main technologies used?
+
+LibreOffice is a large open-source office suite primarily written in C++, with additional components in Java, Python and XML. It is based on the UNO (Universal Network Objects) component model, which defines interfaces and communication between its different modules (Writer, Calc, Impress, etc...).
+
+The graphical user interface relies on the VCL (Visual Class Library), which abstracts platform-specific drawing using backends like GTK, Qt, and Windows API.
+
+For document formats, LibreOffice uses ODF (OpenDocument Format), an XML-based standard. Scripting and automation can be done in Python, LibreOffice Basic, or JavaScript through the UNO API.
+
+Sources : - https://christopher5106.github.io/office/2015/12/06/openoffice-libreoffice-automate-your-office-tasks-with-python-macros.html
+          - https://api.libreoffice.org/
+
 + Approximate number of users (if possible)
 
 The Document Foundation estimates that there are 200 million active LibreOffice users worldwide; approximately 25% are students and 10% are Linux users, who usually find LibreOffice as part of their preferred distribution.
