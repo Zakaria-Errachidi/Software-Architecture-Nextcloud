@@ -89,14 +89,12 @@ Combining these data points, Nextcloud likely has **between 20 and 30 million us
 - Success story: one particularly successful use of the software
 - **Source**: [MagentaCLOUD migration to Nextcloud](https://nextcloud.com/blog/case_studies/magentacloud-migration-to-nextcloud/)
 
-T-Systems (Deutsche Telekom) a migré MagentaCLOUD vers Nextcloud.  
-Des millions d’usagers bénéficient d’un cloud souverain européen.  
-Nextcloud assure sécurité, conformité RGPD et haute disponibilité.  
-La migration prouve sa robustesse à grande échelle industrielle.  
-Résultat : flexibilité accrue et indépendance des géants du cloud.  
-Le projet illustre la réussite d’un modèle open-source souverain.  
-Croissance : +75 % de revenus, base utilisateurs multipliée par 10.  
-Nextcloud s’impose comme référence du cloud européen de confiance.
+Nextcloud a connu une **success story remarquable** avec **Deutsche Telekom**.  
+L’opérateur allemand a adopté la plateforme Nextcloud pour proposer à ses clients une **solution de cloud souverain et sécurisée**, hébergée en Allemagne, sous le nom **MagentaCLOUD**.
+
+Ce partenariat a permis à Deutsche Telekom de **remplacer les services américains** (comme Dropbox ou Google Drive) par une **alternative européenne conforme au RGPD**, garantissant la **confidentialité** et la **maîtrise totale des données**.
+
+Aujourd’hui, **plus de 2 millions d’utilisateurs** profitent de cette infrastructure Nextcloud, intégrée et opérée par Deutsche Telekom.
 
 ---
 
