@@ -22,13 +22,13 @@ _name of the students working on that analysis._
 - **Database**: MariaDB / MySQL / PostgreSQL / SQLite
 - **Frontend**: JavaScript (ES6+), **Vue.js** components
 - **Protocols**: WebDAV (files), CalDAV (calendar), CardDAV (contacts)
-- **Storage**: Local FS **or** External (S3-compatible, SMB/CIFS, FTP, Google Drive, etc.)
+- **Storage**: Local FS **or** External (S3-compatible, FTP, Google Drive, etc.)
 
 ## Key Services & Tools
 
 - **Caching & locking**: Redis (recommended) or Memcached
 - **Background jobs**: Cron / systemd timers
-- **Crypto**: OpenSSL, libsodium (encryption; HTTPS/TLS)
+- **Crypto**: OpenSSL, (encryption; HTTPS/TLS)
 - **Build tooling**: Composer (PHP), npm + webpack (JS/CSS)
 - **Search** (optional): Full‑text search apps (e.g., Elasticsearch/Solr backends)
 
@@ -45,7 +45,6 @@ _name of the students working on that analysis._
 - **Docker** (official images)
 - **Snap** (Ubuntu)
 - **Manual LAMP/LEMP**
-- **Kubernetes** (Helm charts) for scale
 
 ## Performance Tips
 
@@ -56,7 +55,7 @@ _name of the students working on that analysis._
 
 ## Security Basics
 
-- Force **HTTPS** (HSTS)
+- Force **HTTPS**
 - Keep **PHP/web server** updated
 - Restrict file permissions (no web‑write in app code)
 - Use **strong DB creds**, app passwords, 2FA

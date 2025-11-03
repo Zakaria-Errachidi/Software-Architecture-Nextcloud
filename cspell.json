@@ -10,7 +10,10 @@
         "openhub",
         "gitlab",
         "Office",
-        "Godot"
+        "Godot",
+        "Nextcloud",
+        "Symfony",
+        "Collabora"
     ],
     "flagWords": []
 }
