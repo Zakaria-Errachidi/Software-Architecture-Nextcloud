@@ -11,8 +11,20 @@ _name of the students working on that analysis._
 
 ## Context
 
-- What is the purpose of the software?
-- What are the main technologies used?
+Nextcloud’s purpose is to provide a self-hosted cloud platform that allows individuals and organizations to store, share, and collaborate on files securely — while keeping full control over their data.
+
+In simpler terms:
+It’s an open-source alternative to Google Drive, Dropbox, or Microsoft OneDrive that you can host on your own server.
+
+With Nextcloud, you can:
+
+Synchronize and share files between devices
+
+Collaborate on documents, calendars, and contacts
+
+Use built-in apps for chat, video calls, and office work
+
+Ensure privacy, security, and data sovereignty (your data stays on your own infrastructure)
 
 ### Main Technologies
 
