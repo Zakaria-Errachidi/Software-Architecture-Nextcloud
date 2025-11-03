@@ -38,12 +38,12 @@ Sources :
 
 ### **Nombre approximatif d'utilisateurs**
 
-Visual Studio Code compte environ 50 millions d'utilisateurs actifs tous les mois dans le monde en 2025, ce qui en fait l'un des éditeurs les plus utilisés par les développeurs de tous niveaux.
+Visual Studio Code compte environ 50 millions d’utilisateurs actifs mensuels en 2025, ce qui le positionne comme l’un des éditeurs de code les plus populaires et influents du monde du développement logiciel, tous niveaux confondus. Cette annonce officielle a été faite par Microsoft à l’occasion de la conférence développeurs Build 2025, confirmant la domination du tandem Visual Studio / VS Code sur le marché actuel des outils de développement.
 
 Sources :  
 
 - [Visual Studio Code documentation officielle](https://code.visualstudio.com/docs)  
-- [Présentation complète VS Code Edutechwiki](https://edutechwiki.unige.ch/fr/Visual_studio_code#Note_sur_la_version)
+- [informatiquenews](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)
 
 ### **Success Story**
 
