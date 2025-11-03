@@ -12,7 +12,7 @@
 ## Context
 
 + What is the purpose of the software?
-  React is a tool that helps us build websites and apps that feel  interactive. With React our web pages can update in real time without needing to refresh , which makes the experience much better for users. It allows us to break the interface into small and reusable component , so we can manage and scale our code more easily. One of the coolest things is the Virtual DOM which only update the parts of the page that change. This keep our apps fast and responsive.
+  React is an open source front-end javaScript library and it is a tool that helps us build websites and apps that feel  interactive. With React our web pages can update in real time without needing to refresh , which makes the experience much better for users. It allows us to break the interface into small and reusable component , so we can manage and scale our code more easily. One of the coolest things is the Virtual DOM which only update the parts of the page that change this keep our apps fast and responsive.
    
    source : (https://medium.com/@darshana_18428/exploring-reactjs-development-case-studies-success-stories-bd3d47fd6254)
 + What are the main technologies used?
