@@ -14,7 +14,12 @@
 + What is the purpose of the software?
 + What are the main technologies used?
 + Approximate number of users (if possible)
+
+The Document Foundation estimates that there are 200 million active LibreOffice users worldwide; approximately 25% are students and 10% are Linux users, who usually find LibreOffice as part of their preferred distribution.
+(Source: “LibreOffice: A history of document freedom” – opensource.com)
+
 + Success story: 
+
 LibreOffice in the Hungarian Court System (2015)
 
 The Hungarian Court System has a long tradition of using open-source software to reduce costs. It began in 2000 when the Metropolitan Court adopted Sun Ray thin clients with StarOffice 5.2 for judges and clerks. The success of this project led to continued use of open-source solutions, and by 2005, Linux desktops were introduced.
