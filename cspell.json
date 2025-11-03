@@ -13,7 +13,8 @@
         "Godot",
         "Nextcloud",
         "Symfony",
-        "Collabora"
+        "Collabora",   
+        "creds"
     ],
     "flagWords": []
 }
