@@ -44,7 +44,7 @@ _name of the students working on that analysis._
 
 - **Docker** (official images)
 - **Snap** (Ubuntu)
-- **Manual LAMP/LEMP**
+- **Manual LAMP**
 
 ## Performance Tips
 
