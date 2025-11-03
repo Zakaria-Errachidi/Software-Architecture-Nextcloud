@@ -32,7 +32,7 @@
 
      over 11 million websites use React.
     Its npm package is downloaded more than 20 million time per week
-    about 40% of professional developers work with Reat regularly.
+    about 40% of professional developers work with React regularly.
 
     source : https://www.netguru.com/blog/react-js-trends
     source :https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj?
@@ -42,7 +42,7 @@
   We can look at Instagram as an example of React in action :
 
    Instagram uses React for its web and mobile apps. By using React Instagram was able to break its interface into  reusable components  which make it much easier for the developer to add new feature quickly and maintain the app efficiently.
-    The Virtual DOM in react ensures that only the parts of the screen that change are updated , keeping the app fast and smooth even with millions of users interacting at the same time. React also allowed instagram to reuse code across web and mobile platformssaving a lot of development time and keeping the experience consistent for everyone
+    The Virtual DOM in react ensures that only the parts of the screen that change are updated , keeping the app fast and smooth even with millions of users interacting at the same time. React also allowed instagram to reuse code across web and mobile platforms saving a lot of development time and keeping the experience consistent for everyone
 
 source : https://www.krishaweb.com/blog/top-real-world-applications-built-with-reactjs
 
