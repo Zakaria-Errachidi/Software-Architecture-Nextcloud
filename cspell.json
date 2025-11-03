@@ -441,7 +441,18 @@
         "createdb",
         "createuser",
         "postgres",
-        "ABCDEFG"
+        "ABCDEFG",
+        "VS Code",
+        "Copilot",
+        "Codex",
+        "Handoffs",
+        "Subagents",
+        "Plan Agent",
+        "AGENTS.md",
+        "MCP"
+    ],
+    "dictionaries": [
+        "fr_FR"
     ],
     "flagWords": []
 }
