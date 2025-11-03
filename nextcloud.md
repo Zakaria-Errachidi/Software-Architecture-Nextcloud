@@ -14,9 +14,9 @@ _name of the students working on that analysis._
 - What is the purpose of the software?
 - What are the main technologies used?
 
-## Main Technologies
+### Main Technologies
 
-### Core Stack
+#### Core Stack
 
 - **Language (backend)**: PHP ≥ 8.x
 - **Framework style**: MVC-ish, Symfony components (routing, HTTP, config)
@@ -26,7 +26,7 @@ _name of the students working on that analysis._
 - **Protocols**: WebDAV (files), CalDAV (calendar), CardDAV (contacts)
 - **Storage**: Local FS **or** External (S3-compatible, FTP, Google Drive, etc.)
 
-### Key Services & Tools
+#### Key Services & Tools
 
 - **Caching & locking**: Redis (recommended) or Memcached
 - **Background jobs**: Cron / systemd timers
@@ -34,7 +34,7 @@ _name of the students working on that analysis._
 - **Build tooling**: Composer (PHP), npm + webpack (JS/CSS)
 - **Search** (optional): Full‑text search apps (e.g., Elasticsearch/Solr backends)
 
-### Apps & Integrations (Examples)
+#### Apps & Integrations (Examples)
 
 - **Nextcloud Talk**: WebRTC (audio/video/chat)
 - **Nextcloud Office**: OnlyOffice or Collabora Online
@@ -42,25 +42,27 @@ _name of the students working on that analysis._
 - **Flow**: Automation & rules engine
 - **External Storage**: S3, SMB, etc.
 
-### Deployment Options
+#### Deployment Options
 
 - **Docker** (official images)
 - **Snap** (Ubuntu)
 - **Manual LAMP**
 
-### Performance Tips
+#### Performance Tips
 
 - Use **Redis** for locking + cache
 - Enable **OPcache** in PHP
 - Put data dir on fast storage; offload big files to **S3** via External Storage
 - Set **cron** (not AJAX) for background jobs
 
-### Security Basics
+#### Security Basics
 
 - Force **HTTPS**
 - Keep **PHP/web server** updated
 - Restrict file permissions (no web‑write in app code)
 - Use **strong DB creds**, app passwords, 2FA
+
+- Approximate number of users (if possible)
 
 ## Approximate Number of Nextcloud Users
 
@@ -83,6 +85,18 @@ Nextcloud does not publish an exact, up-to-date number of total users, mainly be
 ### Global Estimate and Key Takeaways
 
 Combining these data points, Nextcloud likely has **between 20 and 30 million users** worldwide, distributed across hundreds of thousands of instances (self-hosted and enterprise). Its decentralized model makes precise statistics hard to determine, but available figures indicate continuous growth since 2018. Today, Nextcloud is one of the **most widely used open-source solutions** for online storage and collaboration.
+
+- Success story: one particularly successful use of the software
+- **Source**: [MagentaCLOUD migration to Nextcloud](https://nextcloud.com/blog/case_studies/magentacloud-migration-to-nextcloud/)
+
+T-Systems (Deutsche Telekom) a migré MagentaCLOUD vers Nextcloud.  
+Des millions d’usagers bénéficient d’un cloud souverain européen.  
+Nextcloud assure sécurité, conformité RGPD et haute disponibilité.  
+La migration prouve sa robustesse à grande échelle industrielle.  
+Résultat : flexibilité accrue et indépendance des géants du cloud.  
+Le projet illustre la réussite d’un modèle open-source souverain.  
+Croissance : +75 % de revenus, base utilisateurs multipliée par 10.  
+Nextcloud s’impose comme référence du cloud européen de confiance.
 
 ---
 
