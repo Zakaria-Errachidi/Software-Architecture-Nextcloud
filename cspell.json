@@ -14,7 +14,8 @@
         "Nextcloud",
         "Symfony",
         "Collabora",   
-        "creds"
+        "creds",
+        "LEMP"
     ],
     "flagWords": []
 }
