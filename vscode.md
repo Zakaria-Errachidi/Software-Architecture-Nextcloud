@@ -2,7 +2,7 @@
 
 *Dissirama Gomnah, Aboubacar Yattara Sidiki, Maroua Babouri, Djebbar Babouri.*
 
-## Contexte :
+## Contexte
 
 ### **Quel est le but du logiciel ?**
 
@@ -29,7 +29,7 @@ Monaco Editor : Cœur du moteur d’édition, utilisé pour la coloration syntax
 
 Extensions : VSCode propose des extensions pour Python, Jupyter, Docker, Kubernetes, Git et bien d’autres, qui enrichissent l’éditeur et l’adaptent à chaque besoin.
 
-Sources :  
+Sources :
 
 - [Documentation VSCode](https://code.visualstudio.com/docs/introvideos/basics)  
 - [Documentation architecture et technologies](https://delftswa.gitbooks.io/desosa-2017/content/vscode/chapter.html)
@@ -40,7 +40,7 @@ Sources :
 
 Visual Studio Code compte environ 50 millions d’utilisateurs actifs mensuels en 2025, ce qui le positionne comme l’un des éditeurs de code les plus populaires et influents du monde du développement logiciel, tous niveaux confondus. Cette annonce officielle a été faite par Microsoft à l’occasion de la conférence développeurs Build 2025, confirmant la domination du tandem Visual Studio / VS Code sur le marché actuel des outils de développement.
 
-Sources :  
+Sources :
 
 - [Visual Studio Code documentation officielle](https://code.visualstudio.com/docs)  
 - [informatiquenews](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)
