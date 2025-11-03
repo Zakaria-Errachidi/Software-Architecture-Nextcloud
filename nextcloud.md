@@ -7,6 +7,8 @@
 
 _name of the students working on that analysis._
 
+---
+
 ## Context
 
 - What is the purpose of the software?
@@ -60,38 +62,29 @@ _name of the students working on that analysis._
 - Restrict file permissions (no web‑write in app code)
 - Use **strong DB creds**, app passwords, 2FA
 
-## Nombre approximatif d’utilisateurs de Nextcloud
+## Approximate Number of Nextcloud Users
 
-Nextcloud ne publie pas de chiffre exact et à jour sur son nombre total d’utilisateurs, principalement parce que de nombreuses instances sont **auto-hébergées**. Cependant, plusieurs sources permettent d’estimer une fourchette raisonnable.
+Nextcloud does not publish an exact, up-to-date number of total users, mainly because many instances are **self-hosted**. However, several sources allow us to estimate a reasonable range.
+
+### Available Data
+
+- **2018**: over **20 million users** across tens of thousands of servers.  
+  _([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
+
+- **2020–2021**: Nextcloud announced that its user base “grew more than 10-fold in a single year” due to several deployments with millions of users each.  
+  _([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))_
+
+- **August 2022**: more than **22 million users** reported by third-party sources.  
+  _([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))_
+
+- **2024**: approximately **400,000–500,000 Nextcloud servers** online worldwide.  
+  _([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
+
+### Global Estimate and Key Takeaways
+
+Combining these data points, Nextcloud likely has **between 20 and 30 million users** worldwide, distributed across hundreds of thousands of instances (self-hosted and enterprise). Its decentralized model makes precise statistics hard to determine, but available figures indicate continuous growth since 2018. Today, Nextcloud is one of the **most widely used open-source solutions** for online storage and collaboration.
 
 ---
-
-### Données disponibles
-
-- **2018** : plus de **20 millions d’utilisateurs** répartis sur des dizaines de milliers de serveurs.  
-  _([Source : Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
-
-- **2020–2021** : Nextcloud annonce une croissance de son nombre d’utilisateurs « multiplié par 10 en un an » grâce à plusieurs déploiements comptant chacun plusieurs millions d’utilisateurs.  
-  _([Source : Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))_
-
-- **Août 2022** : plus de **22 millions d’utilisateurs** mentionnés par des sources tierces.  
-  _([Source : CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))_
-
-- **2024** : environ **400 000 à 500 000 serveurs Nextcloud** en ligne dans le monde.  
-  _([Source : Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
-
----
-
-### Estimation globale
-
-En croisant ces données :
-
->  **Estimation actuelle (2025)** :  
-> Nextcloud compterait **entre 20 et 30 millions d’utilisateurs** dans le monde, répartis sur **plusieurs centaines de milliers d’instances** (auto-hébergées et entreprises).
-
-- Le modèle **décentralisé** de Nextcloud rend les statistiques précises difficiles à établir.  
-- Les chiffres disponibles indiquent une **croissance continue** depuis 2018.  
-- Nextcloud fait partie des solutions **open-source les plus utilisées** pour le stockage et la collaboration en ligne.
 
 ## Stakeholders
 
@@ -100,12 +93,16 @@ En croisant ces données :
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
 
+---
+
 ## Evolution of the project
 
 - Project timeline (with key dates)
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 - Main technical changes over time
 - Main functional changes over time
+
+---
 
 ## Development process
 
@@ -116,11 +113,15 @@ _The aim of that section is to understand how is developed the software, and how
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
+---
+
 ## Contributing to the software
 
 _There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here._
 
 _This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation._
+
+---
 
 ## Conclusion
 
