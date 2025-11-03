@@ -60,6 +60,39 @@ _name of the students working on that analysis._
 - Restrict file permissions (no web‑write in app code)
 - Use **strong DB creds**, app passwords, 2FA
 
+## Nombre approximatif d’utilisateurs de Nextcloud
+
+Nextcloud ne publie pas de chiffre exact et à jour sur son nombre total d’utilisateurs, principalement parce que de nombreuses instances sont **auto-hébergées**. Cependant, plusieurs sources permettent d’estimer une fourchette raisonnable.
+
+---
+
+### Données disponibles
+
+- **2018** : plus de **20 millions d’utilisateurs** répartis sur des dizaines de milliers de serveurs.  
+  _([Source : Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
+
+- **2020–2021** : Nextcloud annonce une croissance de son nombre d’utilisateurs « multiplié par 10 en un an » grâce à plusieurs déploiements comptant chacun plusieurs millions d’utilisateurs.  
+  _([Source : Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))_
+
+- **Août 2022** : plus de **22 millions d’utilisateurs** mentionnés par des sources tierces.  
+  _([Source : CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))_
+
+- **2024** : environ **400 000 à 500 000 serveurs Nextcloud** en ligne dans le monde.  
+  _([Source : Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
+
+---
+
+### Estimation globale
+
+En croisant ces données :
+
+>  **Estimation actuelle (2025)** :  
+> Nextcloud compterait **entre 20 et 30 millions d’utilisateurs** dans le monde, répartis sur **plusieurs centaines de milliers d’instances** (auto-hébergées et entreprises).
+
+- Le modèle **décentralisé** de Nextcloud rend les statistiques précises difficiles à établir.  
+- Les chiffres disponibles indiquent une **croissance continue** depuis 2018.  
+- Nextcloud fait partie des solutions **open-source les plus utilisées** pour le stockage et la collaboration en ligne.
+
 ## Stakeholders
 
 - Who initiated the project?
