@@ -90,11 +90,11 @@ Combining these data points, Nextcloud likely has **between 20 and 30 million us
 - **Source**: [MagentaCLOUD migration to Nextcloud](https://nextcloud.com/blog/case_studies/magentacloud-migration-to-nextcloud/)
 
 Nextcloud a connu une **success story remarquable** avec **Deutsche Telekom**.  
-L’opérateur allemand a adopté la plateforme Nextcloud pour proposer à ses clients une **solution de cloud souverain et sécurisée**, hébergée en Allemagne, sous le nom **MagentaCLOUD**.
+L'opérateur allemand a adopté la plateforme Nextcloud pour proposer à ses clients une **solution de cloud souverain et sécurisée**, hébergée en Allemagne, sous le nom **MagentaCLOUD**.
 
 Ce partenariat a permis à Deutsche Telekom de **remplacer les services américains** (comme Dropbox ou Google Drive) par une **alternative européenne conforme au RGPD**, garantissant la **confidentialité** et la **maîtrise totale des données**.
 
-Aujourd’hui, **plus de 2 millions d’utilisateurs** profitent de cette infrastructure Nextcloud, intégrée et opérée par Deutsche Telekom.
+Aujourd'hui, **plus de 2 millions d'utilisateurs** profitent de cette infrastructure Nextcloud, intégrée et opérée par Deutsche Telekom.
 
 ---
 
