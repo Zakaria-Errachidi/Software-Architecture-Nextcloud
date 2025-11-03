@@ -1,6 +1,9 @@
 {
     "version": "0.1",
-    "language": "en",
+    "language": [
+        "fr",
+        "en"
+    ],
     "words": [
         "technologie",
         "Fediverse",
