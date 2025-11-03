@@ -15,15 +15,26 @@ Sources :
 
 ### **Quelles sont les principales technologies utilisées ?**
 
-- Rédigé en TypeScript et JavaScript  
-- Application développée sur la plateforme Electron (Chromium + Node.js)  
-- Possibilité d'extensions grâce à une architecture API  
-- Interface en HTML/CSS, avec un support natif pour divers langages classiques via des extensions (Python, C, Java, etc.)  
+Les principales technologies utilisées dans Visual Studio Code (VSCode) sont Electron, TypeScript, Node.js, le moteur Monaco Editor et un grand écosystème d’extensions dédiées aux langages comme Python, JavaScript et Docker. VSCode s’appuie sur une architecture modulaire, permettant d’exécuter l’application sur différentes plateformes et de l’étendre facilement par des extensions.
+
+​Technologies principales :
+
+Electron : Framework permettant de développer des applications multiplateformes en combinant Chromium et Node.js, c’est la base de l’interface VSCode.
+
+​TypeScript : La majeure partie du code source de VSCode est écrite en TypeScript, offrant la sécurité du typage pour JavaScript.
+
+Node.js : Utilisé pour gérer les interactions côté serveur et les API système.
+
+Monaco Editor : Cœur du moteur d’édition, utilisé pour la coloration syntaxique, l’IntelliSense et d’autres fonctionnalités avancées.
+
+Extensions : VSCode propose des extensions pour Python, Jupyter, Docker, Kubernetes, Git et bien d’autres, qui enrichissent l’éditeur et l’adaptent à chaque besoin.
 
 Sources :  
 
-- [Visual Studio Code documentation officielle](https://code.visualstudio.com/docs)  
-- [Présentation complète VS Code Edutechwiki](https://edutechwiki.unige.ch/fr/Visual_studio_code#Note_sur_la_version)
+- [Documentation VSCode](https://code.visualstudio.com/docs/introvideos/basics)  
+- [Documentation architecture et technologies](https://delftswa.gitbooks.io/desosa-2017/content/vscode/chapter.html)
+- [Pourquoi VSCode :](https://code.visualstudio.com/docs/editor/whyvscode)
+
 
 ### **Nombre approximatif d'utilisateurs**
 
