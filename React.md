@@ -12,9 +12,39 @@
 ## Context
 
 + What is the purpose of the software?
+  React is a tool that helps us build websites and apps that feel  interactive. With React our web pages can update in real time without needing to refresh , which makes the experience much better for users. It allows us to break the interface into small and reusable component , so we can manage and scale our code more easily. One of the coolest things is the Virtual DOM which only update the parts of the page that change. This keep our apps fast and responsive.
+   
+   source : (https://medium.com/@darshana_18428/exploring-reactjs-development-case-studies-success-stories-bd3d47fd6254)
 + What are the main technologies used?
-+ Approximate number of users (if possible)
-+ Success story: one particularly successful use of the software
+ React is mostly built with JavaScript   and sometimes we use TypeScript for bigger project , some key thing that help us   when we work with React:
+
+    Components : we can split the interface into small, reusable pieces
+
+    Virtual DOM :only the necessary parts are updated, keeping our apps fast
+
+    One-way data flow: It helps us manage our apps data in a predictable way
+
+    JSX syntax: lets us write HTML-like code inside JavaScript, which is cleaner for our UI.
+
+    we also use tools like React Router for navigation, Redux for state management, and frameworks like Next.js for server-side rendering or advanced features.
++ Approximate number of users :
+    From what we have read, React is hugely popular. Here is what we found:
+
+     over 11 million websites use React.
+    Its npm package is downloaded more than 20 million time per week
+    about 40% of professional developers work with Reat regularly.
+
+    source : https://www.netguru.com/blog/react-js-trends
+    source :https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj?
+
+
++ Success story: 
+  We can look at Instagram as an example of React in action :
+
+   Instagram uses React for its web and mobile apps. By using React Instagram was able to break its interface into  reusable components  which make it much easier for the developer to add new feature quickly and maintain the app efficiently.
+    The Virtual DOM in react ensures that only the parts of the screen that change are updated , keeping the app fast and smooth even with millions of users interacting at the same time. React also allowed instagram to reuse code across web and mobile platformssaving a lot of development time and keeping the experience consistent for everyone
+
+source : https://www.krishaweb.com/blog/top-real-world-applications-built-with-reactjs
 
 ## Stakeholders
 
