@@ -35,7 +35,6 @@ Sources :
 - [Documentation architecture et technologies](https://delftswa.gitbooks.io/desosa-2017/content/vscode/chapter.html)
 - [Pourquoi VSCode :](https://code.visualstudio.com/docs/editor/whyvscode)
 
-
 ### **Nombre approximatif d'utilisateurs**
 
 Visual Studio Code compte environ 50 millions d’utilisateurs actifs mensuels en 2025, ce qui le positionne comme l’un des éditeurs de code les plus populaires et influents du monde du développement logiciel, tous niveaux confondus. Cette annonce officielle a été faite par Microsoft à l’occasion de la conférence développeurs Build 2025, confirmant la domination du tandem Visual Studio / VS Code sur le marché actuel des outils de développement.
@@ -69,6 +68,7 @@ VS Code a révolutionné le développement logiciel grâce à sa **rapidité, sa
 VS Code continue d'être un outil incontournable, alliant rapidité, flexibilité et intelligence artificielle pour améliorer la productivité des développeurs, tout en bénéficiant d'une large adoption grâce à sa communauté et au soutien de grandes entreprises.
 
 Source:
+
 - [VS Code September 2025 Update – Version 1.105](https://code.visualstudio.com/updates/v1_105)
 
 ## Stakeholders
