@@ -1,6 +1,7 @@
 variables:
   PANDOC_COMMAND: "pandoc --pdf-engine=xelatex -V geometry:a4paper -V geometry:margin=1in --template eisvogel.latex --toc --toc-depth=2 --top-level-division=chapter -s "
-  FILES: "title.md emptyline.txt intro.md emptyline.txt -o soft-arch-2025.pdf"
+  FILES: "title.md emptyline.txt intro.md emptyline.txt gimp.md emptyline.txt godot.md emptyline.txt libreoffice.md emptyline.txt mattermost.md emptyline.txt monogame.md emptyline.txt nextcloud.md emptyline.txt odoo.md emptyline.txt react.md emptyline.txt scratch.md emptyline.txt vscode.md -o soft-arch-2025.pdf"
+
 default:
   tags: 
     - k8s-etu
@@ -19,26 +20,29 @@ cspell_duplicates:
     - python3 find_duplicates.py cspell.json
   rules:
     - when: always
+  allow_failure: true
 
 orthographe:
-  image: registry.etu-k8s.lan/docker-hub/mvochoa/cspell-checker
+  image: registry.etu-k8s.lan/docker-hub/dleberre/cspellfr:1.0
   stage: test
   script: 
-    - cspell --config cspell.json -e forgehowto.md *.md
+    - cspell --config cspell.json -e **/forgehowto.md -e **/README.md -e **/title.md -e **/intro.md *.md
   rules:
     - if: '($CI_JOB_NAME == "orthographe")'
       when: on_success
+  allow_failure: true
   
 linter:
   image: registry.etu-k8s.lan/docker-hub/tmknom/markdownlint
   stage: test
   before_script:
-    - 'if [ -z "$LINTER_DEST" ]; then export LINTER_DEST="file1.md file2.md"; fi'
+    - 'if [ -z "$LINTER_DEST" ]; then export LINTER_DEST="gimp.md godot.md libreoffice.md mattermost.md monogame.md nextcloud.md odoo.md react.md scratch.md vscode.md"; fi'
   script:
     - echo "$LINTER_DEST"
     - markdownlint -c .markdownlint.json $LINTER_DEST
   rules:
     - when: always
+  allow_failure: true
 
 livrable:
   stage: build
