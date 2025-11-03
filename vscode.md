@@ -2,7 +2,7 @@
 
 *Dissirama Gomnah, Aboubacar Yattara Sidiki, Maroua Babouri, Djebbar Babouri.*
 
-## Contexte : 
+## Contexte :
 
 ### **Quel est le but du logiciel ?**
 
