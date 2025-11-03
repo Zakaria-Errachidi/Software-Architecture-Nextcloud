@@ -14,7 +14,19 @@
 + What is the purpose of the software?
 + What are the main technologies used?
 + Approximate number of users (if possible)
-+ Success story: one particularly successful use of the software
++ Success story: 
+LibreOffice in the Hungarian Court System (2015)
+
+The Hungarian Court System has a long tradition of using open-source software to reduce costs. It began in 2000 when the Metropolitan Court adopted Sun Ray thin clients with StarOffice 5.2 for judges and clerks. The success of this project led to continued use of open-source solutions, and by 2005, Linux desktops were introduced.
+
+Between 2003 and 2010, the courts saved approximately €870,000 in software license costs.
+
+In 2013, the National Office for the Judiciary (NOJ) was established to manage IT centrally across all Hungarian courts. Under the leadership of Norbert Laky, who had previously overseen the successful OpenOffice/LibreOffice migration at the Metropolitan Court, LibreOffice became mandatory across all 158 court buildings.
+
+The migration process was smooth — e-learning materials were developed using Moodle, and in-house support capabilities (L1/L2) were built. The courts also adopted Alfresco as their document management system because of its strong integration with LibreOffice.
+
+Today, LibreOffice runs on about 8,000 desktops nationwide, with fewer than 5% still using Microsoft Office for specific applications (like accounting).
+Source: https://mautic.collaboraoffice.com/asset/10:use-cases-libreoffice-successespdf
 
 ## Stakeholders
 
