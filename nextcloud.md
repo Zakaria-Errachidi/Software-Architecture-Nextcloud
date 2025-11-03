@@ -1,4 +1,4 @@
-# Software name
+# Software name -Nextcloud
 
 > This work assumes that the open source software is also
 > openly developed, which means that the software under development,
@@ -12,9 +12,9 @@ _name of the students working on that analysis._
 - What is the purpose of the software?
 - What are the main technologies used?
 
-# Nextcloud – Main Technologies
+## Main Technologies
 
-## Core Stack
+### Core Stack
 
 - **Language (backend)**: PHP ≥ 8.x
 - **Framework style**: MVC-ish, Symfony components (routing, HTTP, config)
@@ -24,7 +24,7 @@ _name of the students working on that analysis._
 - **Protocols**: WebDAV (files), CalDAV (calendar), CardDAV (contacts)
 - **Storage**: Local FS **or** External (S3-compatible, FTP, Google Drive, etc.)
 
-## Key Services & Tools
+### Key Services & Tools
 
 - **Caching & locking**: Redis (recommended) or Memcached
 - **Background jobs**: Cron / systemd timers
@@ -32,7 +32,7 @@ _name of the students working on that analysis._
 - **Build tooling**: Composer (PHP), npm + webpack (JS/CSS)
 - **Search** (optional): Full‑text search apps (e.g., Elasticsearch/Solr backends)
 
-## Apps & Integrations (Examples)
+### Apps & Integrations (Examples)
 
 - **Nextcloud Talk**: WebRTC (audio/video/chat)
 - **Nextcloud Office**: OnlyOffice or Collabora Online
@@ -40,20 +40,20 @@ _name of the students working on that analysis._
 - **Flow**: Automation & rules engine
 - **External Storage**: S3, SMB, etc.
 
-## Deployment Options
+### Deployment Options
 
 - **Docker** (official images)
 - **Snap** (Ubuntu)
 - **Manual LAMP**
 
-## Performance Tips
+### Performance Tips
 
 - Use **Redis** for locking + cache
 - Enable **OPcache** in PHP
 - Put data dir on fast storage; offload big files to **S3** via External Storage
 - Set **cron** (not AJAX) for background jobs
 
-## Security Basics
+### Security Basics
 
 - Force **HTTPS**
 - Keep **PHP/web server** updated
