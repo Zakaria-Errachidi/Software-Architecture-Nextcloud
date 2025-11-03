@@ -16,7 +16,7 @@
 + Approximate number of users (if possible)
 
 The Document Foundation estimates that there are 200 million active LibreOffice users worldwide; approximately 25% are students and 10% are Linux users, who usually find LibreOffice as part of their preferred distribution.
-(Source: “LibreOffice: A history of document freedom” – opensource.com)
+(Source: “LibreOffice: A history of document freedom” – https://opensource.com/article/18/9/libreoffice-history)
 
 + Success story: 
 
