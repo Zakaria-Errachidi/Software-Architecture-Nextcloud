@@ -1,12 +1,6 @@
 {
-    "version": "0.2",
-    "language": [
-        "fr_FR",
-        "en"
-    ],
-    "dictionaries": [
-        "fr_FR"
-    ],
+    "version": "0.1",
+    "language": "en",
     "words": [
         "d’utilisateurs",
         "mensuels",
