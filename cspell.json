@@ -2,16 +2,16 @@
     "version": "0.1",
     "language": "en",
     "words": [
+        "ROUAMI", 
+        "Zakaria",
+        "Yacine"
+        "ATMANI",
+        "KOROGHLI",
+        "hayat",
         "openhub",
         "gitlab",
         "Office",
-        "Godot",
-        "ROUAMI", 
-        "ATMANI",
-        "hayat",
-        "KOROGHLI",
-        "Zakaria",
-        "Yacine"
+        "Godot"
     ],
     "flagWords": []
 }
