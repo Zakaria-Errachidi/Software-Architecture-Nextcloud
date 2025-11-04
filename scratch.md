@@ -26,6 +26,7 @@ The main visual programming environnement, where users drag and slot coding bloc
 is made using Blockly, a javascript open source library created by Google that adds a visual code editor to web
 and mobile apps and uses their own Scratch virtual machine represent, run, and maintain the state of computer programs
 written with those blocks
+[Google Developers](https://developers.google.com/blockly)
 
 ### Approximate number of users (if possible)
 
