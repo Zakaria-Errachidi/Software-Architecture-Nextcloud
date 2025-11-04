@@ -30,13 +30,17 @@
 ### Approximate number of users :
     From what we have read, React is hugely popular. Here is what we found:
 
-     over 11 million websites use React.
+    over 11 million websites use React.
     Its npm package is downloaded more than 20 million time per week
     about 40% of professional developers work with React regularly.
+    In 2025, there are about 2 billion websites on the internet.
+    Of these, more than 1.3 million use React to design their appearance and functionality for visitors. 
 
-    source : https://www.netguru.com/blog/react-js-trends
-    source :https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj?
 
+    sources: 
+    https://www.netguru.com/blog/react-js-trends
+    https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj?
+    https://citrusbug.com/blog/react-statistics/
 
 ### Success story: 
     React is used in multiple other big companies, as well as a lot of personal projects.
