@@ -30,7 +30,7 @@ written with those blocks
 ### Approximate number of users (if possible)
 
 According to the [Scratch annual report](https://annualreport.scratchfoundation.org/),
-as of the end of 2024, Scratch had 140 million registered users.
+as of the end of 2024, Scratch had 140 million registered users and welcomed 21.5 million new users.
 
 ### Success story: one particularly successful use of the software
 
