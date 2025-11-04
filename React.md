@@ -39,20 +39,21 @@
 
 
 ### Success story: 
-#### Facebook
- pioneered React to manage a complex, dynamic UI through reusable components.
-#### Airbnb 
-adopted React to speed up its site and improve engagement and conversion.
-#### Netflix
- used React to create a fast, universal interface that handles massive traffic efficiently.
-####I nstagram 
-built its web app with React for real-time, seamless updates and responsiveness.
-#### WhatsApp
- Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
-#### Uber
- applied React to process real-time data and ensure smooth, responsive interactions.
-#### Reddit
- switched to React to simplify its UI, achieving faster loads and smoother navigation.
+    React is used in multiple other big companies, as well as a lot of personal projects.
+    #### Facebook
+        pioneered React to manage a complex, dynamic UI through reusable components.
+    #### Airbnb 
+        adopted React to speed up its site and improve engagement and conversion.
+    #### Netflix
+        used React to create a fast, universal interface that handles massive traffic efficiently.
+    #### Instagram 
+        built its web app with React for real-time, seamless updates and responsiveness.
+    #### WhatsApp
+        Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
+    #### Uber
+        applied React to process real-time data and ensure smooth, responsive interactions.
+    #### Reddit
+        switched to React to simplify its UI, achieving faster loads and smoother navigation.
 source : https://www.appclonescript.com/react-success-transforming-global-businesses/
 
 ## Stakeholders
