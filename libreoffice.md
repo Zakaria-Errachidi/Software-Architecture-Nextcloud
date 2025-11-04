@@ -37,6 +37,7 @@ Sources :
 ### Approximate number of users (if possible)  
 
 The Document Foundation estimates that there are 200 million active LibreOffice users worldwide; approximately 25% are students and 10% are Linux users, who usually find LibreOffice as part of their preferred distribution.
+
 Source:
 - “LibreOffice: A history of document freedom” – https://opensource.com/article/18/9/libreoffice-history  
 
@@ -53,6 +54,7 @@ In 2013, the National Office for the Judiciary (NOJ) was established to manage I
 The migration process was smooth — e-learning materials were developed using Moodle, and in-house support capabilities (L1/L2) were built. The courts also adopted Alfresco as their document management system because of its strong integration with LibreOffice.
 
 Today, LibreOffice runs on about 8,000 desktops nationwide, with fewer than 5% still using Microsoft Office for specific applications (like accounting).
+
 Source:
 - https://mautic.collaboraoffice.com/asset/10:use-cases-libreoffice-successespdf  
 
