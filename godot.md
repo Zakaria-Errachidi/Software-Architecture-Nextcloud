@@ -27,8 +27,8 @@ source: [godot_engine](https://docs.godotengine.org/en/stable/getting_started/in
 Godot is an engine made using C++ as its main language, but built with SCons and not the typical Cmake,
 because they wanted the most *cross platform and language* friendly possible.
 
-source: [godot_engine](https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons)
-seconde source: [godot_engine](https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html)
+sources: [godot_engine](https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons)
+[godot_engine](https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html)
 
 However, because of the philosophie of the engine, the supported languages are way more diverse, we can use:
 
@@ -36,9 +36,9 @@ However, because of the philosophie of the engine, the supported languages are w
 - C#
 - GDScript, an independent homemade language, who look like Python but optimized for the Godot Engine.
 
-source: [godot_engine](https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html)
-seconde source: [wikipedia](https://en.wikipedia.org/wiki/Godot_(game_engine))
-troisième source: [godot_engine](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)
+sources: [godot_engine](https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html)
+[wikipedia](https://en.wikipedia.org/wiki/Godot_(game_engine))
+[godot_engine](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)
 
 In addition, there are A LOT of other community supported languages made using the official GDExtension, such as:
 
@@ -49,8 +49,8 @@ In addition, there are A LOT of other community supported languages made using t
 - Nim
 - Lua, and others...
 
-source: [godot_engine](https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html)
-seconde source: [wikipedia](https://en.wikipedia.org/wiki/Godot_(game_engine))
+sources: [godot_engine](https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html)
+[wikipedia](https://en.wikipedia.org/wiki/Godot_(game_engine))
 
 Again Godot aims to be usable on any kind of device, so they decided to use the most platform independent Rendering Engine:
 
