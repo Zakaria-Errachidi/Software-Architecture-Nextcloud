@@ -11,7 +11,7 @@
 
 ## Context
 
-###What is the purpose of the software?
+### What is the purpose of the software?
   React is an open source front-end javaScript library and it is a tool that helps us build websites and apps that feel  interactive. With React our web pages can update in real time without needing to refresh , which makes the experience much better for users. It allows us to break the interface into small and reusable component , so we can manage and scale our code more easily. One of the coolest things is the Virtual DOM which only update the parts of the page that change this keep our apps fast and responsive.
    
    source : (https://medium.com/@darshana_18428/exploring-reactjs-development-case-studies-success-stories-bd3d47fd6254)
@@ -39,19 +39,19 @@
 
 
 ### Success story: 
-####Facebook
+#### Facebook
  pioneered React to manage a complex, dynamic UI through reusable components.
-####Airbnb 
+#### Airbnb 
 adopted React to speed up its site and improve engagement and conversion.
-####Netflix
+#### Netflix
  used React to create a fast, universal interface that handles massive traffic efficiently.
-####Instagram 
+####I nstagram 
 built its web app with React for real-time, seamless updates and responsiveness.
-####WhatsApp
+#### WhatsApp
  Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
-####Uber
+#### Uber
  applied React to process real-time data and ensure smooth, responsive interactions.
-####Reddit
+#### Reddit
  switched to React to simplify its UI, achieving faster loads and smoother navigation.
 source : https://www.appclonescript.com/react-success-transforming-global-businesses/
 
