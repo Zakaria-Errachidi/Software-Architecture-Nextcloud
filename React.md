@@ -16,49 +16,58 @@
    
    source : (https://medium.com/@darshana_18428/exploring-reactjs-development-case-studies-success-stories-bd3d47fd6254)
 ### What are the main technologies used?
- React is mostly built with JavaScript   and sometimes we use TypeScript for bigger project , some key thing that help us   when we work with React:
+React is mostly built with JavaScript   and sometimes we use TypeScript for bigger project , some key thing that help us   when we work with React:
 
-    Components : we can split the interface into small, reusable pieces
+Components : we can split the interface into small, reusable pieces
 
-    Virtual DOM :only the necessary parts are updated, keeping our apps fast
+Virtual DOM :only the necessary parts are updated, keeping our apps fast
 
-    One-way data flow: It helps us manage our apps data in a predictable way
+One-way data flow: It helps us manage our apps data in a predictable way
 
-    JSX syntax: lets us write HTML-like code inside JavaScript, which is cleaner for our UI.
+JSX syntax: lets us write HTML-like code inside JavaScript, which is cleaner for our UI.
 
-    we also use tools like React Router for navigation, Redux for state management, and frameworks like Next.js for server-side rendering or advanced features.
+we also use tools like React Router for navigation, Redux for state management, and frameworks like Next.js for server-side rendering or advanced features.
 ### Approximate number of users :
-    From what we have read, React is hugely popular. Here is what we found:
+From what we have read, React is hugely popular. Here is what we found:
 
-    over 11 million websites use React.
-    Its npm package is downloaded more than 20 million time per week
-    about 40% of professional developers work with React regularly.
-    In 2025, there are about 2 billion websites on the internet.
-    Of these, more than 1.3 million use React to design their appearance and functionality for visitors. 
+over 11 million websites use React.
+Its npm package is downloaded more than 20 million time per week
+about 40% of professional developers work with React regularly.
+In 2025, there are about 2 billion websites on the internet.
+Of these, more than 1.3 million use React to design their appearance and functionality for visitors. 
 
 
-    sources: 
-    https://www.netguru.com/blog/react-js-trends
-    https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj?
-    https://citrusbug.com/blog/react-statistics/
+sources: 
+https://www.netguru.com/blog/react-js-trends
+https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj?
+https://citrusbug.com/blog/react-statistics/
 
 ### Success story: 
-    React is used in multiple other big companies, as well as a lot of personal projects.
-    Facebook
-        pioneered React to manage a complex, dynamic UI through reusable components.
-    Airbnb 
-        adopted React to speed up its site and improve engagement and conversion.
-    Netflix
-        used React to create a fast, universal interface that handles massive traffic efficiently.
-    Instagram 
-        built its web app with React for real-time, seamless updates and responsiveness.
-    WhatsApp
-        Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
-    Uber
-        applied React to process real-time data and ensure smooth, responsive interactions.
-    Reddit
-        switched to React to simplify its UI, achieving faster loads and smoother navigation.
-source : https://www.appclonescript.com/react-success-transforming-global-businesses/
+React is used in multiple other big companies, as well as a lot of personal projects.
+Facebook:
+pioneered React to manage a complex, dynamic UI through reusable components.
+
+Airbnb : 
+Adopted React to speed up its site and improve engagement and conversion.
+
+Netflix : 
+Used React to create a fast, universal interface that handles massive traffic efficiently.
+
+Instagram :  
+Built its web app with React for real-time, seamless updates and responsiveness.
+
+WhatsApp
+Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
+
+Uber :
+Applied React to process real-time data and ensure smooth, responsive interactions.
+
+Reddit :
+switched to React to simplify its UI, achieving faster loads and smoother navigation.
+
+source :
+https://www.appclonescript.com/react-success-transforming-global-businesses/
+https://en.wikipedia.org/wiki/React_(software)
 
 ## Stakeholders
 
