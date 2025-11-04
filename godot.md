@@ -67,7 +67,7 @@
 
     - A 2025 report estimated that Godot usage had increased by +144% since 2020, demonstrating strong adoption among developers worldwide. (VG Insights)
 
-        source : https://app.sensortower.com/vgi/assets/reports/The_Big_Game_Engines_Report_of_2025.pdf 
+        source : https://app.sensortower.com/vgi/assets/reports/The_Big_Game_Engines_Report_of_2025.pdf
 
     - On Steam, there are between 450,000 and 1.3 million owners of the Godot engine. (SteamDB)
 
@@ -78,7 +78,7 @@
     - One notable success using the Godot engine is Cassette Beasts, an open-world RPG developed by Bytten Studio and released in 2023.
     - The game received strong critical acclaim for its visual design, innovative monster-fusion system, and overall gameplay quality. It was entirely developed using the Godot engine,demonstrating that the open-source tool can deliver professional, commercial-level projects.
     - Cassette Beasts became a reference point in the Godot community and helped increase visibility and credibility for the engine among indie developers. (PC Gamer)
-    
+
     source : https://www.pcgamer.com/cassette-beasts-is-the-best-pokemon-game-in-years-and-its-not-even-a-pokemon-game/
 
 ## Stakeholders
