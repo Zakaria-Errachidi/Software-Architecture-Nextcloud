@@ -27,8 +27,8 @@ source: [godot_engine](https://docs.godotengine.org/en/stable/getting_started/in
 Godot is an engine made using C++ as its main language, but built with SCons and not the typical Cmake,
 because they wanted the most *cross platform and language* friendly possible.
 
-sources: [godot_engine](https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons)
-[godot_engine](https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html)
+sources: [godot_engine_faq](https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons)
+[godot_engine_index](https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html)
 
 However, because of the philosophie of the engine, the supported languages are way more diverse, we can use:
 
@@ -36,9 +36,9 @@ However, because of the philosophie of the engine, the supported languages are w
 - C#
 - GDScript, an independent homemade language, who look like Python but optimized for the Godot Engine.
 
-sources: [godot_engine](https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html)
+sources: [godot_engine_language](https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html)
 [wikipedia](https://en.wikipedia.org/wiki/Godot_(game_engine))
-[godot_engine](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)
+[godot_engine_gdscript](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)
 
 In addition, there are A LOT of other community supported languages made using the official GDExtension, such as:
 
