@@ -41,27 +41,26 @@ It has had an impact around the world such as in UK, Kenya, India, Vietnam, Loui
 
 ## Stakeholders
 
-+ Who initiated the project?
-+ Who are the main current contributors?
-+ Who are the main users?
-+ How is organized the community? (forums, mailing list, web site, etc)
+- Who initiated the project?
+- Who are the main current contributors?
+- Who are the main users?
+- How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
-+ Project timeline (with key dates)
-+ Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-+ Main technical changes over time
-+ Main functional changes over time
+- Project timeline (with key dates)
+- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+- Main technical changes over time
+- Main functional changes over time
 
 ## Development process
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-+ How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-+ Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-+ Who decides what's in a release?
-+ Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
-
+- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+- Who decides what's in a release?
+- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
 
@@ -71,5 +70,5 @@ It has had an impact around the world such as in UK, Kenya, India, Vietnam, Loui
 
 ## Conclusion
 
-*Your opinion about the software, its design, its evolution, etc. 
+*Your opinion about the software, its design, its evolution, etc.
 Was it easy to contribute?*
