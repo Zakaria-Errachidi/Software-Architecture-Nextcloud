@@ -37,6 +37,7 @@ as of the end of 2024, Scratch had 140 million registered users and welcomed 21.
 
 As Scratch is primarily a learning tool for children and beginner programmer, it shines when used to teach,
 as [this study](https://www.researchgate.net/publication/378975555) shows.
+It has a mondial impact such as in UK, Kenya, India, Vietnam, Louisiana and Brazil.
 
 ## Stakeholders
 
