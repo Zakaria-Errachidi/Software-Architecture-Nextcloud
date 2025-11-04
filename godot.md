@@ -3,7 +3,7 @@
 > This work assumes that the open source software is also
 > openly developed, which means that the software under development,
 > the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab). 
+> interested (so the project is hosted on a platform such as github or gitlab).
 
 *Nathan Fastyn, Whitney Wable, Laura Yapo, Thomas Dubleumortier.*
 
@@ -20,11 +20,8 @@
     Godot enables you to code in GDScript which is a Godot specific language, C# or even C++ or other languages if you have GDExtension.
 
     source: https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html
-    
 
 - What are the main technologies used?
-
-
 
     Godot is an engine made using C++ as its main language, but built with SCons and not the typical Cmake,
     because they wanted the most *cross platform and language* friendly possible.
@@ -32,8 +29,7 @@
     source: https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons
     https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html
 
-
-    However, because of the philosophie of the engine, the supported languages are way more diverse, we can use: 
+    However, because of the philosophie of the engine, the supported languages are way more diverse, we can use:
 
     - C++
     - C#
@@ -43,8 +39,7 @@
     https://en.wikipedia.org/wiki/Godot_(game_engine)
     https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html
 
-
-    In addition, there are A LOT of other community supported languages made using the official GDExtension, such as: 
+    In addition, there are A LOT of other community supported languages made using the official GDExtension, such as:
 
     - Python
     - Rust
@@ -56,15 +51,13 @@
     source: https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
     https://en.wikipedia.org/wiki/Godot_(game_engine)
 
-
     Again Godot aims to be usable on any kind of device, so they decided to use the most platform independent Rendering Engine:
 
     - OpenGL
     - Vulkan
-    - Direct3D 12 
+    - Direct3D 12
 
     source: https://docs.godotengine.org/en/stable/about/faq.html
-
 
 - Approximate number of users (if possible)
 
@@ -78,7 +71,7 @@
 
     - On Steam, there are between 450,000 and 1.3 million owners of the Godot engine. (SteamDB)
 
-        source : https://steamdb.info/app/404790/charts/ 
+        source : https://steamdb.info/app/404790/charts/
 
 - Success story: one particularly successful use of the software
 
