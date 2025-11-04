@@ -10,6 +10,7 @@
 ## Context
 
 ### What is the purpose of the software?
+
     Godot is a 3D/2D game engine designed to cater to most types of projects, as a general purpose engine.
 
     While you can create console games with it, there is no open source console export due to licensing problems making such use of Godot very hard.
