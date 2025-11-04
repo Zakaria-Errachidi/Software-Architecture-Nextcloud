@@ -44,7 +44,7 @@ Sources :
 - [Visual Studio Code documentation officielle](https://code.visualstudio.com/docs)  
 - [informatiquenews](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)
 
-### **Success Story**
+### Success Story
 
 VS Code a révolutionné le développement logiciel grâce à sa **rapidité, sa modularité et l'intégration de l'intelligence artificielle via GitHub Copilot**. Adopté par des équipes professionnelles et des projets open source du monde entier, il se distingue par sa **compatibilité multiplateforme** et son **écosystème d'extensions riche**, garantissant son évolution constante et sa pérennité.
 
