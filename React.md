@@ -18,13 +18,13 @@
 ### What are the main technologies used?
 React is mostly built with JavaScript   and sometimes we use TypeScript for bigger project , some key thing that help us   when we work with React:
 
-Components : we can split the interface into small, reusable pieces
+**Components** : we can split the interface into small, reusable pieces
 
-Virtual DOM :only the necessary parts are updated, keeping our apps fast
+**Virtual DOM ** :only the necessary parts are updated, keeping our apps fast
 
-One-way data flow: It helps us manage our apps data in a predictable way
+**One-way data flow** : It helps us manage our apps data in a predictable way
 
-JSX syntax: lets us write HTML-like code inside JavaScript, which is cleaner for our UI.
+**JSX syntax** : lets us write HTML-like code inside JavaScript, which is cleaner for our UI.
 
 we also use tools like React Router for navigation, Redux for state management, and frameworks like Next.js for server-side rendering or advanced features.
 ### Approximate number of users :
