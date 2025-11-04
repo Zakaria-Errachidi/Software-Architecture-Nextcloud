@@ -9,7 +9,7 @@
 
 ## Context
 
-+ What is the purpose of the software?
+- What is the purpose of the software?
     Godot is a 3D/2D game engine designed to cater to most types of projects, as a general purpose engine.
 
     While you can create console games with it, there is no open source console export due to licensing problems making such use of Godot very hard.
@@ -22,7 +22,7 @@
     source: https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html
     
 
-+ What are the main technologies used?
+- What are the main technologies used?
 
 
 
@@ -66,7 +66,7 @@
     source: https://docs.godotengine.org/en/stable/about/faq.html
 
 
-+ Approximate number of users (if possible)
+- Approximate number of users (if possible)
 
     - The exact number of Godot engine users is not officially published. On Android, there are more than 300 applications using the Godot library in 2025. (AppBrain)
 
@@ -80,7 +80,7 @@
 
         source : https://steamdb.info/app/404790/charts/ 
 
-+ Success story: one particularly successful use of the software
+- Success story: one particularly successful use of the software
 
     - One notable success using the Godot engine is Cassette Beasts, an open-world RPG developed by Bytten Studio and released in 2023.
     - The game received strong critical acclaim for its visual design, innovative monster-fusion system, and overall gameplay quality. It was entirely developed using the Godot engine,demonstrating that the open-source tool can deliver professional, commercial-level projects.
@@ -90,17 +90,17 @@
 
 ## Stakeholders
 
-+ Who initiated the project?
-+ Who are the main current contributors?
-+ Who are the main users?
-+ How is organized the community? (forums, mailing list, web site, etc)
+- Who initiated the project?
+- Who are the main current contributors?
+- Who are the main users?
+- How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
-+ Project timeline (with key dates)
-+ Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-+ Main technical changes over time
-+ Main functional changes over time
+- Project timeline (with key dates)
+- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+- Main technical changes over time
+- Main functional changes over time
 
 ## Development process
 
