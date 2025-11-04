@@ -20,7 +20,7 @@ React is mostly built with JavaScript   and sometimes we use TypeScript for bigg
 
 **Components** : we can split the interface into small, reusable pieces
 
-**Virtual DOM ** :only the necessary parts are updated, keeping our apps fast
+**Virtual DOM** :only the necessary parts are updated, keeping our apps fast
 
 **One-way data flow** : It helps us manage our apps data in a predictable way
 
