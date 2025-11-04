@@ -44,25 +44,26 @@ https://citrusbug.com/blog/react-statistics/
 
 ### Success story: 
 React is used in multiple other big companies, as well as a lot of personal projects.
-Facebook:
+
+**Facebook**:
 pioneered React to manage a complex, dynamic UI through reusable components.
 
-Airbnb : 
+**Airbnb** : 
 Adopted React to speed up its site and improve engagement and conversion.
 
-Netflix : 
+**Netflix** : 
 Used React to create a fast, universal interface that handles massive traffic efficiently.
 
-Instagram :  
+**Instagram** :  
 Built its web app with React for real-time, seamless updates and responsiveness.
 
-WhatsApp
+**WhatsApp**
 Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
 
-Uber :
+**Uber** :
 Applied React to process real-time data and ensure smooth, responsive interactions.
 
-Reddit :
+**Reddit** :
 switched to React to simplify its UI, achieving faster loads and smoother navigation.
 
 source :
