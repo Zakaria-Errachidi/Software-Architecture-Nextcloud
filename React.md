@@ -11,11 +11,11 @@
 
 ## Context
 
-+ What is the purpose of the software?
+###What is the purpose of the software?
   React is an open source front-end javaScript library and it is a tool that helps us build websites and apps that feel  interactive. With React our web pages can update in real time without needing to refresh , which makes the experience much better for users. It allows us to break the interface into small and reusable component , so we can manage and scale our code more easily. One of the coolest things is the Virtual DOM which only update the parts of the page that change this keep our apps fast and responsive.
    
    source : (https://medium.com/@darshana_18428/exploring-reactjs-development-case-studies-success-stories-bd3d47fd6254)
-+ What are the main technologies used?
+### What are the main technologies used?
  React is mostly built with JavaScript   and sometimes we use TypeScript for bigger project , some key thing that help us   when we work with React:
 
     Components : we can split the interface into small, reusable pieces
@@ -27,7 +27,7 @@
     JSX syntax: lets us write HTML-like code inside JavaScript, which is cleaner for our UI.
 
     we also use tools like React Router for navigation, Redux for state management, and frameworks like Next.js for server-side rendering or advanced features.
-+ Approximate number of users :
+### Approximate number of users :
     From what we have read, React is hugely popular. Here is what we found:
 
      over 11 million websites use React.
@@ -38,13 +38,22 @@
     source :https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj?
 
 
-+ Success story: 
-  We can look at Instagram as an example of React in action :
-
-   Instagram uses React for its web and mobile apps. By using React Instagram was able to break its interface into  reusable components  which make it much easier for the developer to add new feature quickly and maintain the app efficiently.
-    The Virtual DOM in react ensures that only the parts of the screen that change are updated , keeping the app fast and smooth even with millions of users interacting at the same time. React also allowed instagram to reuse code across web and mobile platforms saving a lot of development time and keeping the experience consistent for everyone
-
-source : https://www.krishaweb.com/blog/top-real-world-applications-built-with-reactjs
+### Success story: 
+####Facebook
+ pioneered React to manage a complex, dynamic UI through reusable components.
+####Airbnb 
+adopted React to speed up its site and improve engagement and conversion.
+####Netflix
+ used React to create a fast, universal interface that handles massive traffic efficiently.
+####Instagram 
+built its web app with React for real-time, seamless updates and responsiveness.
+####WhatsApp
+ Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
+####Uber
+ applied React to process real-time data and ensure smooth, responsive interactions.
+####Reddit
+ switched to React to simplify its UI, achieving faster loads and smoother navigation.
+source : https://www.appclonescript.com/react-success-transforming-global-businesses/
 
 ## Stakeholders
 
