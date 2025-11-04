@@ -57,7 +57,7 @@ Used React to create a fast, universal interface that handles massive traffic ef
 **Instagram** :  
 Built its web app with React for real-time, seamless updates and responsiveness.
 
-**WhatsApp**
+**WhatsApp** :
 Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
 
 **Uber** :
