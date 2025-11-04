@@ -48,7 +48,7 @@ Sources :
 
 VS Code a révolutionné le développement logiciel grâce à sa **rapidité, sa modularité et l'intégration de l'intelligence artificielle via GitHub Copilot**. Adopté par des équipes professionnelles et des projets open source du monde entier, il se distingue par sa **compatibilité multiplateforme** et son **écosystème d'extensions riche**, garantissant son évolution constante et sa pérennité.
 
-#### **Points forts de la version 1.105 (Septembre 2025)**
+### Points forts de la version 1.105 (Septembre 2025)
 
 1. **Productivité et AI intégrée**
    Le **Plan Agent** permet de planifier les tâches complexes avant le codage. Les **Subagents** et **Handoffs** automatisent et orchestrent les workflows dans le chat, tandis que l'intégration avec **OpenAI Codex** et **GitHub Copilot CLI** facilite la gestion des sessions AI locales et cloud.
