@@ -13,7 +13,7 @@ Sources :
 - [Visual Studio Code documentation officielle](https://code.visualstudio.com/docs)  
 - [Présentation complète VS Code Edutechwiki](https://edutechwiki.unige.ch/fr/Visual_studio_code#Note_sur_la_version)
 
-### **Quelles sont les principales technologies utilisées ?**
+### Quelles sont les principales technologies utilisées ?
 
 Les principales technologies utilisées dans Visual Studio Code (VSCode) sont Electron, TypeScript, Node.js, le moteur Monaco Editor et un grand écosystème d’extensions dédiées aux langages comme Python, JavaScript et Docker. VSCode s’appuie sur une architecture modulaire, permettant d’exécuter l’application sur différentes plateformes et de l’étendre facilement par des extensions.
 
