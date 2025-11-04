@@ -4,7 +4,7 @@
 
 ## Contexte
 
-### **Quel est le but du logiciel ?**
+### Quel est le but du logiciel ?
 
 Visual Studio Code est un éditeur de texte gratuit, open source et multiplateforme, conçu par Microsoft. Il offre la possibilité d'écrire, d'éditer, de déboguer et de gérer le versionnement du code source dans divers langages de programmation. Son but principal est *de fournir un environnement rapide, léger, modulable et enrichi de nombreuses extensions pour soutenir les développeurs dans leur travail quotidien.*
 
