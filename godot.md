@@ -11,76 +11,76 @@
 
 ### What is the purpose of the software?
 
-    Godot is a 3D/2D game engine designed to cater to most types of projects, as a general purpose engine.
+Godot is a 3D/2D game engine designed to cater to most types of projects, as a general purpose engine.
 
-    While you can create console games with it, there is no open source console export due to licensing problems making such use of Godot very hard.
-    Godot has a fully fledged game editor alongside many tools to help answer most common needs,
-    such as an animation editor, a code editor, a debugger or a shader editor.
+While you can create console games with it, there is no open source console export due to licensing problems making such use of Godot very hard.
+Godot has a fully fledged game editor alongside many tools to help answer most common needs,
+such as an animation editor, a code editor, a debugger or a shader editor.
 
-    Godot also supports assets from external programs, like 3D scenes from Blender or even has plugins to code in VS code for GDScript and C#.
-    Godot enables you to code in GDScript which is a Godot specific language, C# or even C++ or other languages if you have GDExtension.
+Godot also supports assets from external programs, like 3D scenes from Blender or even has plugins to code in VS code for GDScript and C#.
+Godot enables you to code in GDScript which is a Godot specific language, C# or even C++ or other languages if you have GDExtension.
 
-    source: [https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html]
+source: [https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html]
 
 ### What are the main technologies used?
 
-    Godot is an engine made using C++ as its main language, but built with SCons and not the typical Cmake,
-    because they wanted the most *cross platform and language* friendly possible.
+Godot is an engine made using C++ as its main language, but built with SCons and not the typical Cmake,
+because they wanted the most *cross platform and language* friendly possible.
 
-    source: [https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons]
-    [https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html]
+source: [https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons]
+[https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html]
 
-    However, because of the philosophie of the engine, the supported languages are way more diverse, we can use:
+However, because of the philosophie of the engine, the supported languages are way more diverse, we can use:
 
-    - C++
-    - C#
-    - GDScript, an independent homemade language, who look like Python but optimized for the Godot Engine.
+- C++
+- C#
+- GDScript, an independent homemade language, who look like Python but optimized for the Godot Engine.
 
-    source: [https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html]
-    [https://en.wikipedia.org/wiki/Godot_(game_engine)]
-    [https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html]
+source: [https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html]
+[https://en.wikipedia.org/wiki/Godot_(game_engine)]
+[https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html]
 
-    In addition, there are A LOT of other community supported languages made using the official GDExtension, such as:
+In addition, there are A LOT of other community supported languages made using the official GDExtension, such as:
 
-    - Python
-    - Rust
-    - JavaScript
-    - D
-    - Nim
-    - Lua, and others...
+- Python
+- Rust
+- JavaScript
+- D
+- Nim
+- Lua, and others...
 
-    source: [https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html]
-    [https://en.wikipedia.org/wiki/Godot_(game_engine)]
+source: [https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html]
+[https://en.wikipedia.org/wiki/Godot_(game_engine)]
 
-    Again Godot aims to be usable on any kind of device, so they decided to use the most platform independent Rendering Engine:
+Again Godot aims to be usable on any kind of device, so they decided to use the most platform independent Rendering Engine:
 
-    - OpenGL
-    - Vulkan
-    - Direct3D 12
+- OpenGL
+- Vulkan
+- Direct3D 12
 
-    source: [https://docs.godotengine.org/en/stable/about/faq.html]
+source: [https://docs.godotengine.org/en/stable/about/faq.html]
 
 ### Approximate number of users (if possible)
 
-    - The exact number of Godot engine users is not officially published. On Android, there are more than 300 applications using the Godot library in 2025. (AppBrain)
+- The exact number of Godot engine users is not officially published. On Android, there are more than 300 applications using the Godot library in 2025. (AppBrain)
 
-        source : [https://www.appbrain.com/stats/libraries/details/godot/godot]
+source : [https://www.appbrain.com/stats/libraries/details/godot/godot]
 
-    - A 2025 report estimated that Godot usage had increased by +144% since 2020, demonstrating strong adoption among developers worldwide. (VG Insights)
+- A 2025 report estimated that Godot usage had increased by +144% since 2020, demonstrating strong adoption among developers worldwide. (VG Insights)
 
-        source : [https://app.sensortower.com/vgi/assets/reports/The_Big_Game_Engines_Report_of_2025.pdf]
+source : [https://app.sensortower.com/vgi/assets/reports/The_Big_Game_Engines_Report_of_2025.pdf]
 
-    - On Steam, there are between 450,000 and 1.3 million owners of the Godot engine. (SteamDB)
+- On Steam, there are between 450,000 and 1.3 million owners of the Godot engine. (SteamDB)
 
-        source : [https://steamdb.info/app/404790/charts/]
+source : [https://steamdb.info/app/404790/charts/]
 
 ### Success story: one particularly successful use of the software
 
-    - One notable success using the Godot engine is Cassette Beasts, an open-world RPG developed by Bytten Studio and released in 2023.
-    - The game received strong critical acclaim for its visual design, innovative monster-fusion system, and overall gameplay quality. It was entirely developed using the Godot engine,demonstrating that the open-source tool can deliver professional, commercial-level projects.
-    - Cassette Beasts became a reference point in the Godot community and helped increase visibility and credibility for the engine among indie developers. (PC Gamer)
+- One notable success using the Godot engine is Cassette Beasts, an open-world RPG developed by Bytten Studio and released in 2023.
+- The game received strong critical acclaim for its visual design, innovative monster-fusion system, and overall gameplay quality. It was entirely developed using the Godot engine,demonstrating that the open-source tool can deliver professional, commercial-level projects.
+- Cassette Beasts became a reference point in the Godot community and helped increase visibility and credibility for the engine among indie developers. (PC Gamer)
 
-    source : [https://www.pcgamer.com/cassette-beasts-is-the-best-pokemon-game-in-years-and-its-not-even-a-pokemon-game/]
+source : [https://www.pcgamer.com/cassette-beasts-is-the-best-pokemon-game-in-years-and-its-not-even-a-pokemon-game/]
 
 ## Stakeholders
 
