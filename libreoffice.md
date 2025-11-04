@@ -13,8 +13,11 @@
 
 ### What is the purpose of the software?  
 
+The primary purpose of the free and open-source software LibreOffice is to serve as a powerful office suite that enhances user creativity and productivity. 
+It is designed to be a complete set of office tools, including applications for word processing (Writer), spreadsheets (Calc), presentations (Impress), drawings and diagrams (Draw), database management (Base), and mathematical formulas (Math). 
+It is built to be a reliable and versatile alternative to other office suites, supporting the modern, open OpenDocument Format (ODF) natively while also maintaining compatibility with other major formats, such as those used by Microsoft Office.
 
-Sources :  
+Sources :
 - https://www.libreoffice.org/discover/libreoffice/  
 - https://www.libreoffice.org/about-us/who-are-we/  
 
@@ -26,7 +29,7 @@ The graphical user interface relies on the VCL (Visual Class Library), which abs
 
 For document formats, LibreOffice uses ODF (OpenDocument Format), an XML-based standard. Scripting and automation can be done in Python, LibreOffice Basic, or JavaScript through the UNO API.
 
-Sources :  
+Sources :
 - https://christopher5106.github.io/office/2015/12/06/openoffice-libreoffice-automate-your-office-tasks-with-python-macros.html  
 - https://api.libreoffice.org/  
 
@@ -34,7 +37,7 @@ Sources :
 ### Approximate number of users (if possible)  
 
 The Document Foundation estimates that there are 200 million active LibreOffice users worldwide; approximately 25% are students and 10% are Linux users, who usually find LibreOffice as part of their preferred distribution.
-Source:  
+Source:
 - “LibreOffice: A history of document freedom” – https://opensource.com/article/18/9/libreoffice-history  
 
 ### Success story: one particularly successful use of the software  
@@ -50,7 +53,7 @@ In 2013, the National Office for the Judiciary (NOJ) was established to manage I
 The migration process was smooth — e-learning materials were developed using Moodle, and in-house support capabilities (L1/L2) were built. The courts also adopted Alfresco as their document management system because of its strong integration with LibreOffice.
 
 Today, LibreOffice runs on about 8,000 desktops nationwide, with fewer than 5% still using Microsoft Office for specific applications (like accounting).
-Source:  
+Source:
 - https://mautic.collaboraoffice.com/asset/10:use-cases-libreoffice-successespdf  
 
 ## Stakeholders
