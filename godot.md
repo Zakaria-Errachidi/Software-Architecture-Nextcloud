@@ -26,8 +26,8 @@
     Godot is an engine made using C++ as its main language, but built with SCons and not the typical Cmake,
     because they wanted the most *cross platform and language* friendly possible.
 
-    source: https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons
-    https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html
+    source: [https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons]
+    [https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html]
 
     However, because of the philosophie of the engine, the supported languages are way more diverse, we can use:
 
@@ -35,9 +35,9 @@
     - C#
     - GDScript, an independent homemade language, who look like Python but optimized for the Godot Engine.
 
-    source: https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
-    https://en.wikipedia.org/wiki/Godot_(game_engine)
-    https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html
+    source: [https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html]
+    [https://en.wikipedia.org/wiki/Godot_(game_engine)]
+    [https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html]
 
     In addition, there are A LOT of other community supported languages made using the official GDExtension, such as:
 
@@ -48,8 +48,8 @@
     - Nim
     - Lua, and others...
 
-    source: https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html
-    https://en.wikipedia.org/wiki/Godot_(game_engine)
+    source: [https://docs.godotengine.org/en/stable/tutorials/scripting/other_languages.html]
+    [https://en.wikipedia.org/wiki/Godot_(game_engine)]
 
     Again Godot aims to be usable on any kind of device, so they decided to use the most platform independent Rendering Engine:
 
@@ -57,21 +57,21 @@
     - Vulkan
     - Direct3D 12
 
-    source: https://docs.godotengine.org/en/stable/about/faq.html
+    source: [https://docs.godotengine.org/en/stable/about/faq.html]
 
 - Approximate number of users (if possible)
 
     - The exact number of Godot engine users is not officially published. On Android, there are more than 300 applications using the Godot library in 2025. (AppBrain)
 
-        source : https://www.appbrain.com/stats/libraries/details/godot/godot
+        source : [https://www.appbrain.com/stats/libraries/details/godot/godot]
 
     - A 2025 report estimated that Godot usage had increased by +144% since 2020, demonstrating strong adoption among developers worldwide. (VG Insights)
 
-        source : https://app.sensortower.com/vgi/assets/reports/The_Big_Game_Engines_Report_of_2025.pdf
+        source : [https://app.sensortower.com/vgi/assets/reports/The_Big_Game_Engines_Report_of_2025.pdf]
 
     - On Steam, there are between 450,000 and 1.3 million owners of the Godot engine. (SteamDB)
 
-        source : https://steamdb.info/app/404790/charts/
+        source : [https://steamdb.info/app/404790/charts/]
 
 - Success story: one particularly successful use of the software
 
@@ -79,7 +79,7 @@
     - The game received strong critical acclaim for its visual design, innovative monster-fusion system, and overall gameplay quality. It was entirely developed using the Godot engine,demonstrating that the open-source tool can deliver professional, commercial-level projects.
     - Cassette Beasts became a reference point in the Godot community and helped increase visibility and credibility for the engine among indie developers. (PC Gamer)
 
-    source : https://www.pcgamer.com/cassette-beasts-is-the-best-pokemon-game-in-years-and-its-not-even-a-pokemon-game/
+    source : [https://www.pcgamer.com/cassette-beasts-is-the-best-pokemon-game-in-years-and-its-not-even-a-pokemon-game/]
 
 ## Stakeholders
 
