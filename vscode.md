@@ -47,7 +47,7 @@ Sources :
 ### Success Story
 
 En 2025, **Visual Studio et VS Code** rassemblent une immense communauté de plus de **50 millions de développeurs** dans le monde, unis autour d’un écosystème open source riche et vivant, avec plus de **100 000 extensions** créées par des passionnés.
-De son côté, **Visual Studio Code**, qui célèbre ses **10 ans**, s’est imposé comme un éditeur **léger, rapide et entièrement personnalisable**, pensé pour que chaque développeur puisse créer son propre environnement de travail, une approche qui, aujourd’hui, se combine à la **puissance de l’intelligence artificielle** pour façonner l’avenir du développement logiciel.
+De son côté, **Visual Studio Code**, qui célèbre ses **10 ans**, s’est imposé comme un éditeur **léger, rapide et entièrement personnalisable**, pensé pour que chaque développeur puisse créer son propre environnement de travail, une approche qui, aujourd'hui, se combine à la **puissance de l’intelligence artificielle** pour façonner l'avenir du développement logiciel.
 
 Source:
 
