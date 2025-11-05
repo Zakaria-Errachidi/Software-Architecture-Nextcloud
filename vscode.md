@@ -23,9 +23,7 @@ Electron : Framework permettant de développer des applications multiplateformes
 
 - [Documentation officielle Electron](https://electronjs.org/fr/docs/latest/)  
 
-
 TypeScript : La majeure partie du code source de VSCode est écrite en TypeScript, offrant la sécurité du typage pour JavaScript.
-
 
 - [Ressources TypeScript](https://www.typescriptlang.org/)  
 
@@ -35,7 +33,7 @@ Node.js : Utilisé pour gérer les interactions côté serveur et les API systè
 
 Monaco Editor : Cœur du moteur d’édition, utilisé pour la coloration syntaxique, l’IntelliSense et d’autres fonctionnalités avancées.
 
-- [Site officiel de monaco editor](https://microsoft.github.io/monaco-editor/) 
+- [Site officiel Monaco Editor](https://microsoft.github.io/monaco-editor/) 
 
 Extensions : VSCode propose des extensions pour Python, Jupyter, Docker, Kubernetes, Git et bien d’autres, qui enrichissent l’éditeur et l’adaptent à chaque besoin.
 
