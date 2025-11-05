@@ -2,6 +2,7 @@
     "version": "0.1",
     "language": "en",
     "words": [
+     cspell.json
         "Ressources",
         "officiel",
         "Exemple",
@@ -184,6 +185,12 @@
         "soutien",
         "grandes",
         "entreprises",
+        "Kylian",
+        "Nassiri",
+        "Michalak",
+        "Theo",
+        "Castre",
+        "Blockly",
         "gdscript",
         "appbrain",
         "Fastyn",
@@ -219,7 +226,26 @@
         "approche",
         "aujourd'hui",
         "façonner",
-        "l'avenir"
+        "l'avenir",
+        "Moodle",
+        "MonoGame",
+        "Queste",
+        "Davion",
+        "Manon",
+        "Krzyszkowiak",
+        "Bocquet",
+        "Guénhaël",
+        "HLSL",
+        "Stardew",
+        "Barone",
+        "José",
+        "Farias",
+        "Reiss",
+        "Silverlight",
+        "Spilman",
+        "Wikipédia",
+        "Codemag",
+        "Godot"
     ],
     "flagWords": []
 }
