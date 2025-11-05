@@ -9,24 +9,19 @@
 
 ## Context
 
-
 ### What is the purpose of the software?
 
-- C'est un logiciel libre de retouche, de composition et de création d’images numériques.
-    
-    - Il permet d’éditer des photos, de créer des dessins, de réaliser des montages ou encore de produire des éléments graphiques pour le web et l’impression. [source](https://www.gimp.org/downloads)
-    - C’est l’alternative libre et open source à Adobe Photoshop.
-    - GIMP est utilisé aussi bien par des graphistes, photographes, illustrateurs que des développeurs pour le traitement d’images.
-
+C'est un logiciel libre de retouche, de composition et de création d’images numériques.Il permet d’éditer des photos, de créer des dessins, de réaliser des montages ou encore de produire des éléments graphiques pour le web et l’impression. [source](https://www.gimp.org/downloads)
+C’est l’alternative libre et open source à Adobe Photoshop.
+GIMP est utilisé aussi bien par des graphistes, photographes, illustrateurs que des développeurs pour le traitement d’images.
 
 ### What are the main technologies used?
 
-- C'est principalement écrit en langage C,il y aussi Python, Scheme, Script-Fu, Perl
-    
-    - Voici l'interface graphique : GTK (GIMP Toolkit)
-    - Voici les plateformes supportées : Windows, macOS, Linux
-Source : [source1](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [source2](https://fr.wikipedia.org/wiki/GDK) / [source3](https://www.gimp.org/downloads/)
+C'est principalement écrit en langage C,il y aussi Python, Scheme, Script-Fu, Perl.
+Voici l'interface graphique : GTK (GIMP Toolkit).
+Voici les plateformes supportées : Windows, macOS, Linux.
 
+Source : [source1](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [source2](https://fr.wikipedia.org/wiki/GDK) / [source3](https://www.gimp.org/downloads/)
 
 ### Approximate number of users (if possible)
 
@@ -35,7 +30,6 @@ Le nombre total d'utilisateurs du logiciel GIMP (GNU Image Manipulation Program)
 Par ailleurs, selon **ElectroIQ**, plus de **1 800 entreprises** utilisent GIMP, bien que ce chiffre reflète uniquement l'usage en contexte professionnel et ne permette pas d'évaluer l'adoption individuelle du logiciel ([ElectroIQ, 2025](https://electroiq.com/stats/photoshop-vs-gimp-statistics.com)).
 
 Ainsi, selon les données disponibles, l'usage individuel de GIMP pourrait se chiffrer à **plusieurs dizaines de milliers voire plusieurs centaines de milliers d'utilisateurs**, mais aucune statistique officielle ne permet de confirmer ce nombre. Ces estimations illustrent néanmoins l'importance et la diffusion du logiciel dans le domaine de la retouche et de la création d'images numériques.
-
 
 ### Success story: one particularly successful use of the software
 
