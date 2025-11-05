@@ -34,17 +34,16 @@ A fourth attempt occurred in [2019-2020](https://gitlab.univ-artois.fr/m1-2019-2
 
 The year, the students are free to choose any open source software at least 5 years old.
 
-- Software 1
-- Software 2
-- Software 3
-- Software 4
-- Software 5
-- Software 6
-- Software 7
-- Software 8
-- Software 9
-- Software 10
-- Software 11
+- Gimp
+- Godot
+- Libre Office
+- Mattermost
+- MonoGame
+- NextCloud
+- Odoo
+- React
+- Scratch
+- VScode
 
 A side objective of this project is to use git/gitlab in a non programming setting, and to practice code reviews and [dictator and lieutenant git workflow](https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows). The students who are not yet familiar with the university's instance of gitlab or git may want to take a look at the [forge How To](forgehowto.md).
 
