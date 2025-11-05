@@ -33,13 +33,11 @@ Node.js : Utilisé pour gérer les interactions côté serveur et les API systè
 
 Monaco Editor : Cœur du moteur d’édition, utilisé pour la coloration syntaxique, l’IntelliSense et d’autres fonctionnalités avancées.
 
-- [Site officiel Monaco Editor](https://microsoft.github.io/monaco-editor/) 
+- [Site officiel Monaco Editor](https://microsoft.github.io/monaco-editor/)
 
 Extensions : VSCode propose des extensions pour Python, Jupyter, Docker, Kubernetes, Git et bien d’autres, qui enrichissent l’éditeur et l’adaptent à chaque besoin.
 
 - [Exemple ressources extensions](https://kinsta.com/fr/blog/vscode-extensions/)
-
-
 
 Sources :
 
