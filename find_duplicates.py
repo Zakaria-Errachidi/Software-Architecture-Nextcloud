@@ -11,4 +11,3 @@ with open(sys.argv[1], "r") as f:
     if len(duplicates):
         print(*duplicates, sep="\n")
         exit(1)
-
