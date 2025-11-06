@@ -2,10 +2,7 @@
 
 [GIMP](https://gitlab.gnome.org/GNOME/gimp)
 
-- *Er Rabhi Ilies*
-- *Ouzani Mohamed*
-- *Berrah Yacine*
-- *Oulamara Amayas*
+*Er Rabhi Ilies,Ouzani Mohamed,Berrah Yacine, Oulamara Amayas.*
 
 ## Context
 
