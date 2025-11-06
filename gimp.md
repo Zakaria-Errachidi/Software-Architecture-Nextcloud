@@ -46,7 +46,17 @@ The project later became part of the GNU Project and is officially known as the 
 
 - Who are the main current contributors?
 - Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The GIMP community is highly active and globally distributed. It is organized through several platforms:
+Official website for news, documentation, and downloads → gimp.org
+Discussion forums and chats:
+GIMP Discourse Forum (main community hub)
+Matrix/IRC channels for developers and users
+Discord and social media channels for real-time discussions
+Mailing lists: formerly used, but discontinued in October 2022 and replaced by modern discussion forums.
+Community contributions include bug reporting, translations, tutorials, plugin development, and artwork.
+[source](https://www.gimp.org/discuss.html?utm_source=chatgpt.com)
 
 ## Evolution of the project
 
