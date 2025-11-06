@@ -5,7 +5,8 @@
 
 ## Context  
 
-**What is the purpose of the software?**  
+### What is the purpose of the software?
+
 [Visual Studio Code (VS Code)](https://code.visualstudio.com/) is a **free, open-source, cross-platform source-code editor** developed by Microsoft.  
 It enables developers to write, edit, debug, and manage version control across a wide range of programming languages.  
 
@@ -16,7 +17,7 @@ Its main goal is to provide a **fast, lightweight, and extensible environment** 
 - [VS Code Overview on Edutechwiki](https://edutechwiki.unige.ch/en/Visual_Studio_Code)
 
 
-##  Main Technologies Used  
+### What are the main technologies used?
 
 VS Code is built using several core technologies that make it powerful and flexible:
 
@@ -32,7 +33,7 @@ VS Code is built using several core technologies that make it powerful and flexi
 - [Why VS Code?](https://code.visualstudio.com/docs/editor/whyvscode)
 
 
-## Approximate Number of Users  
+### Approximate number of users (if possible)
 
 As of 2025, **Visual Studio Code has around 50 million active monthly users**, making it one of the world’s most popular and influential code editors.  
 Microsoft announced this milestone during the **Build 2025 Developer Conference**, highlighting the tool’s leading role in modern software development.
@@ -42,7 +43,7 @@ Microsoft announced this milestone during the **Build 2025 Developer Conference*
 - [Visual Studio and VS Code Reach 50 Million Developers](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)
 
 
-## Success Story  
+### Success story: one particularly successful use of the software
 
 In 2025, **Visual Studio and Visual Studio Code** bring together a massive community of over **50 million developers worldwide**, supported by a vibrant open-source ecosystem with more than 100,000 extensions.  
 
