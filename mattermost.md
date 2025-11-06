@@ -13,30 +13,30 @@ Sources: [https://mattermost.com/platform-overview/](https://mattermost.com/plat
 
 ### What are the main technologies used?
 
-    - Backend: Written in [Go](https://go.dev/), providing high performance and concurrent processing
-    - Frontend: [React](https://react.dev/)-based web application
-    - Desktop Apps: built with [Electron](https://www.electronjs.org/)
-    - Mobile Apps: [React Native](https://reactnative.dev/)
-    - Database: [PostgreSQL](https://www.postgresql.org/) for primary data storage
-    - Search: [Elasticsearch](https://www.elastic.co/elasticsearch/) (optional) for advanced search capabilities
-    - File Storage: Local filesystem or cloud storage ([S3](https://aws.amazon.com/s3/), [MinIO](https://min.io/)) for media and attachments
-    - Caching: Built-in support for [Redis](https://redis.io/) for enhanced performance
-    - Source : [Mattermost Documentation website](https://docs.mattermost.com/deployment-guide/server/server-deployment-planning.html)
+- Backend: Written in [Go](https://go.dev/), providing high performance and concurrent processing
+- Frontend: [React](https://react.dev/)-based web application
+- Desktop Apps: built with [Electron](https://www.electronjs.org/)
+- Mobile Apps: [React Native](https://reactnative.dev/)
+- Database: [PostgreSQL](https://www.postgresql.org/) for primary data storage
+- Search: [Elasticsearch](https://www.elastic.co/elasticsearch/) (optional) for advanced search capabilities
+- File Storage: Local filesystem or cloud storage ([S3](https://aws.amazon.com/s3/), [MinIO](https://min.io/)) for media and attachments
+- Caching: Built-in support for [Redis](https://redis.io/) for enhanced performance
+- Source : [Mattermost Documentation website](https://docs.mattermost.com/deployment-guide/server/server-deployment-planning.html)
 
 ### Approximate number of users (if possible)
 
-    - Mattermost is used by over 800 organizations all around the world.
-    Amidst those organizations, some are well renowned, such as
-    [NASA](https://www.nasa.gov/),[Samsoung](https://www.samsung.com/),
-    [Bosch](https://www.bosch.fr/) or even the
-    [U.S. Air Force](https://www.airforce.com/).
-    - Unfortunately, no precise number of users is available on the net, since
-    each organization using Mattermost is not particularly willing to
-    communicate the number of employees regularly using Mattermost.
-    Furthermore, some organizations may use Mattermost internally without
-    informing the company responsible for the software's development and
-    its commercial use.
-    - Sources : [Mattermost's official website](https://mattermost.com/customers/)
+- Mattermost is used by over 800 organizations all around the world.
+Amidst those organizations, some are well renowned, such as
+[NASA](https://www.nasa.gov/),[Samsoung](https://www.samsung.com/),
+[Bosch](https://www.bosch.fr/) or even the
+[U.S. Air Force](https://www.airforce.com/).
+- Unfortunately, no precise number of users is available on the net, since
+each organization using Mattermost is not particularly willing to
+communicate the number of employees regularly using Mattermost.
+Furthermore, some organizations may use Mattermost internally without
+informing the company responsible for the software's development and
+its commercial use.
+- Sources : [Mattermost's official website](https://mattermost.com/customers/)
 
 ### Success story: one particularly successful use of the software
 
