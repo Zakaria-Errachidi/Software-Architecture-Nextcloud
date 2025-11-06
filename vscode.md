@@ -2,7 +2,6 @@
 
 **Authors**: Dissirama Gomnah, Aboubacar Yattara Sidiki, Maroua Babouri, Djebbar Babouri  
 
-
 ## Context  
 
 ### What is the purpose of the software?
@@ -13,9 +12,9 @@ It enables developers to write, edit, debug, and manage version control across a
 Its main goal is to provide a **fast, lightweight, and extensible environment** enhanced by thousands of community-created extensions — making daily development more efficient and customizable.
 
 **Official Sources:**  
+
 - [Visual Studio Code Documentation](https://code.visualstudio.com/docs)  
 - [VS Code Overview on Edutechwiki](https://edutechwiki.unige.ch/en/Visual_Studio_Code)
-
 
 ### What are the main technologies used?
 
@@ -27,7 +26,8 @@ VS Code is built using several core technologies that make it powerful and flexi
 - [**Monaco Editor**](https://microsoft.github.io/monaco-editor/) – The core editing engine powering syntax highlighting, IntelliSense, autocomplete, and more.  
 - [**VS Code Extensions Marketplace**](https://marketplace.visualstudio.com/vscode) – Over 100,000 extensions support languages and frameworks like Python, Jupyter, Docker, Kubernetes, and Git integration.  
 
-**Further Reading:**  
+**Further Reading:** 
+
 - [VS Code Basics](https://code.visualstudio.com/docs/introvideos/basics)  
 - [VS Code Architecture (Delft Software Architecture 2017)](https://delftswa.github.io/desosa2017/vscode/chapter.html)  
 - [Why VS Code?](https://code.visualstudio.com/docs/editor/whyvscode)
@@ -38,9 +38,9 @@ As of 2025, **Visual Studio Code has around 50 million active monthly users**, m
 Microsoft announced this milestone during the **Build 2025 Developer Conference**, highlighting the tool’s leading role in modern software development.
 
 **Sources:**  
+
 - [Visual Studio Code Documentation](https://code.visualstudio.com/docs)  
 - [Visual Studio and VS Code Reach 50 Million Developers](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)
-
 
 ### Success story: one particularly successful use of the software
 
