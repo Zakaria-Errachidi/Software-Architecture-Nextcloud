@@ -1,6 +1,6 @@
 # Visual Studio Code  
 
-Dissirama Gomnah, Aboubacar Yattara Sidiki, Maroua Babouri, Djebbar Babouri  
+*Dissirama Gomnah, Aboubacar Yattara Sidiki, Maroua Babouri, Djebbar Babouri*  
 
 ## Context  
 
@@ -86,4 +86,3 @@ With the growing integration of **AI-powered tools** like GitHub Copilot, VS Cod
 
 *Your opinion about the software, its design, its evolution, etc.
 Was it easy to contribute?*
-
