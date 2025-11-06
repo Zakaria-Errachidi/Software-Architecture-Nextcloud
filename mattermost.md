@@ -38,7 +38,7 @@ Sources: [https://mattermost.com/platform-overview/](https://mattermost.com/plat
     its commercial use.
     - Sources : [Mattermost's official website](https://mattermost.com/customers/)
 
-- Success story: one particularly successful use of the software
+### Success story: one particularly successful use of the software
 
 **USAF improves mission information availability by 4x with mattermost**
 
