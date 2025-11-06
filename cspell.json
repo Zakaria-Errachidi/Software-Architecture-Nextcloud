@@ -2,6 +2,10 @@
     "version": "0.1",
     "language": "en",
     "words": [
+        "Odoo",
+        "odoo",
+        "Werkzeug",
+        "Cardon",
         "HENOCH",
         "OUVRY",
         "Enzo",
@@ -10,14 +14,7 @@
         "openhub",
         "gitlab",
         "Office",
-        "Godot",
-        "Odoo",
-        "odoo",
-        "Werkzeug",
-        "Cardon",
-        "Clément",
-        "Danquigny",
-        "Torok"
+        "Godot"
     ],
     "flagWords": []
 }
