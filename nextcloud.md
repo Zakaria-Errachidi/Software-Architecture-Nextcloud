@@ -1,11 +1,5 @@
-# Software name -Nextcloud
+# Nextcloud
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
-
-_name of the students working on that analysis._
 Manal Elmoundif
 Abderrahmane Guemmar
 Zakaria Errachidi
@@ -32,7 +26,7 @@ Use built-in apps for chat, video calls, and office work
 
 Ensure privacy, security, and data sovereignty (your data stays on your own infrastructure)
 
-### Main Technologies
+### MWhat are the main technologies used?
 
 #### Core Stack
 
@@ -104,7 +98,8 @@ Nextcloud does not publish an exact, up-to-date number of total users, mainly be
 
 Combining these data points, Nextcloud likely has **between 20 and 30 million users** worldwide, distributed across hundreds of thousands of instances (self-hosted and enterprise). Its decentralized model makes precise statistics hard to determine, but available figures indicate continuous growth since 2018. Today, Nextcloud is one of the **most widely used open-source solutions** for online storage and collaboration.
 
-- Success story: one particularly successful use of the software
+### Success story: one particularly successful use of the software
+
 - **Source**: [MagentaCLOUD migration to Nextcloud](https://nextcloud.com/blog/case_studies/magentacloud-migration-to-nextcloud/)
 
 Nextcloud has experienced a **remarkable success story** with **Deutsche Telekom**.  
