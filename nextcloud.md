@@ -9,7 +9,7 @@ Youness HAMROUD
 
 ## Context
 
-- What is the purpose of the software?
+## What is the purpose of the software?
 
 Nextcloud’s purpose is to provide a self-hosted cloud platform that allows individuals and organizations to store, share, and collaborate on files securely — while keeping full control over their data.
 
@@ -26,7 +26,7 @@ Use built-in apps for chat, video calls, and office work
 
 Ensure privacy, security, and data sovereignty (your data stays on your own infrastructure)
 
-### MWhat are the main technologies used?
+### What are the main technologies used?
 
 #### Core Stack
 
@@ -76,11 +76,11 @@ Ensure privacy, security, and data sovereignty (your data stays on your own infr
 
 - Approximate number of users (if possible)
 
-## Approximate Number of Nextcloud Users
+### Approximate Number of Nextcloud Users
 
 Nextcloud does not publish an exact, up-to-date number of total users, mainly because many instances are **self-hosted**. However, several sources allow us to estimate a reasonable range.
 
-### Available Data
+#### Available Data
 
 - **2018**: over **20 million users** across tens of thousands of servers.  
   _([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
@@ -94,7 +94,7 @@ Nextcloud does not publish an exact, up-to-date number of total users, mainly be
 - **2024**: approximately **400,000–500,000 Nextcloud servers** online worldwide.  
   _([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
 
-### Global Estimate and Key Takeaways
+#### Global Estimate and Key Takeaways
 
 Combining these data points, Nextcloud likely has **between 20 and 30 million users** worldwide, distributed across hundreds of thousands of instances (self-hosted and enterprise). Its decentralized model makes precise statistics hard to determine, but available figures indicate continuous growth since 2018. Today, Nextcloud is one of the **most widely used open-source solutions** for online storage and collaboration.
 
