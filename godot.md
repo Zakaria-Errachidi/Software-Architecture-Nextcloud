@@ -30,7 +30,7 @@ because they wanted the most *cross platform and language* friendly possible.
 sources: [godot_engine_faq](https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons),
 [godot_engine_index](https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html)
 
-However, because of the philosophie of the engine, the supported languages are way more diverse, we can use:
+However, because of the philosophy of the engine, the supported languages are way more diverse, we can use:
 
 - C++
 - C#
