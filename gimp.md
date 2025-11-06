@@ -37,7 +37,13 @@ He emphasizes that GIMP allowed him to stay creative while balancing his busines
 
 ## Stakeholders
 
-- Who initiated the project?
+### Who initiated the project?
+
+The project was initiated in 1995 by Spencer Kimball and Peter Mattis, two students from the University of California, Berkeley.  
+They created GIMP as a free and open-source alternative to commercial image editing software such as Adobe Photoshop.  
+The project later became part of the GNU Project and is officially known as the GNU Image Manipulation Program. 
+[source](https://en.wikipedia.org/wiki/GIMP)
+
 - Who are the main current contributors?
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
