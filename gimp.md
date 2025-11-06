@@ -40,10 +40,10 @@ He emphasizes that GIMP allowed him to stay creative while balancing his busines
 
 ## Stakeholders
 
-- **Qui a initié le projet ?**
-- **Qui sont les principaux contributeurs actuels ?**
-- **Qui sont les principaux utilisateurs ?**  
-- **Comment la communauté est-elle organisée ? (forums, listes de diffusion, site web, etc)**  
+- Who initiated the project?
+- Who are the main current contributors?
+- Who are the main users?
+- How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
