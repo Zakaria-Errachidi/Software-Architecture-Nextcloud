@@ -55,7 +55,12 @@ With the growing integration of **AI-powered tools** like GitHub Copilot, VS Cod
 
 ## Stakeholders
 
-- Who initiated the project?
+### Who initiated the project?
+
+Visual Studio Code was initiated by Erich Gamma, a renowned software developer, when he joined Microsoft in 2011. He began by creating a lightweight, web-based code editor called Monaco, which laid the foundation for what would later evolve into Visual Studio Code. After two years of focused development and refinement, the first official version of Visual Studio Code was released on April 29, 2015.
+
+[The Untold Story of Visual Studio Code – A Revolution in Software Development](https://dev.to/rajeshkumaryadavdotcom/the-untold-story-of-visual-studio-code-a-revolution-in-software-development-44pp)
+
 - Who are the main current contributors?
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
