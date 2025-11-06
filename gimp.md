@@ -44,7 +44,20 @@ They created GIMP as a free and open-source alternative to commercial image edit
 The project later became part of the GNU Project and is officially known as the GNU Image Manipulation Program.
 [source](https://en.wikipedia.org/wiki/GIMP)
 
-- Who are the main current contributors?
+### Who are the main current contributors?
+
+The main contributors to GIMP are volunteer developers and long-time members of the GIMP development team. The project is also supported by the GNOME Foundation and the GNU Project, which provide infrastructure and governance.
+
+Notable long-term contributors include:
+
+- Michael Natterer (mitch) — Core developer and long-time maintainer.
+- Jehan Pagès — Core developer and project coordinator.
+- Øyvind Kolås — Developer of the GEGL library, which powers GIMP’s image processing engine.
+
+These contributors, along with many others from the open-source community, continue to develop and maintain GIMP as a free and open-source graphics editor.
+
+Sources : [Gimp authors](https://www.gimp.org/about/authors.html) / [Gimp and GEGL in 2019](https://www.gimp.org/news/2020/01/04/gimp-and-gegl-in-2019/)
+
 - Who are the main users?
 ### How is organized the community? (forums, mailing list, web site, etc)
 
