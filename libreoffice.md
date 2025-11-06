@@ -1,20 +1,60 @@
 # LibreOffice
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
-
 *Noah HENOCH - Tom OUVRY - Enzo COURCEL - Anthony DUBART*
 
 [LibreOffice source](https://github.com/LibreOffice/core/tree/master)
 
 ## Context
 
-- What is the purpose of the software?
-- What are the main technologies used?
-- Approximate number of users (if possible)
-- Success story: one particularly successful use of the software
+### What is the purpose of the software?
+
+The primary purpose of the free and open-source software LibreOffice is to serve as a powerful office suite that enhances user creativity and productivity.
+It is designed to be a complete set of office tools, including applications for word processing (Writer), spreadsheets (Calc), presentations (Impress), drawings and diagrams (Draw), database management (Base), and mathematical formulas (Math).
+It is built to be a reliable and versatile alternative to other office suites, supporting the modern, open OpenDocument Format (ODF) natively while also maintaining compatibility with other major formats, such as those used by Microsoft Office.
+
+Sources:
+
+- [What is LibreOffice?](https://www.libreoffice.org/discover/libreoffice/)
+- [Who are we?](https://www.libreoffice.org/about-us/who-are-we/)
+
+### What are the main technologies used?
+
+LibreOffice is a large open-source office suite primarily written in C++, with additional components in Java, Python and XML. It is based on the UNO (Universal Network Objects) component model, which defines interfaces and communication between its different modules (Writer, Calc, Impress, etc...).
+
+The graphical user interface relies on the VCL (Visual Class Library), which abstracts platform-specific drawing using backends like GTK, Qt, and Windows API.
+
+For document formats, LibreOffice uses ODF (OpenDocument Format), an XML-based standard. Scripting and automation can be done in Python, LibreOffice Basic, or JavaScript through the UNO API.
+
+Sources :
+
+- [Automate your office tasks with Python macros](https://christopher5106.github.io/office/2015/12/06/openoffice-libreoffice-automate-your-office-tasks-with-python-macros.html)
+- [LibreOffice API](https://api.libreoffice.org/)
+
+### Approximate number of users (if possible)
+
+The Document Foundation estimates that there are 200 million active LibreOffice users worldwide; approximately 25% are students and 10% are Linux users, who usually find LibreOffice as part of their preferred distribution.
+
+Source:
+
+- [LibreOffice History](https://opensource.com/article/18/9/libreoffice-history)
+
+### Success story: one particularly successful use of the software
+
+LibreOffice in the Hungarian Court System (2015)
+
+The Hungarian Court System has a long tradition of using open-source software to reduce costs. It began in 2000 when the Metropolitan Court adopted Sun Ray thin clients with StarOffice 5.2 for judges and clerks. The success of this project led to continued use of open-source solutions, and by 2005, Linux desktops were introduced.
+
+Between 2003 and 2010, the courts saved approximately €870,000 in software license costs.
+
+In 2013, the National Office for the Judiciary (NOJ) was established to manage IT centrally across all Hungarian courts. Under the leadership of Norbert Laky, who had previously overseen the successful OpenOffice/LibreOffice migration at the Metropolitan Court, LibreOffice became mandatory across all 158 court buildings.
+
+The migration process was smooth — e-learning materials were developed using Moodle, and in-house support capabilities (L1/L2) were built. The courts also adopted Alfresco as their document management system because of its strong integration with LibreOffice.
+
+Today, LibreOffice runs on about 8,000 desktops nationwide, with fewer than 5% still using Microsoft Office for specific applications (like accounting).
+
+Source:
+
+- [LibreOffice Success Stories](https://mautic.collaboraoffice.com/asset/10:use-cases-libreoffice-successespdf)
 
 ## Stakeholders
 
