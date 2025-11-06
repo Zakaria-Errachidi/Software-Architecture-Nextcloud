@@ -5,26 +5,26 @@
 > the current issues, ideally the road map, are available to anybody
 > interested (so the project is hosted on a platform such as github or gitlab).
 
-**Cardon Clément - Danquigny Mathis - Torok Dylan**
+**Clément Cardon, Mathis Danquigny, Dylan Torok**
 
 ---
 
 ## Context
 
-- **Purpose of the software:**  
+- ### What is the purpose of the software ?
   Odoo is an open-source ERP (Enterprise Resource Planning) that integrates multiple business applications in a single platform.  
   It helps companies manage sales, accounting, inventory, manufacturing, human resources, and more.
 
-- **Main technologies used:**  
-    - Backend: Python 
-    - Database: PostgreSQL   
-    - Web framework: Odoo Framework (based on Werkzeug)  
-    - Frontend: JavaScript (OWL framework), XML, QWeb templates  
+- ### What are the main technologies used ?
+    - Backend: Python
+    - Database: PostgreSQL
+    - Web framework: Odoo Framework (based on Werkzeug)
+    - Frontend: JavaScript (OWL framework), XML, QWeb templates
 
-- **Approximate number of users:**  
+- ### Approximate number of users
   Odoo claims more than 15 million users worldwide (source: [odoo.com](https://www.odoo.com)).
 
-- **Success story:**  
+- ### Success story
   Many SMEs and large organizations use Odoo. For example, **Toyota Belgium** and **Hyundai** have adopted Odoo for managing logistics and CRM processes.
 
 ---
