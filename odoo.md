@@ -16,10 +16,10 @@
   It helps companies manage sales, accounting, inventory, manufacturing, human resources, and more.
 
 - **Main technologies used:**  
-    - Backend: Python  
+    - Backend: Python 
+    - Database: PostgreSQL   
     - Web framework: Odoo Framework (based on Werkzeug)  
     - Frontend: JavaScript (OWL framework), XML, QWeb templates  
-    - Database: PostgreSQL  
 
 - **Approximate number of users:**  
   Odoo claims more than 15 million users worldwide (source: [odoo.com](https://www.odoo.com)).
