@@ -39,7 +39,7 @@ Microsoft announced this milestone during the **Build 2025 Developer Conference*
 
 **Sources:**  
 - [Visual Studio Code Documentation](https://code.visualstudio.com/docs)  
-- [Visual Studio and VS Code Reach 50 Million Developers (InformatiqueNews)](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)
+- [Visual Studio and VS Code Reach 50 Million Developers](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)
 
 
 ## Success Story  

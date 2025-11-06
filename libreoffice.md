@@ -1,91 +1,86 @@
-# LibreOffice
+# Visual Studio Code  
 
-*Noah HENOCH - Tom OUVRY - Enzo COURCEL - Anthony DUBART*
+**Authors**: D. Gomnah – A. Y. Sidiki – M. Babouri – D. Babouri  
 
-[LibreOffice source](https://github.com/LibreOffice/core/tree/master)
+[Visual Studio Code Source](https://github.com/microsoft/vscode)
 
-## Context
 
-### What is the purpose of the software?
+## Context  
 
-The primary purpose of the free and open-source software LibreOffice is to serve as a powerful office suite that enhances user creativity and productivity.
-It is designed to be a complete set of office tools, including applications for word processing (Writer), spreadsheets (Calc), presentations (Impress), drawings and diagrams (Draw), database management (Base), and mathematical formulas (Math).
-It is built to be a reliable and versatile alternative to other office suites, supporting the modern, open OpenDocument Format (ODF) natively while also maintaining compatibility with other major formats, such as those used by Microsoft Office.
+### What is the purpose of the software?  
 
-Sources:
+[Visual Studio Code (VS Code)](https://code.visualstudio.com/) is a **free, open-source, cross-platform source-code editor** developed by Microsoft.  
+It provides developers with a **fast, lightweight, and extensible environment** for writing, debugging, and managing code in a wide variety of programming languages.  
 
-- [What is LibreOffice?](https://www.libreoffice.org/discover/libreoffice/)
-- [Who are we?](https://www.libreoffice.org/about-us/who-are-we/)
+VS Code combines the speed and simplicity of a code editor with the power of a full integrated development environment (IDE).  
+Through its rich **extension ecosystem** and **built-in developer tools**, it supports modern workflows such as web development, DevOps, AI, and cloud engineering.  
 
-### What are the main technologies used?
+**Sources:**  
+- [Visual Studio Code Documentation](https://code.visualstudio.com/docs)  
+- [VS Code Overview on EduTech Wiki](https://edutechwiki.unige.ch/en/Visual_Studio_Code)  
 
-LibreOffice is a large open-source office suite primarily written in C++, with additional components in Java, Python and XML. It is based on the UNO (Universal Network Objects) component model, which defines interfaces and communication between its different modules (Writer, Calc, Impress, etc...).
 
-The graphical user interface relies on the VCL (Visual Class Library), which abstracts platform-specific drawing using backends like GTK, Qt, and Windows API.
+## Main Technologies Used  
 
-For document formats, LibreOffice uses ODF (OpenDocument Format), an XML-based standard. Scripting and automation can be done in Python, LibreOffice Basic, or JavaScript through the UNO API.
+Visual Studio Code is a complex yet elegant example of modern software engineering. Its architecture relies on several powerful open-source technologies that make it both **cross-platform** and **highly extensible**.
 
-Sources :
+### Electron  
+[**Electron**](https://www.electronjs.org/docs/latest) is the core framework that allows VS Code to run as a desktop application on **Windows, macOS, and Linux**.  
+It combines **Chromium** for rendering the user interface and **Node.js** for backend operations.  
+This structure lets developers use web technologies (HTML, CSS, JavaScript) to create a rich, native-like experience without platform-specific code.
 
-- [Automate your office tasks with Python macros](https://christopher5106.github.io/office/2015/12/06/openoffice-libreoffice-automate-your-office-tasks-with-python-macros.html)
-- [LibreOffice API](https://api.libreoffice.org/)
+### TypeScript  
+[**TypeScript**](https://www.typescriptlang.org/) is the main programming language used to build VS Code.  
+It adds **static typing**, **interfaces**, and **compile-time error checking** to JavaScript, improving reliability and scalability.  
+This makes TypeScript ideal for a large, collaborative project like VS Code.
 
-### Approximate number of users (if possible)
+### Node.js  
+[**Node.js**](https://nodejs.org/en) powers backend processes such as file system access, extension management, and communication with the operating system.  
+Its asynchronous and event-driven design ensures smooth performance even when handling complex tasks such as Git operations or debugging.
 
-The Document Foundation estimates that there are 200 million active LibreOffice users worldwide; approximately 25% are students and 10% are Linux users, who usually find LibreOffice as part of their preferred distribution.
+### Monaco Editor  
+At the heart of VS Code is the [**Monaco Editor**](https://microsoft.github.io/monaco-editor/), the same engine used in **GitHub Codespaces** and **Azure DevOps**.  
+Monaco provides syntax highlighting, IntelliSense, code folding, and search functionalities.  
+It is lightweight, customizable, and central to the coding experience in VS Code.
 
-Source:
+### Extensions Ecosystem and API  
+One of VS Code’s biggest strengths is its **extensions system**, accessible via the [**VS Code Marketplace**](https://marketplace.visualstudio.com/vscode).  
+More than 100,000 extensions expand its capabilities — from programming languages (Python, Java, C++) to tools like **Docker**, **Kubernetes**, **Prettier**, and **Jupyter**.  
 
-- [LibreOffice History](https://opensource.com/article/18/9/libreoffice-history)
+Extensions communicate with the editor through a dedicated **API** based on Node.js and JSON-RPC.  
+This modular architecture keeps the core editor lightweight while offering endless customization.
 
-### Success story: one particularly successful use of the software
+### Additional Technologies  
+- [**JSON**](https://www.json.org/json-en.html) – Used extensively for configuration files (settings, keybindings, themes, and launch configurations).  
+- [**CSS/HTML**](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_and_CSS) – Define the user interface and styling inside Electron.  
+- [**Git**](https://git-scm.com/) – Deeply integrated for version control, allowing commits, branching, merging, and diff visualization directly within the editor.  
 
-LibreOffice in the Hungarian Court System (2015)
+**Further Reading:**  
+- [VS Code Architecture (Delft Software Architecture 2017)](https://delftswa.github.io/desosa2017/vscode/chapter.html)  
+- [Why VS Code?](https://code.visualstudio.com/docs/editor/whyvscode)  
 
-The Hungarian Court System has a long tradition of using open-source software to reduce costs. It began in 2000 when the Metropolitan Court adopted Sun Ray thin clients with StarOffice 5.2 for judges and clerks. The success of this project led to continued use of open-source solutions, and by 2005, Linux desktops were introduced.
 
-Between 2003 and 2010, the courts saved approximately €870,000 in software license costs.
+## Approximate Number of Users  
 
-In 2013, the National Office for the Judiciary (NOJ) was established to manage IT centrally across all Hungarian courts. Under the leadership of Norbert Laky, who had previously overseen the successful OpenOffice/LibreOffice migration at the Metropolitan Court, LibreOffice became mandatory across all 158 court buildings.
+As of 2025, **Visual Studio Code has over 50 million active monthly users**, making it one of the most popular code editors globally.  
+This milestone was announced during Microsoft’s **Build 2025 Developer Conference**, confirming its leadership in modern software development.  
 
-The migration process was smooth — e-learning materials were developed using Moodle, and in-house support capabilities (L1/L2) were built. The courts also adopted Alfresco as their document management system because of its strong integration with LibreOffice.
+**Sources:**  
+- [Visual Studio Code Documentation](https://code.visualstudio.com/docs)  
+- [Visual Studio and VS Code Reach 50 Million Developers (InformatiqueNews)](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)  
 
-Today, LibreOffice runs on about 8,000 desktops nationwide, with fewer than 5% still using Microsoft Office for specific applications (like accounting).
 
-Source:
+## Success Story  
 
-- [LibreOffice Success Stories](https://mautic.collaboraoffice.com/asset/10:use-cases-libreoffice-successespdf)
+### GitHub Copilot Integration  
 
-## Stakeholders
+One of the most impactful success stories related to Visual Studio Code is the integration of **GitHub Copilot**, the AI-powered programming assistant built with **OpenAI’s Codex** model.  
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+VS Code was the **first development environment** to natively integrate Copilot, offering AI-driven code completion, contextual explanations, and inline suggestions directly within the editor.  
+This innovation transformed how millions of developers write code — increasing productivity, creativity, and learning efficiency.  
 
-## Evolution of the project
+Today, VS Code stands at the forefront of **AI-assisted development**, setting new standards for intelligent coding environments.  
 
-- Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-- Main technical changes over time
-- Main functional changes over time
-
-## Development process
-
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
-
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
-
-## Contributing to the software
-
-*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
-
-*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
-
-## Conclusion
-
-*Your opinion about the software, its design, its evolution, etc.
-Was it easy to contribute?*
+**Sources:**  
+- [GitHub Copilot in Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview)  
+- [Microsoft Developer Blog – AI and Copilot in VS Code](https://developer.microsoft.com/en-us/blog/)  
