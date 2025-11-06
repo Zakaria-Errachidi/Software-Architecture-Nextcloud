@@ -32,7 +32,6 @@ VS Code is built using several core technologies that make it powerful and flexi
 - [VS Code Architecture (Delft Software Architecture 2017)](https://delftswa.github.io/desosa2017/vscode/chapter.html)  
 - [Why VS Code?](https://code.visualstudio.com/docs/editor/whyvscode)
 
-
 ### Approximate number of users (if possible)
 
 As of 2025, **Visual Studio Code has around 50 million active monthly users**, making it one of the world’s most popular and influential code editors.  
