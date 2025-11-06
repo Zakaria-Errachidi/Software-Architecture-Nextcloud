@@ -27,7 +27,6 @@
         "openhub",
         "gitlab",
         "Office",
-        "Godot",
         "GIMP",
         "Ilies",
         "Er",
@@ -79,7 +78,7 @@
         "Silverlight",
         "Spilman",
         "Wikipédia",
-        "Codemag"
+        "Godot"
     ],
     "flagWords": []
 }
