@@ -1,6 +1,6 @@
 # Mattermost
 
-Analysis provided by : LEPETZ Thimothée, LEVRAULT Léa, ADJADA Obine, JOAO Ethan
+*LEPETZ Thimothée, LEVRAULT Léa, ADJADA Obine, JOAO Ethan*
 
 ## Context
 
