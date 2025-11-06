@@ -1,18 +1,57 @@
-# Software name
+# Visual Studio Code  
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
+*Dissirama Gomnah, Aboubacar Yattara Sidiki, Maroua Babouri, Djebbar Babouri*  
 
-*name of the students working on that analysis.*
+## Context  
 
-## Context
+### What is the purpose of the software?
 
-- What is the purpose of the software?
-- What are the main technologies used?
-- Approximate number of users (if possible)
-- Success story: one particularly successful use of the software
+[Visual Studio Code (VS Code)](https://code.visualstudio.com/) is a **free, open-source, cross-platform source-code editor** developed by Microsoft.  
+It enables developers to write, edit, debug, and manage version control across a wide range of programming languages.  
+
+Its main goal is to provide a **fast, lightweight, and extensible environment** enhanced by thousands of community-created extensions — making daily development more efficient and customizable.
+
+**Official Sources:**  
+
+- [Visual Studio Code Documentation](https://code.visualstudio.com/docs)  
+- [VS Code Overview on Edutechwiki](https://edutechwiki.unige.ch/en/Visual_Studio_Code)
+
+### What are the main technologies used?
+
+VS Code is built using several core technologies that make it powerful and flexible:
+
+- [**Electron**](https://www.electronjs.org/docs/latest) – Framework that enables cross-platform desktop applications using Chromium and Node.js. It serves as the foundation for VS Code’s graphical interface.  
+- [**TypeScript**](https://www.typescriptlang.org/) – Most of VS Code’s source code is written in TypeScript, providing strong typing for large-scale JavaScript development.  
+- [**Node.js**](https://nodejs.org/en) – Handles backend operations, file systems, and API communication.  
+- [**Monaco Editor**](https://microsoft.github.io/monaco-editor/) – The core editing engine powering syntax highlighting, IntelliSense, autocomplete, and more.  
+- [**VS Code Extensions Marketplace**](https://marketplace.visualstudio.com/vscode) – Over 100,000 extensions support languages and frameworks like Python, Jupyter, Docker, Kubernetes, and Git integration.  
+
+**Further Reading:**
+
+- [VS Code Basics](https://code.visualstudio.com/docs/introvideos/basics)  
+- [VS Code Architecture (Delft Software Architecture 2017)](https://delftswa.github.io/desosa2017/vscode/chapter.html)  
+- [Why VS Code?](https://code.visualstudio.com/docs/editor/whyvscode)
+
+### Approximate number of users (if possible)
+
+As of 2025, **Visual Studio Code has around 50 million active monthly users**, making it one of the world’s most popular and influential code editors.  
+Microsoft announced this milestone during the **Build 2025 Developer Conference**, highlighting the tool’s leading role in modern software development.
+
+**Sources:**  
+
+- [Visual Studio Code Documentation](https://code.visualstudio.com/docs)  
+- [Visual Studio and VS Code Reach 50 Million Developers](https://www.informatiquenews.fr/visual-studio-et-visual-studio-code-franchissent-le-cap-des-50-millions-de-developpeurs-mensuels-104917)
+
+### Success story: one particularly successful use of the software
+
+In 2025, **Visual Studio and Visual Studio Code** bring together a massive community of over **50 million developers worldwide**, supported by a vibrant open-source ecosystem with more than 100,000 extensions.  
+
+As VS Code celebrates its 10th anniversary, it stands as a **lightweight, customizable, and intelligent editor**, allowing every developer to build a unique workspace.  
+
+With the growing integration of **AI-powered tools** like GitHub Copilot, VS Code continues to redefine how developers code, learn, and collaborate — shaping the future of software development.
+
+**Official Blog Post:**  
+[Celebrating 50 Million Developers – The Journey of Visual Studio and VS Code](https://developer.microsoft.com/en-us/blog/celebrating-50-million-developers-the-journey-of-visual-studio-and-visual-studio-code/)
 
 ## Stakeholders
 
