@@ -11,31 +11,29 @@
 
 ### What is the purpose of the software?
 
-C'est un logiciel libre de retouche, de composition et de création d’images numériques.Il permet d’éditer des photos, de créer des dessins, de réaliser des montages ou encore de produire des éléments graphiques pour le web et l’impression. [source](https://www.gimp.org/downloads)
-C’est l’alternative libre et open source à Adobe Photoshop.
-GIMP est utilisé aussi bien par des graphistes, photographes, illustrateurs que des développeurs pour le traitement d’images.
+It is a free and open-source software for photo editing, image composition, and digital artwork creation. It allows users to edit photos, create drawings, make photo montages, and produce graphic elements for the web or print. [source](https://www.gimp.org/downloads)
+It is the free and open-source alternative to Adobe Photoshop.
+GIMP is used by graphic designers, photographers, illustrators, and developers alike for image processing.
 
 ### What are the main technologies used?
 
-C'est principalement écrit en langage C,il y aussi Python, Scheme, Script-Fu, Perl.
-Voici l'interface graphique : GTK (GIMP Toolkit).
-Voici les plateformes supportées : Windows, macOS, Linux.
+It is mainly written in the C programming language, with additional support for Python, Scheme, Script-Fu, and Perl.
+The graphical interface is built using GTK (GIMP Toolkit).
+Supported platforms include Windows, macOS, and Linux.
 
-Source : [source1](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [source2](https://fr.wikipedia.org/wiki/GDK) / [source3](https://www.gimp.org/downloads/)
+Sources : [source1](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [source2](https://fr.wikipedia.org/wiki/GDK) / [source3](https://www.gimp.org/downloads/)
 
 ### Approximate number of users (if possible)
 
-Le nombre total d'utilisateurs du logiciel GIMP (GNU Image Manipulation Program) n'est pas officiellement documenté. Cependant, selon **Open Hub**, le projet GIMP compte **4 586 utilisateurs déclarant utiliser le logiciel** ([Open Hub, 2025](https://openhub.net.com)).
+The total number of GIMP (GNU Image Manipulation Program) users is not officially documented. However, according to **Open Hub**, the GIMP project has **4 586 registered users** ([Open Hub, 2025](https://openhub.net.com)).
 
-Par ailleurs, selon **ElectroIQ**, plus de **1 800 entreprises** utilisent GIMP, bien que ce chiffre reflète uniquement l'usage en contexte professionnel et ne permette pas d'évaluer l'adoption individuelle du logiciel ([ElectroIQ, 2025](https://electroiq.com/stats/photoshop-vs-gimp-statistics.com)).
+Furthermore, according to **ElectroIQ**, more than **1,800 companies** use GIMP, although this figure only reflects professional usage and does not account for individual adoption ([ElectroIQ, 2025](https://electroiq.com/stats/photoshop-vs-gimp-statistics.com)).
 
-Ainsi, selon les données disponibles, l'usage individuel de GIMP pourrait se chiffrer à **plusieurs dizaines de milliers voire plusieurs centaines de milliers d'utilisateurs**, mais aucune statistique officielle ne permet de confirmer ce nombre. Ces estimations illustrent néanmoins l'importance et la diffusion du logiciel dans le domaine de la retouche et de la création d'images numériques.
+Therefore, based on the available data, individual usage of GIMP could amount to **tens or even hundreds of thousands of users**, but no official statistics confirm this figure. These estimates nevertheless illustrate the software’s importance and widespread adoption in the field of digital image editing and creation.
 
 ### Success story: one particularly successful use of the software
 
-- GIMP a été largement adopté par des professionnels et des créateurs indépendants. Par exemple, Carl Hermansen, un designer et gestionnaire d’entreprise, partagé comment GIMP lui a permis de créer du matériel graphique pour des marques, des publicités sur les réseaux sociaux, des logos, des bannières, des sites web, des vêtements, des planches de skate, des albums photo, des plans d’étage, des affiches d’événements, des cartes de visite, des portfolios, des coupons, des panneaux “ouvert/fermé”, et bien plus encore.
-Il souligne que GIMP lui a permis de rester créatif tout en équilibrant son travail en entreprise, et qu’il a pu transformer ses intérêts artistiques en un revenu, un pas qu’il n’aurait probablement pas franchi s’il avait dû acheter un MacBook et la suite Adobe complète.
-Il attribue également à GIMP l’ouverture du monde du logiciel libre pour lui, malgré l’absence de formation en informatique ou en programmation. Il a même animé des tutoriels de base sur GIMP pour ses amis, dont un agent immobilier cherchant à améliorer sa présence sur les réseaux sociaux, un coordinateur d’événements pour Engineers Without Borders, et un responsable de magasin de détail qui l’utilise quotidiennement pour mettre à jour les informations et les cartes de produits.
+- GIMP has been widely adopted by professionals and independent creators. For example, Carl Hermansen, a designer and business manager, shared how GIMP allowed him to create graphic materials for brands, social media ads, logos, banners, websites, clothing, skateboard decks, photo albums, floor plans, event posters, business cards, portfolios, coupons, ‘open/closed’ signs, and much more. He emphasizes that GIMP allowed him to stay creative while balancing his business responsibilities and that he was able to turn his artistic interests into income — a step he might not have taken if he had to purchase a MacBook and the full Adobe suite. He also credits GIMP with introducing him to the world of free software, despite having no background in computer science or programming. He even conducted basic GIMP tutorials for friends, including a real estate agent seeking to improve social media presence, an event coordinator for Engineers Without Borders, and a retail manager who uses it daily to update product information and signage.
 [source](https://opensource.com/article/17/6/gimp-10-ways)
 
 ## Stakeholders
