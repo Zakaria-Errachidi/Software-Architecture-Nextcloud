@@ -1,7 +1,7 @@
 {
     "version": "0.1",
-    "language": "fr,en",
-    "dictionaries": ["fr", "en"],
+    "language": "en",
+    "dictionaries": ["en"],
     "words": [
         "Kylian",
         "Nassiri",
@@ -16,7 +16,6 @@
         "Yapo",
         "Dubleumortier",
         "Cmake",
-        "philosophie",
         "Vulkan",
         "Bytten",
         "gameplay",
