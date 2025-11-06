@@ -59,6 +59,7 @@ These contributors, along with many others from the open-source community, conti
 Sources : [Gimp authors](https://www.gimp.org/about/authors.html) / [Gimp and GEGL in 2019](https://www.gimp.org/news/2020/01/04/gimp-and-gegl-in-2019/)
 
 - Who are the main users?
+
 ### How is organized the community? (forums, mailing list, web site, etc)
 
 The GIMP community is highly active and globally distributed. It is organized through several platforms:
