@@ -41,10 +41,20 @@ It has had an impact around the world such as in UK, Kenya, India, Vietnam, Loui
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+Scratch was conceived and designed through collaborative National Science Foundation grants awarded to Mitchel Resnick and Yasmin Kafai.
+
+Mitchel Resnick (mres on Scratch) and Andrés Monroy-Hernández (andresmh on Scratch) created
+Scratch so that people (especially children) all over the world could learn how to code.
+
+Sources : 
+- [Page from the Scratch Wiki](https://en.scratch-wiki.info/wiki/Who_created_Scratch%3F)
+- [Wikipedia page on Scratch](https://en.wikipedia.org/wiki/Scratch_(programming_language))
+
+### Who are the main current contributors?
+### Who are the main users?
+### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
