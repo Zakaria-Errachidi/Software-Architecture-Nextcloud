@@ -53,10 +53,19 @@ This example highlights Odoo’s flexibility and deployment capabilities even in
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project ?
+
+Fabien Pinckaers (Belgium) launched TinyERP in the early 2000s, which later became OpenERP, and was rebranded as Odoo in May 2014.
+(source: [muchconsulting.com](https://muchconsulting.com/blog/odoo-2/odoo-story-79)).
+
+### Who are the main current contributors ?
+
+Odoo S.A. and a large community of open-source contributors.
+(source: [github.com](https://github.com/odoo/odoo)).
+
+### Who are the main users?
+
+### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
