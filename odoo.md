@@ -11,14 +11,14 @@
 
 ## Context
 
-- ### What is the purpose of the software ?
+### What is the purpose of the software ?
 
 Odoo is an open-source Enterprise Resource Planning (ERP) system designed to integrate all key business functions within a single, modular platform.
 It offers applications for sales, accounting, project management, inventory, manufacturing, marketing, human resources, and customer relationship management (CRM).
 Each application can be installed independently and extended with community-developed modules.
 The software aims to provide a flexible and affordable alternative to proprietary ERP systems such as SAP or Oracle, making enterprise management accessible to small and medium-sized companies.
 
-- ### What are the main technologies used ?
+### What are the main technologies used ?
 
 - Backend: Python
 - Frontend: JavaScript (OWL framework), XML, QWeb templates
@@ -28,12 +28,12 @@ The software aims to provide a flexible and affordable alternative to proprietar
 
 (source: [Odoo GitHub Repository](https://github.com/odoo/odoo))
 
-- ### Approximate number of users
+### Approximate number of users
 
 According to official statements from Odoo S.A., the software is used by more than 15 million users in over 120 countries.
 This number includes both Odoo Community (open-source) and Odoo Enterprise (commercial) editions, used by companies, organizations, and institutions across multiple sectors. (source: [odoo.com](https://www.odoo.com)).
 
-- ### Success story
+### Success story
 
 Odoo is used by companies of all sizes and sectors, from local manufacturers to international corporations.
 Below are three examples illustrating its adaptability and real-world impact:
