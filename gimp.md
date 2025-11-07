@@ -59,12 +59,14 @@ These contributors, along with many others from the open-source community, conti
 Sources : [Gimp authors](https://www.gimp.org/about/authors.html) / [Gimp and GEGL in 2019](https://www.gimp.org/news/2020/01/04/gimp-and-gegl-in-2019/)
 
 ### Who are the main users?
+
 The main users of GIMP are:
-- **Graphic designers and digital artists** who use it for photo editing, compositing, and digital art.  
-- **Photographers** for color correction, retouching, and image manipulation.  
-- **Web designers** for creating icons, UI elements, and web graphics.  
-- **Educators and students** using GIMP as a free alternative to paid software for learning image editing.  
-- **Open-source enthusiasts** who support free software ecosystems. 
+
+- **Graphic designers and digital artists** who use it for photo editing, compositing, and digital art.
+- **Photographers** for color correction, retouching, and image manipulation.
+- **Web designers** for creating icons, UI elements, and web graphics.
+- **Educators and students** using GIMP as a free alternative to paid software for learning image editing.
+- **Open-source enthusiasts** who support free software ecosystems.
 [source](https://retouchinglabs.com/gimp-review) 
 
 ### How is organized the community? (forums, mailing list, web site, etc)
@@ -77,7 +79,7 @@ Matrix/IRC channels for developers and users
 Discord and social media channels for real-time discussions
 Mailing lists: formerly used, but discontinued in October 2022 and replaced by modern discussion forums.
 Community contributions include bug reporting, translations, tutorials, plugin development, and artwork.
-[source](https://www.gimp.org/discuss.html?utm_source=chatgpt.com)
+[source](https://www.gimp.org/discuss.html)
 
 ## Evolution of the project
 
