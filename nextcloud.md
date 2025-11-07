@@ -1,15 +1,10 @@
 # Nextcloud
 
-Manal Elmoundif
-Abderrahmane Guemmar
-Zakaria Errachidi
-Youness HAMROUD
-
----
+Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness HAMROUD
 
 ## Context
 
-## What is the purpose of the software?
+### What is the purpose of the software?
 
 Nextcloud’s purpose is to provide a self-hosted cloud platform that allows individuals and organizations to store, share, and collaborate on files securely — while keeping full control over their data.
 
