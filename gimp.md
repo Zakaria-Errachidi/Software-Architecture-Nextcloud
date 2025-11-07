@@ -58,7 +58,14 @@ These contributors, along with many others from the open-source community, conti
 
 Sources : [Gimp authors](https://www.gimp.org/about/authors.html) / [Gimp and GEGL in 2019](https://www.gimp.org/news/2020/01/04/gimp-and-gegl-in-2019/)
 
-- Who are the main users?
+### Who are the main users?
+The main users of GIMP are:
+- **Graphic designers and digital artists** who use it for photo editing, compositing, and digital art.  
+- **Photographers** for color correction, retouching, and image manipulation.  
+- **Web designers** for creating icons, UI elements, and web graphics.  
+- **Educators and students** using GIMP as a free alternative to paid software for learning image editing.  
+- **Open-source enthusiasts** who support free software ecosystems. 
+[source](https://retouchinglabs.com/gimp-review) 
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
