@@ -67,7 +67,7 @@ The main users of GIMP are:
 - **Web designers** for creating icons, UI elements, and web graphics.
 - **Educators and students** using GIMP as a free alternative to paid software for learning image editing.
 - **Open-source enthusiasts** who support free software ecosystems.
-[source](https://retouchinglabs.com/gimp-review) 
+[source](https://retouchinglabs.com/gimp-review)
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
