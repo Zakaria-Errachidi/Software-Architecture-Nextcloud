@@ -104,14 +104,20 @@ This partnership enabled Deutsche Telekom to **replace American services** (such
 
 Today, **more than 2 million users** benefit from this Nextcloud-based infrastructure, integrated and operated by **Deutsche Telekom**.
 
----
-
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+In 2009, José Antonio Farias created a project called XNA Touch to make XNA games run on other devices like iPhone.  
+Bill Reiss made SilverSprite, a similar project for the web (Silverlight).  
+Later, Dean Ellis and Tom Spilman continued this work, mixed the ideas, and started MonoGame, a better and bigger open-source game framework.  
+Sources: [Wikipédia](https://en.wikipedia.org/wiki/MonoGame), [Codemag](https://www.codemag.com/article/1411081/XNA-is-Dead;-Long-Live-the-New-XNA-MonoGame), [Interview](https://www.youtube.com/watch?v=FmOlM6IVZ6s)
+
+### Who are the main current contributors?
+
+### Who are the main users?
+
+### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
@@ -122,22 +128,20 @@ Today, **more than 2 million users** benefit from this Nextcloud-based infrastru
 
 ## Development process
 
-_The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site._
+*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
----
-
 ## Contributing to the software
 
-_There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here._
+*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
 
-_This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation._
+*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
 
 ## Conclusion
 
-_Your opinion about the software, its design, its evolution, etc.
-Was it easy to contribute?_
+*Your opinion about the software, its design, its evolution, etc.
+Was it easy to contribute?*
