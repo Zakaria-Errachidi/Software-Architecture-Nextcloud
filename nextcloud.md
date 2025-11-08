@@ -104,8 +104,6 @@ This partnership enabled Deutsche Telekom to **replace American services** (such
 
 Today, **more than 2 million users** benefit from this Nextcloud-based infrastructure, integrated and operated by **Deutsche Telekom**.
 
----
-
 ## Stakeholders
 
 - Who initiated the project?
