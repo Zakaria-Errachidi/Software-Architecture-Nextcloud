@@ -106,18 +106,10 @@ Today, **more than 2 million users** benefit from this Nextcloud-based infrastru
 
 ## Stakeholders
 
-### Who initiated the project?
-
-In 2009, José Antonio Farias created a project called XNA Touch to make XNA games run on other devices like iPhone.  
-Bill Reiss made SilverSprite, a similar project for the web (Silverlight).  
-Later, Dean Ellis and Tom Spilman continued this work, mixed the ideas, and started MonoGame, a better and bigger open-source game framework.  
-Sources: [Wikipédia](https://en.wikipedia.org/wiki/MonoGame), [Codemag](https://www.codemag.com/article/1411081/XNA-is-Dead;-Long-Live-the-New-XNA-MonoGame), [Interview](https://www.youtube.com/watch?v=FmOlM6IVZ6s)
-
-### Who are the main current contributors?
-
-### Who are the main users?
-
-### How is organized the community? (forums, mailing list, web site, etc)
+- Who initiated the project?
+- Who are the main current contributors?
+- Who are the main users?
+- How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
