@@ -113,16 +113,12 @@ Today, **more than 2 million users** benefit from this Nextcloud-based infrastru
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
 
----
-
 ## Evolution of the project
 
 - Project timeline (with key dates)
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 - Main technical changes over time
 - Main functional changes over time
-
----
 
 ## Development process
 
@@ -140,8 +136,6 @@ _The aim of that section is to understand how is developed the software, and how
 _There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here._
 
 _This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation._
-
----
 
 ## Conclusion
 
