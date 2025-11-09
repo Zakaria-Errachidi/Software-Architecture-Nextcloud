@@ -1,74 +1,59 @@
 # React
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab). 
-
-> https://github.com/facebook/react
-
-*ROUAMI Zakaria, KOROGHLI hayat, ATMANI Yacine*
+*ROUAMI Zakaria, KOROGHLI Hayat, ATMANI Yacine*
 
 ## Context
 
-### What is the purpose of the software?
-  React is an open source front-end javaScript library and it is a tool that helps us build websites and apps that feel  interactive. With React our web pages can update in real time without needing to refresh , which makes the experience much better for users. It allows us to break the interface into small and reusable component , so we can manage and scale our code more easily. One of the coolest things is the Virtual DOM which only update the parts of the page that change this keep our apps fast and responsive.
-   
-   source : (https://medium.com/@darshana_18428/exploring-reactjs-development-case-studies-success-stories-bd3d47fd6254)
-### What are the main technologies used?
-React is mostly built with JavaScript   and sometimes we use TypeScript for bigger project , some key thing that help us   when we work with React:
+### What is the purpose of the software?  
+React is an open-source front-end JavaScript library for building interactive user interfaces.  
+It makes web pages feel snappy by updating only the parts of the page that change (via the Virtual DOM), enabling real-time updates without full page refreshes.  
+React encourages splitting the UI into small, reusable components, which improves code reuse, maintainability, and scalability especially for large applications.
 
-**Components** : we can split the interface into small, reusable pieces
+**Official repository:** [https://github.com/facebook/react](https://github.com/facebook/react)
 
-**Virtual DOM** :only the necessary parts are updated, keeping our apps fast
+### What are the main technologies used?  
+React itself is built with **JavaScript**, and many projects use **TypeScript** for better scalability.  
+Some core technologies and tools in the React ecosystem include:
 
-**One-way data flow** : It helps us manage our apps data in a predictable way
+- **Components**: UI is divided into small, reusable building blocks.  
+- **Virtual DOM**: React only updates the changed parts of the UI for better performance.  
+- **One-way data flow**: Makes state and data management predictable and easier to debug.  
+- **JSX syntax**: Lets developers write HTML-like code inside JavaScript for cleaner UIs.  
+- **React Router**: Used for single-page app navigation.  
+- **Redux/Zustand/Recoil**: For managing complex or shared states.  
+- **Next.js /Remix/Gatsby**: Frameworks that add server-side rendering and advanced routing.  
+- **Tooling**: Webpack, Vite, ESLint, Babel, Jest, and React Testing Library are commonly used.
 
-**JSX syntax** : lets us write HTML-like code inside JavaScript, which is cleaner for our UI.
+### Approximate number of users  
+According to several sources:
 
-we also use tools like React Router for navigation, Redux for state management, and frameworks like Next.js for server-side rendering or advanced features.
-### Approximate number of users :
-From what we have read, React is hugely popular. Here is what we found:
+- Over **11 million** websites use React.  
+- The React npm package is downloaded **more than 20 million times per week**.  
+- About **40%** of professional web developers regularly use React.  
+- As of 2025, out of approximately **2 billion** websites, **1.3 million+** use React for their front-end.
 
-over 11 million websites use React.
-Its npm package is downloaded more than 20 million time per week
-about 40% of professional developers work with React regularly.
-In 2025, there are about 2 billion websites on the internet.
-Of these, more than 1.3 million use React to design their appearance and functionality for visitors. 
+> These numbers may vary depending on survey methodology and data collection.
 
+**Sources:**  
+- [React.js Trends](https://www.netguru.com/blog/react-js-trends)  
+- [The Rise and Reign of React.js](https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj)  
+- [React Statistics](https://citrusbug.com/blog/react-statistics/)
 
-sources: 
-https://www.netguru.com/blog/react-js-trends
-https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj?
-https://citrusbug.com/blog/react-statistics/
+### Success stories
+React powers the front-end of many major companies and widely used applications:
 
-### Success story: 
-React is used in multiple other big companies, as well as a lot of personal projects.
+- **Facebook/Meta**: Created React to manage complex dynamic UIs with reusable components.  
+- **Instagram**: Built its web interface with React for real-time updates and smooth performance.  
+- **Netflix**: Uses React for a fast, efficient interface that handles massive traffic.  
+- **Airbnb**: Adopted React to improve development speed, engagement, and performance.  
+- **WhatsApp Web**: Uses React to replicate the native app experience on browsers.  
+- **Uber**: Integrated React to handle real-time data with responsive, fluid UI interactions.  
+- **Reddit**: Migrated to React to simplify the codebase and improve navigation speed.
 
-**Facebook**:
-pioneered React to manage a complex, dynamic UI through reusable components.
+**Sources:**  
+- [React Success Stories](https://www.appclonescript.com/react-success-transforming-global-businesses/)  
+- [React (Software)](https://en.wikipedia.org/wiki/React_(software))
 
-**Airbnb** : 
-Adopted React to speed up its site and improve engagement and conversion.
-
-**Netflix** : 
-Used React to create a fast, universal interface that handles massive traffic efficiently.
-
-**Instagram** :  
-Built its web app with React for real-time, seamless updates and responsiveness.
-
-**WhatsApp** :
-Web used React to replicate the native app’s speed and interface on the web via isomorphic rendering.
-
-**Uber** :
-Applied React to process real-time data and ensure smooth, responsive interactions.
-
-**Reddit** :
-switched to React to simplify its UI, achieving faster loads and smoother navigation.
-
-source :
-https://www.appclonescript.com/react-success-transforming-global-businesses/
-https://en.wikipedia.org/wiki/React_(software)
 
 ## Stakeholders
 
