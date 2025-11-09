@@ -56,7 +56,24 @@ React powers the front-end of many major companies and widely used applications:
 ## Stakeholders
 
 - Who initiated the project?
-- Who are the main current contributors?
+
+### Who are the main current contributors?  
+React is maintained and developed as an **open-source project** led by **Meta (Facebook)**, with strong collaboration from a worldwide community.
+
+The main contributors are:
+
+- **Meta (Facebook)**: which still maintains and leads the project, managing releases and the overall roadmap.  
+- **Open-source contributors from around the world**: including engineers from major companies such as **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
+- **The React Core Team**: composed of Meta engineers and community maintainers responsible for the architecture, releases, and official documentation of React.
+
+These contributors work together via GitHub through an **open development model**, where all discussions, issues, and proposals are public.  
+React uses an **RFC (Request for Comments)** system for proposing and reviewing new features transparently.
+
+**Sources:**  
+- [React How to Contribute (Official Docs)](https://legacy.reactjs.org/docs/how-to-contribute.html)  
+- [React Contributors](https://github.com/facebook/react/graphs/contributors)  
+- [Inside React Development](https://engineering.fb.com/tag/react/)
+
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
 
