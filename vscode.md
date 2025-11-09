@@ -1,6 +1,6 @@
 # Visual Studio Code  
 
-*Dissirama Gomnah, Aboubacar Yattara Sidiki, Maroua Babouri, Djebbar Babouri*  
+*Dissirama Gomnah, Aboubacar Sidiki Yattara, Maroua Babouri, Djebbar Babouri*  
 
 ## Context  
 
