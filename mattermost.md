@@ -27,6 +27,11 @@ https://mattermost.com/customers/us-department-of-defense/
 - Who initiated the project?
 - Who are the main current contributors?
 - Who are the main users?
+
+Statistically the companies that use Mattermost more are in the Information Technology and Services industry, have between 50 and 200 employees, 10M-50M dollars in revenue and are mostly based in the USA.
+
+https://enlyft.com/tech/products/mattermost
+
 - How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
