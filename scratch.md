@@ -57,6 +57,15 @@ Sources :
 
 ### Who are the main users?
 
+Scratch’s primary users are children aged 8 to 16, but the platform also attracts:
+- **Teachers and educators**, who use Scratch to teach programming, math, or art concepts.  
+- **Parents and mentors**, who introduce their children to basic coding logic.  
+- **Students**, who build creative projects, animations, or small games.  
+
+Source :
+
+-[Page from Scratch](https://scratch.mit.edu/help/parents/)
+
 ### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
