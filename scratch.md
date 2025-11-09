@@ -58,6 +58,7 @@ Sources :
 ### Who are the main users?
 
 Scratch’s primary users are children aged 8 to 16, but the platform also attracts:
+
 - **Teachers and educators**, who use Scratch to teach programming, math, or art concepts.  
 - **Parents and mentors**, who introduce their children to basic coding logic.  
 - **Students**, who build creative projects, animations, or small games.  
