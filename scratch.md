@@ -43,7 +43,7 @@ It has had an impact around the world such as in UK, Kenya, India, Vietnam, Loui
 
 ### Who initiated the project?
 
-Scratch was conceived and designed through collaborative National Science Foundation grants awarded to Mitchel Resnick and Yasmin Kafai.
+Scratch was conceived and designed through collaborative National Science Foundation grants awarded to Mitchel Resnick and Yasmin Kafai in 2003.
 
 Mitchel Resnick (mres on Scratch) and Andrés Monroy-Hernández (andresmh on Scratch) created
 Scratch so that people (especially children) all over the world could learn how to code.
