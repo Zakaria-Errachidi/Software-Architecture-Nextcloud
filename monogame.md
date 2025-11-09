@@ -1,6 +1,6 @@
 # MonoGame
 
-Queste Arthur, Davion Manon, Krzyszkowiak Noé, Bocquet Guénhaël
+*Queste Arthur, Davion Manon, Krzyszkowiak Noé, Bocquet Guénhaël*
 
 ## Context
 
