@@ -56,6 +56,9 @@ Odoo S.A. and a large community of open-source contributors.
 
 ### Who are the main users?
 
+The main users include small and medium-sized enterprises (SMEs) looking for an integrated business management suite, developers who build or integrate custom modules and apps, and consultants who implement and tailor Odoo for various clients. Beyond this core group, the platform is also adopted by start-ups seeking rapid deployment and scalability, by organisations that want to replace fragmented tools or legacy systems, and even by larger firms across industries such as manufacturing, retail, services or non-profits.
+(source: [muchconsulting.com](https://muchconsulting.com/blog/odoo-2/odoo-erp-market-71))
+
 ### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
