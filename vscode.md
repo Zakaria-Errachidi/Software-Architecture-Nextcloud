@@ -61,7 +61,14 @@ Visual Studio Code was initiated by Erich Gamma, a renowned software developer, 
 
 [The Untold Story of Visual Studio Code – A Revolution in Software Development](https://dev.to/rajeshkumaryadavdotcom/the-untold-story-of-visual-studio-code-a-revolution-in-software-development-44pp)
 
-- Who are the main current contributors?
+### Who are the main current contributors?
+
+The main current contributors to Visual Studio Code (VS Code) are primarily Microsoft engineers, as it is a Microsoft product, but the project also benefits from thousands of contributions by developers worldwide within its open-source repository on GitHub. These contributors include both Microsoft employees and a vibrant community that helps improve the editor by developing features, fixing bugs, and maintaining extensions.
+
+VS Code has a large ecosystem with over 100,000 extensions in its Marketplace developed by many community members. This collaborative model has been key to making VS Code the most popular code editor in 2025 with 50 million active users monthly. The open-source base and community involvement have helped VS Code to remain flexible, customizable, and highly innovative over its 10 years of existence.
+
+[Official Microsoft Developer blog celebrating Visual Studio Code's community and growth in 2025](https://developer.microsoft.com/blog/celebrating-50-million-developers-the-journey-of-visual-studio-and-visual-studio-code)
+
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
 
