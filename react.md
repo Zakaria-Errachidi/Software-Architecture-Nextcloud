@@ -4,14 +4,16 @@
 
 ## Context
 
-### What is the purpose of the software?  
+### What is the purpose of the software? 
+
 React is an open-source front-end JavaScript library for building interactive user interfaces.  
 It makes web pages feel snappy by updating only the parts of the page that change (via the Virtual DOM), enabling real-time updates without full page refreshes.  
 React encourages splitting the UI into small, reusable components, which improves code reuse, maintainability, and scalability especially for large applications.
 
 **Official repository:** [https://github.com/facebook/react](https://github.com/facebook/react)
 
-### What are the main technologies used?  
+### What are the main technologies used? 
+
 React itself is built with **JavaScript**, and many projects use **TypeScript** for better scalability.  
 Some core technologies and tools in the React ecosystem include:
 
@@ -38,6 +40,7 @@ As of 2025, out of approximately **2 billion** websites, **1.3 million+** use Re
 [React Statistics](https://citrusbug.com/blog/react-statistics/)
 
 ### Success stories
+
 React powers the front-end of many major companies and widely used applications:
 
 **Facebook/Meta**: Created React to manage complex dynamic UIs with reusable components.  
@@ -57,7 +60,8 @@ React powers the front-end of many major companies and widely used applications:
 
 ### Who initiated the project?
 
-### Who are the main current contributors?  
+### Who are the main current contributors? 
+ 
 React is maintained and developed as an **open-source project** led by **Meta (Facebook)**, with strong collaboration from a worldwide community.
 
 The main contributors are:
