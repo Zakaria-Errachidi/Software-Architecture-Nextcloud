@@ -75,7 +75,50 @@ Visual Studio Code (VSCode) is used by developers looking for a lightweight, fre
 
 [Visual Studio Code](https://en.wikipedia.org/wiki/Visual_Studio_Code)
 
-- How is organized the community? (forums, mailing list, web site, etc)
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The VS Code community is centered around supporting extension authors. Its main hub is the GitHub Discussions forum, complemented by other channels for Q&A, announcements, and learning.
+
+#### **GitHub Discussions Forum**
+
+The GitHub Discussions forum is a space for extension authors to ask questions, share their work, and stay updated on VS Code announcements.
+
+It is organized into three categories:
+
+- **Announcements**, for official updates, new features, and occasional giveaways;
+
+- **Extension Development QnA**, for questions about development, APIs, and best practices, with issues that cannot be solved via documentation better posted in GitHub Issues;
+
+- **Extension Show and Tell**, where authors can share and promote their extensions and discover new ones.
+
+GitHub Discussions was chosen over Slack or Discord for its better discoverability, as it is indexed in search engines, and it is hosted in a separate repository to remain distinct from GitHub Issues.
+
+[VS Code Community Discussions](https://github.com/microsoft/vscode-discussions/discussions)
+
+#### **Other Community Channels**
+
+Besides the GitHub Discussions forum, the VS Code community interacts through:
+
+- **VS Code Dev Slack**, extension author Q&A, maintained by the community.
+[VS Code Dev Community (Slack)](https://vscode-dev-community.slack.com/)
+
+- **GitHub Issues**, to file issues in the official VS Code repository.
+[VS Code Issues on GitHub](https://github.com/Microsoft/vscode/issues)
+
+- **Stack Overflow**, questions and answers tagged with visual-studio-code.
+[Questions tagged “Visual Studio Code” on Stack Overflow](https://stackoverflow.com/questions/tagged/visual-studio-code)
+
+- **Twitter**, announcements and updates from the development team.
+[The official @code account on X (formerly Twitter)](https://x.com/code)
+
+- **YouTube and TikTok**, video content on VS Code.
+[Visual Studio Code YouTube Channel](https://www.youtube.com/%40code)
+[VS Code on TikTok](https://www.tiktok.com/@vscode)
+
+- **Extension Authoring section in the monthly VS Code Release Notes**, learn about newly released APIs.
+[All the “Extension Authoring” updates in Visual Studio Code v1.105](https://code.visualstudio.com/updates/v1_105#_extension-authoring)
+
+[VS Code Community Discussions for Extension Authors](https://code.visualstudio.com/blogs/2022/10/04/vscode-community-discussions)
 
 ## Evolution of the project
 
