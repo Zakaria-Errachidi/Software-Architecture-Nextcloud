@@ -53,7 +53,20 @@ Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customer
 - Who initiated the project?
 - Who are the main current contributors?
 - Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+Mattermost's community is organized around several tools.
+Firstly, a [forum](https://forum.mattermost.com/) is hosted by the company to answer question and let the community have a place to talk about their issues with mattermost and discuss its development.
+Since Mattermost is a communication tool, they also have deployed a [Mattermost Server](https://community.mattermost.com) for their community.
+To help people deploy their own server, administer them, and build around the application, a [detailed documentation](https://docs.mattermost.com/) is available too. Furthermore, they have a [dedicated documentation](https://developers.mattermost.com/) for the contributors of the project.
+Mattermost has a [Support ticket website](https://support.mattermost.com/hc/en-us/requests/new) aimed to let people contact via e-mail people who can help them with their problems.
+To accompany developers, Mattermost have a [Github organisation](https://github.com/mattermost) regrouping all Mattermost-related projects. They also have made available a tag on [StackOverflow](https://stackoverflow.com/questions/tagged/mattermost) and on [Qiita](https://qiita.com/tags/mattermost), a japanese equivalent of the latter.
+
+Sources : 
+
+- [Mattermost's support page](https://mattermost.com/support/)
+- [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
 
 ## Evolution of the project
 
