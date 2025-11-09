@@ -15,42 +15,42 @@ React encourages splitting the UI into small, reusable components, which improve
 React itself is built with **JavaScript**, and many projects use **TypeScript** for better scalability.  
 Some core technologies and tools in the React ecosystem include:
 
-- **Components**: UI is divided into small, reusable building blocks.  
-- **Virtual DOM**: React only updates the changed parts of the UI for better performance.  
-- **One-way data flow**: Makes state and data management predictable and easier to debug.  
-- **JSX syntax**: Lets developers write HTML-like code inside JavaScript for cleaner UIs.  
-- **React Router**: Used for single-page app navigation.  
-- **Redux/Zustand/Recoil**: For managing complex or shared states.  
-- **Next.js /Remix/Gatsby**: Frameworks that add server-side rendering and advanced routing.  
-- **Tooling**: Webpack, Vite, ESLint, Babel, Jest, and React Testing Library are commonly used.
+**Components**: UI is divided into small, reusable building blocks.  
+**Virtual DOM**: React only updates the changed parts of the UI for better performance.  
+**One-way data flow**: Makes state and data management predictable and easier to debug.  
+**JSX syntax**: Lets developers write HTML-like code inside JavaScript for cleaner UIs.  
+**React Router**: Used for single-page app navigation.  
+**Redux/Zustand/Recoil**: For managing complex or shared states.  
+**Next.js /Remix/Gatsby**: Frameworks that add server-side rendering and advanced routing.  
+**Tooling**: Webpack, Vite, ESLint, Babel, Jest, and React Testing Library are commonly used.
 
 ### Approximate number of users  
 According to several sources:
 
-- Over **11 million** websites use React.  
-- The React npm package is downloaded **more than 20 million times per week**.  
-- About **40%** of professional web developers regularly use React.  
-- As of 2025, out of approximately **2 billion** websites, **1.3 million+** use React for their front-end.
+Over **11 million** websites use React.  
+The React npm package is downloaded **more than 20 million times per week**.  
+About **40%** of professional web developers regularly use React.  
+As of 2025, out of approximately **2 billion** websites, **1.3 million+** use React for their front-end.
 
 **Sources:**  
-- [React.js Trends](https://www.netguru.com/blog/react-js-trends)  
-- [The Rise and Reign of React.js](https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj)  
-- [React Statistics](https://citrusbug.com/blog/react-statistics/)
+[React.js Trends](https://www.netguru.com/blog/react-js-trends)|
+[The Rise and Reign of React.js](https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj)|
+[React Statistics](https://citrusbug.com/blog/react-statistics/)
 
 ### Success stories
 React powers the front-end of many major companies and widely used applications:
 
-- **Facebook/Meta**: Created React to manage complex dynamic UIs with reusable components.  
-- **Instagram**: Built its web interface with React for real-time updates and smooth performance.  
-- **Netflix**: Uses React for a fast, efficient interface that handles massive traffic.  
-- **Airbnb**: Adopted React to improve development speed, engagement, and performance.  
-- **WhatsApp Web**: Uses React to replicate the native app experience on browsers.  
-- **Uber**: Integrated React to handle real-time data with responsive, fluid UI interactions.  
-- **Reddit**: Migrated to React to simplify the codebase and improve navigation speed.
+**Facebook/Meta**: Created React to manage complex dynamic UIs with reusable components.  
+**Instagram**: Built its web interface with React for real-time updates and smooth performance.  
+**Netflix**: Uses React for a fast, efficient interface that handles massive traffic.  
+**Airbnb**: Adopted React to improve development speed, engagement, and performance.  
+**WhatsApp Web**: Uses React to replicate the native app experience on browsers.  
+**Uber**: Integrated React to handle real-time data with responsive, fluid UI interactions.  
+**Reddit**: Migrated to React to simplify the codebase and improve navigation speed.
 
 **Sources:**  
-- [React Success Stories](https://www.appclonescript.com/react-success-transforming-global-businesses/)  
-- [React (Software)](https://en.wikipedia.org/wiki/React_(software))
+[React Success Stories](https://www.appclonescript.com/react-success-transforming-global-businesses/)|  
+[React (Software)](https://en.wikipedia.org/wiki/React_(software))
 
 
 ## Stakeholders
@@ -62,17 +62,17 @@ React is maintained and developed as an **open-source project** led by **Meta (F
 
 The main contributors are:
 
-- **Meta (Facebook)**: which still maintains and leads the project, managing releases and the overall roadmap.  
-- **Open-source contributors from around the world**: including engineers from major companies such as **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
-- **The React Core Team**: composed of Meta engineers and community maintainers responsible for the architecture, releases, and official documentation of React.
+**Meta (Facebook)**: which still maintains and leads the project, managing releases and the overall roadmap.  
+**Open-source contributors from around the world**: including engineers from major companies such as **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
+**The React Core Team**: composed of Meta engineers and community maintainers responsible for the architecture, releases, and official documentation of React.
 
 These contributors work together via GitHub through an **open development model**, where all discussions, issues, and proposals are public.  
 React uses an **RFC (Request for Comments)** system for proposing and reviewing new features transparently.
 
 **Sources:**  
-- [React How to Contribute (Official Docs)](https://legacy.reactjs.org/docs/how-to-contribute.html)  
-- [React Contributors](https://github.com/facebook/react/graphs/contributors)  
-- [Inside React Development](https://engineering.fb.com/tag/react/)
+[React How to Contribute (Official Docs)](https://legacy.reactjs.org/docs/how-to-contribute.html)|
+[React Contributors](https://github.com/facebook/react/graphs/contributors)|
+[Inside React Development](https://engineering.fb.com/tag/react/)
 
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
