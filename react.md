@@ -92,6 +92,13 @@ The React community is mainly organized around its official website. It offers d
 
 **Social Networks and Events:** React also has a big presence on social media like X (Twitter), Dev.to, and YouTube, where developers share tutorials and news. Many events such as React Conf and React Summit are organized to bring the community together and promote collaboration.
 
+**Sources:**  
+[React Official Website](https://reactjs.org/community/support.html)
+[React GitHub Repository](https://github.com/facebook/react)
+[Reactiflux Discord](https://www.reactiflux.com/)
+[Stack Overflow React Tag](https://stackoverflow.com/questions/tagged/reactjs) | [Reddit React Community](https://www.reddit.com/r/reactjs/)
+[React Conf](https://reactconf.com/) | [React Summit](https://reactsummit.com/)
+
 ## Evolution of the project
 
 - Project timeline (with key dates)  
