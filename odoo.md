@@ -1,18 +1,46 @@
-# Software name
+# Odoo
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
-
-*name of the students working on that analysis.*
+*Clément Cardon, Mathis Danquigny, Dylan Torok*
 
 ## Context
 
-- What is the purpose of the software?
-- What are the main technologies used?
-- Approximate number of users (if possible)
-- Success story: one particularly successful use of the software
+### What is the purpose of the software ?
+
+Odoo is an open-source Enterprise Resource Planning (ERP) system designed to integrate all key business functions within a single, modular platform.
+It offers applications for sales, accounting, project management, inventory, manufacturing, marketing, human resources, and customer relationship management (CRM).
+Each application can be installed independently and extended with community-developed modules.
+The software aims to provide a flexible and affordable alternative to proprietary ERP systems such as SAP or Oracle, making enterprise management accessible to small and medium-sized companies.
+
+### What are the main technologies used ?
+
+- Backend: Python
+- Frontend: JavaScript (OWL framework), XML, QWeb templates
+- Database: PostgreSQL
+- Web framework: Odoo Framework (based on Werkzeug)
+- Architecture: Client–server model with modular add-ons and a JSON-RPC API
+
+(source: [Odoo GitHub Repository](https://github.com/odoo/odoo))
+
+### Approximate number of users
+
+According to official statements from Odoo S.A., the software is used by more than 15 million users in over 120 countries.
+This number includes both Odoo Community (open-source) and Odoo Enterprise (commercial) editions, used by companies, organizations, and institutions across multiple sectors. (source: [odoo.com](https://www.odoo.com)).
+
+### Success story
+
+Odoo is used by companies of all sizes and sectors, from local manufacturers to international corporations.
+Below are three examples illustrating its adaptability and real-world impact:
+
+La Coiffe - A Champagne packaging company specialized in bottle caps and decorative foils.
+The firm implemented Odoo to manage Sales, Accounting, Purchasing, Manufacturing, Inventory, and Maintenance within a single ERP system.
+*Sources:* [Odoo Customer Page](https://www.odoo.com/fr_FR/customers/la-coiffe-6963570), [Company Website](https://www.lacoiffe.fr)
+
+Danone Argentina - The Argentinian subsidiary of the global food company Danone adopted Odoo to streamline its regional operations and data management, following successful deployments in Colombia and Australia.
+*Sources:* [Odoo Customer Page](https://www.odoo.com/fr_FR/customers/danone-argentina-3942360), [Kodershop Blog](https://kodershop.com/blog/odoo-articles-3/odoo-success-stories-how-businesses-transform-win-427)
+
+Axians NC (New Caledonia) - The New Caledonian branch of Axians, a subsidiary of VINCI Energies, uses Odoo to handle sales, invoicing, inventory, and accounting across its local operations.
+This example highlights Odoo’s flexibility and deployment capabilities even in geographically remote regions.
+*Sources:* [Odoo Customer Page](https://www.odoo.com/fr_FR/customers/axians-nc-1876176), [Axians NC Odoo Instance](https://odoo.myaxians.nc/website/info)
 
 ## Stakeholders
 
