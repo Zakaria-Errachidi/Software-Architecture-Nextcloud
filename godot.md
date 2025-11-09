@@ -85,6 +85,12 @@ source: [cassette-beasts](https://www.pcgamer.com/cassette-beasts-is-the-best-po
 ## Stakeholders
 
 - Who initiated the project?
+
+Godot was initially created by 2 personnes, Juan Linietsky and Ariel Manzue. It was developed in Argentine, in the city of Buenos Aires, And was first made for companies in Latin America before being publically released in 2014.
+To be more specific, it was Linietsky who decided to release the source code on github, as he was planning on moving away from Argentina.
+
+source: [Wikipédia godot](https://en.wikipedia.org/wiki/Godot_(game_engine))
+
 - Who are the main current contributors?
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
