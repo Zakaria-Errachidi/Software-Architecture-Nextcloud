@@ -69,7 +69,12 @@ VS Code has a large ecosystem with over 100,000 extensions in its Marketplace de
 
 [Official Microsoft Developer blog celebrating Visual Studio Code's community and growth in 2025](https://developer.microsoft.com/blog/celebrating-50-million-developers-the-journey-of-visual-studio-and-visual-studio-code)
 
-- Who are the main users?
+### Who are the main users?
+
+Visual Studio Code (VSCode) is used by developers looking for a lightweight, free, versatile, and customizable code editor. It is popular among web developers, as well as those who program in Python, C/C++, Java, and other languages thanks to its wide range of extensions. With over 50 million monthly active users, it is used by students, freelancers, small businesses, and professionals alike. VSCode facilitates development, debugging, and collaboration thanks to its many features and extensions, and works on Windows, Linux, and macOS. It is a recommended tool for everyone, from beginners to experts, who want an environment that is both powerful and easy to use.
+
+[Visual Studio Code](https://en.wikipedia.org/wiki/Visual_Studio_Code)
+
 - How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
