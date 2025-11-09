@@ -84,16 +84,27 @@ source: [cassette-beasts](https://www.pcgamer.com/cassette-beasts-is-the-best-po
 
 ## Stakeholders
 
-- Who initiated the project?
+### Who initiated the project?
 
 Godot was initially created by 2 persons, Juan Linietsky and Ariel Manzue. It was developed in Argentine, in the city of Buenos Aires, And was first made for companies in Latin America before being publicly released in 2014.
 To be more specific, it was Linietsky who decided to release the source code on github, as he was planning on moving away from Argentina.
 
 source: [Wikipédia godot](https://en.wikipedia.org/wiki/Godot_(game_engine))
 
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who are the main current contributors?
+### Who are the main users?
+
+Based on community poll conducted by Godot this year and a study about Godot Engine, we learnt that the main users of Godot are hobbyist, the rest being a diverse mix of independent game developers, freelancers, small studios, and educators.
+
+Most users are male developers focused on 2D game creation, with a smaller but growing group working on 3D projects and GUI-based applications. 
+The majority are between 26 and 45 years old, moslty from Europe or North America with a minority in Asia.
+
+Most Godot users are self-taught, who mostly works alone or in a smaller scale in groups of 2–5 people using GDScript as their primary programming language. Their projects are generally non-commercial or passion-driven, with only a minority earning revenue through direct sales or donations on platforms like Itch.io and Steam.
+
+source: [community poll](https://docs.google.com/forms/d/e/1FAIpQLScKWGJoLEeNW1qrsDfZRfk7gHultapacH5ZhQmo9XRZADW1IQ/viewanalytics)
+[study on godot](https://arxiv.org/html/2401.01909v2/#S1)
+
+### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
