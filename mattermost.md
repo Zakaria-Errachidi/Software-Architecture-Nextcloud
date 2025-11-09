@@ -61,9 +61,9 @@ Firstly, a [forum](https://forum.mattermost.com/) is hosted by the company to an
 Since Mattermost is a communication tool, they also have deployed a [Mattermost Server](https://community.mattermost.com) for their community.
 To help people deploy their own server, administer them, and build around the application, a [detailed documentation](https://docs.mattermost.com/) is available too. Furthermore, they have a [dedicated documentation](https://developers.mattermost.com/) for the contributors of the project.
 Mattermost has a [Support ticket website](https://support.mattermost.com/hc/en-us/requests/new) aimed to let people contact via e-mail people who can help them with their problems.
-To accompany developers, Mattermost have a [Github organisation](https://github.com/mattermost) regrouping all Mattermost-related projects. They also have made available a tag on [StackOverflow](https://stackoverflow.com/questions/tagged/mattermost) and on [Qiita](https://qiita.com/tags/mattermost), a japanese equivalent of the latter.
+To accompany developers, Mattermost have a [Github organization](https://github.com/mattermost) regrouping all Mattermost-related projects. They also have made available a tag on [StackOverflow](https://stackoverflow.com/questions/tagged/mattermost) and on [Qiita](https://qiita.com/tags/mattermost), a japanese equivalent of the latter.
 
-Sources : 
+Sources :
 
 - [Mattermost's support page](https://mattermost.com/support/)
 - [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
