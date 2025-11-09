@@ -79,9 +79,13 @@ React uses an **RFC (Request for Comments)** system for proposing and reviewing 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
 The React community is mainly organized around its official website .It offers detailed documentation, tutorials, and official updates. The site is the main reference point for both beginners and experienced developers.
+
 **GitHub Collaboration**: React is developed in an open-source way on GitHub . Developers from all over the world can report bugs, suggest improvements , and contribute directly to the project. This platform is the center of all technical discussions and code contributions.
+
 **Community Support**:One of the most active spaces for discussion is the Reactiflux Discord server.It allows developers to communicate in real time, ask questions ,and share experiences. The atmosphere is generally very welcoming and supportive, especially for newcomers.
+
 **Discussion Platforms**: In addition to Discord , the community exchanges knowledge on **Stack Overflow**, **Reddit** and other forums. These spaces are useful for troubleshooting and discovering best practices.
+
 **Social Networks and Events**:React also has a big presence on social media like X (Twitter), Dev.to, and YouTube, where developers share tutorials and news. Many events such as React Conf and React Summit are organized to bring the community together and promote collaboration.
 
 ## Evolution of the project
