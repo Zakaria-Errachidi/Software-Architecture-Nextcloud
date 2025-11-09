@@ -50,7 +50,9 @@ Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customer
 
 ## Stakeholders
 
-- Who initiated the project?
+### Who initiated the project?
+Mattermost was initiated in 2011 by SpinPunch, an online gaming studio founded by Ian Tien. At that time, the team was using an HTML5 game engine and had developed an internal messaging tool to communicate during game development. Facing limitations with existing solutions, they decided to repurpose and improve their own internal messaging tool. In 2015, Ian Tien and his team transformed this tool into a full open-source project, giving birth Mattermost, a team communication platform designed as an open-source alternative to Slack.
+Sources: https://mattermost.com/open-source/
 - Who are the main current contributors?
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
