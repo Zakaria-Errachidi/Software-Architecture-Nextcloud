@@ -32,8 +32,6 @@ According to several sources:
 - About **40%** of professional web developers regularly use React.  
 - As of 2025, out of approximately **2 billion** websites, **1.3 million+** use React for their front-end.
 
-> These numbers may vary depending on survey methodology and data collection.
-
 **Sources:**  
 - [React.js Trends](https://www.netguru.com/blog/react-js-trends)  
 - [The Rise and Reign of React.js](https://dev.to/hexadecimalsoftware/the-rise-and-reign-of-reactjs-understanding-its-popularity-in-2024-41lj)  
