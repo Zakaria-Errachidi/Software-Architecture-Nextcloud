@@ -64,7 +64,7 @@ Scratch’s primary users are children aged 8 to 16, but the platform also attra
 
 Source :
 
--[Page from Scratch](https://scratch.mit.edu/help/parents/)
+- [Page from Scratch](https://scratch.mit.edu/help/parents/)
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
