@@ -1,10 +1,5 @@
 # Godot Engine
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
-
 *Nathan Fastyn, Whitney Wable, Laura Yapo, Thomas Dubleumortier.*
 
 ## Context
@@ -30,7 +25,7 @@ because they wanted the most *cross platform and language* friendly possible.
 sources: [godot_engine_faq](https://docs.godotengine.org/en/stable/about/faq.html#doc-faq-why-scons),
 [godot_engine_index](https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html)
 
-However, because of the philosophie of the engine, the supported languages are way more diverse, we can use:
+However, because of the philosophy of the engine, the supported languages are way more diverse, we can use:
 
 - C++
 - C#
