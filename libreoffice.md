@@ -58,10 +58,25 @@ Source:
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+### Who are the main current contributors?
+
+From the release info for LibreOffice 25.2:
+
+The release had contributions from 176 developers. 
+
+47% of the code-commits came from ~50 developers employed by ecosystem companies (such as Collabora and allotropia) and other organisations. 
+
+31% from 7 developers employed by The Document Foundation. 
+
+22% from 119 individual volunteer developers.
+
+Source:
+
+-[The Document Foundation Blog](https://blog.documentfoundation.org/blog/2025/02/06/libreoffice-25-2)
+
+### Who are the main users?
+### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
