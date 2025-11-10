@@ -62,7 +62,7 @@ Source:
 
 The LibreOffice project was initiated in September 2010 by a group of key developers and community members from the existing OpenOffice.org project.
 These individuals, concerned about the future direction of the suite following Oracle's acquisition of Sun Microsystems, created a fork of the codebase and established an independent entity known as The Document Foundation (TDF).
-The creation of TDF and the launch of LibreOffice were driven by the goal of providing a vendor independent, open, and communityfocused platform for the development of the office suite.
+The creation of TDF and the launch of LibreOffice were driven by the goal of providing a vendor independent, open, and community focused platform for the development of the office suite.
 
 Source:
 
@@ -74,7 +74,7 @@ From the release info for LibreOffice 25.2:
 
 The release had contributions from 176 developers.
 
-47% of the code-commits came from ~50 developers employed by ecosystem companies (such as Collabora and allotropia) and other organisations.
+47% of the code-commits came from ~50 developers employed by ecosystem companies (such as Collabora and allotropia) and other organizations.
 
 31% from 7 developers employed by The Document Foundation.
 
