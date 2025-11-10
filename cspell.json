@@ -1,7 +1,9 @@
 {
     "version": "0.1",
     "language": "en",
-    "dictionaries": ["en"],
+    "dictionaries": [
+        "en"
+    ],
     "words": [
         "Odoo",
         "odoo",
@@ -60,7 +62,7 @@
         "Office",
         "Nextcloud",
         "Symfony",
-        "Collabora",   
+        "Collabora",
         "creds",
         "Manal",
         "Elmoundif",
@@ -82,16 +84,16 @@
         "Amayas",
         "Photoshop",
         "C",
-        "Python", 
-        "Scheme", 
-        "Script-Fu", 
+        "Python",
+        "Scheme",
+        "Script-Fu",
         "Perl",
         "GTK",
         "Toolkit",
-        "Windows", 
-        "macOS", 
+        "Windows",
+        "macOS",
         "Linux",
-        "Carl", 
+        "Carl",
         "Hermansen",
         "MacBook",
         "Adobe",
@@ -122,6 +124,7 @@
         "Spilman",
         "Wikipédia",
         "Codemag",
+        "Karlitschek",
         "Godot"
     ],
     "flagWords": []
