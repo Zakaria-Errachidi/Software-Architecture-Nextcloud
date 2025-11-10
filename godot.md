@@ -105,6 +105,23 @@ source: [community poll](https://docs.google.com/forms/d/e/1FAIpQLScKWGJoLEeNW1q
 [study on godot](https://arxiv.org/html/2401.01909v2/#S1)
 
 ### How is organized the community? (forums, mailing list, web site, etc)
+The Godot community is highly active and well-structured across multiple platforms, fostering collaboration and 
+knowledge sharing among developers of all levels. The main hub of interaction is the official Godot Engine website (godotengine.org), 
+which provides documentation, tutorials, and access to the source code.
+Developers and contributors mainly communicate through the official Godot forums and the Godot Q&A platform, 
+where users can ask questions, share projects, and report bugs.
+The community also maintains a strong presence on GitHub, where development is coordinated through issue tracking, pull requests, 
+and project discussions.
+For more dynamic communication, there are Discord and Matrix channels where both beginners and advanced users can exchange in real time.
+Additionally, the project offers mailing lists for development updates and social media groups on Reddit, Twitter (X), and Mastodon
+to promote events, showcase projects, and discuss upcoming features.
+Overall, the Godot community is considered one of the most open and welcoming in the open-source ecosystem, 
+with a strong emphasis on transparency, documentation, and inclusivity.
+
+sources: [godot_engine_community](https://godotengine.org/fr/)
+         [github_godot](https://github.com/godotengine/godot)
+         [reddit_godot](https://www.reddit.com/r/godot/)
+         [discord_godot](https://discord.com/invite/godotengine)
 
 ## Evolution of the project
 
