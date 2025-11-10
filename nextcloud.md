@@ -106,7 +106,14 @@ Today, **more than 2 million users** benefit from this Nextcloud-based infrastru
 
 ## Stakeholders
 
-- Who initiated the project?
+### Who Initiated the Nextcloud Project?
+
+Nextcloud was initiated in **June 2016** by **Frank Karlitschek**, together with a team of experienced open-source developers, to empower users to take back control over their data and communication. Karlitschek had previously started the **ownCloud** project in 2010 with a similar mission of giving users control over their file storage and sharing, and in 2016 he launched Nextcloud as a way to take this vision further with a more open, community-driven approach.
+
+**Sources**:  
+[Nextcloud – About](https://nextcloud.com/about/)  
+[Frank Karlitschek – oSC19 Presentation](https://events.opensuse.org/conferences/oSC19/program/proposals/2219)
+
 - Who are the main current contributors?
 - Who are the main users?
 - How is organized the community? (forums, mailing list, web site, etc)
