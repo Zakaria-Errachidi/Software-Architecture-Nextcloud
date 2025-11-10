@@ -140,10 +140,10 @@ Educational institutions use Nextcloud to share teaching materials, assignments,
 Finally, many individual users choose Nextcloud for personal cloud storage and backups, appreciating its open-source philosophy, transparency, and strong focus on privacy and security.  
 
 **Sources:**  
-- [Nextcloud Official Website](https://nextcloud.com)  
-- [European Data Protection Supervisor – Nextcloud Case Study](https://edps.europa.eu)  
-- [Wikipedia – Nextcloud](https://en.wikipedia.org/wiki/Nextcloud)  
-- [CNIL – Cloud Services and GDPR Compliance](https://www.cnil.fr)
+[Nextcloud Official Website](https://nextcloud.com)  
+[European Data Protection Supervisor – Nextcloud Case Study](https://edps.europa.eu)  
+[Wikipedia – Nextcloud](https://en.wikipedia.org/wiki/Nextcloud)  
+[CNIL – Cloud Services and GDPR Compliance](https://www.cnil.fr)
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
