@@ -94,9 +94,12 @@ More than **1.5 million companies** worldwide use React, from startups to major 
 
 
 **Sources:**
-[eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development?utm_source=chatgpt.com)
-[careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/?utm_source=chatgpt.com)
-[enlyft.com](https://enlyft.com/tech/products/react?utm_source=chatgpt.com)
+[eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development?utm_source=chatgpt.com)  
+
+[careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/?utm_source=chatgpt.com)  
+
+[enlyft.com](https://enlyft.com/tech/products/react?utm_source=chatgpt.com)  
+
 
 In summary, React’s main users are **companies and developers** who focus on creating high-performance, interactive user interfaces — including both **major tech corporations** and **small to medium businesses** worldwide.
 
