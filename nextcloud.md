@@ -142,7 +142,6 @@ Official documentation is available at [docs.nextcloud.com](https://docs.nextclo
 In addition, the community organizes events such as the annual **Nextcloud Conference** and **Contributor Weeks**, announced on the official website and forum.  
 All these platforms together form a transparent and collaborative ecosystem that drives the open-source development of Nextcloud.
 
-
 ## Evolution of the project
 
 - Project timeline (with key dates)
