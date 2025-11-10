@@ -96,7 +96,7 @@ The **main users** of the React framework are a wide range of companies and deve
 More than **1.5 million companies** worldwide use React, from startups to major enterprises. Its popularity stems from its strong community, ease of integration, and rich ecosystem of supporting tools.  
 
 **Sources:**  
-- [eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development?utm_source=chatgpt.com)  
+- [eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development?utm_source=chatgpt.com)    
 - [careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/?utm_source=chatgpt.com)  
 - [enlyft.com](https://enlyft.com/tech/products/react?utm_source=chatgpt.com)  
 
