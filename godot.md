@@ -92,6 +92,24 @@ To be more specific, it was Linietsky who decided to release the source code on 
 source: [Wikipédia godot](https://en.wikipedia.org/wiki/Godot_(game_engine))
 
 ### Who are the main current contributors?
+
+Founders and Leadership :
+- Juan Linietsky (aka reduz) – Co-founder and Lead Developer
+- Ariel Manzur (aka punto-) – Co-founder
+- Rémi Verschelde (aka akien-mga) – Project Manager for Godot
+The Board of Directors of the Godot Foundation also includes: Bastiaan Olij, Clay John, George Marques, HP van Braam, and Julian Murgia.
+
+Main Technical Contributors :
+According to the official “Teams” page of Godot Engine, several key contributors are responsible for different areas of development.
+- Core: Juan Linietsky, George Marques, HP van Braam
+- Build System: Rémi Verschelde, Aaron Franke
+- Scripting & GDScript: George Marques, among others
+- Rendering: Clay John, Bastiaan Olij, Hugo Locurcio
+- Platforms: Pāvels Nadtočajevs, Rémi Verschelde
+- Documentation / Website / Community: Hugo Locurcio, Rémi Verschelde, etc
+
+sources: [Contact Godot](https://godotengine.org/contact/) [Teams Godot](https://godotengine.org/teams/) [Governance Godot](https://godotengine.org/governance/)
+
 ### Who are the main users?
 
 Based on community poll conducted by Godot this year and a study about Godot Engine, we learnt that the main users of Godot are hobbyist, the rest being a diverse mix of independent game developers, freelancers, small studios, and educators.
@@ -101,7 +119,7 @@ The majority are between 26 and 45 years old, moslty from Europe or North Americ
 
 Most Godot users are self-taught, who mostly works alone or in a smaller scale in groups of 2–5 people using GDScript as their primary programming language. Their projects are generally non-commercial or passion-driven, with only a minority earning revenue through direct sales or donations on platforms like Itch.io and Steam.
 
-source: [community poll](https://docs.google.com/forms/d/e/1FAIpQLScKWGJoLEeNW1qrsDfZRfk7gHultapacH5ZhQmo9XRZADW1IQ/viewanalytics)
+sources: [community poll](https://docs.google.com/forms/d/e/1FAIpQLScKWGJoLEeNW1qrsDfZRfk7gHultapacH5ZhQmo9XRZADW1IQ/viewanalytics)
 [study on godot](https://arxiv.org/html/2401.01909v2/#S1)
 
 ### How is organized the community? (forums, mailing list, web site, etc)
