@@ -118,7 +118,7 @@ sources: [Contact Godot](https://godotengine.org/contact/) [Teams Godot](https:/
 Based on community poll conducted by Godot this year and a study about Godot Engine, we learnt that the main users of Godot are hobbyist, the rest being a diverse mix of independent game developers, freelancers, small studios, and educators.
 
 Most users are male developers focused on 2D game creation, with a smaller but growing group working on 3D projects and GUI-based applications.
-The majority are between 26 and 45 years old, moslty from Europe or North America with a minority in Asia.
+The majority are between 26 and 45 years old, mostly from Europe or North America with a minority in Asia.
 
 Most Godot users are self-taught, who mostly works alone or in a smaller scale in groups of 2–5 people using GDScript as their primary programming language. Their projects are generally non-commercial or passion-driven, with only a minority earning revenue through direct sales or donations on platforms like Itch.io and Steam.
 
