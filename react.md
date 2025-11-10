@@ -59,6 +59,8 @@ React powers the front-end of many major companies and widely used applications:
 ## Stakeholders
 
 ### Who initiated the project?
+The React JavaScript library was created by Jordan Walke, a software engineer at Facebook
+React was first deployed on Facebook's newsfeed in 2011 and later on Instagram in 2012, it was then made open source in May 2013 at JSConf US. Even tho Jordan Walke was the creator, it was soon taken by a Facebook team which contributed to its success.
 
 ### Who are the main current contributors?
 
