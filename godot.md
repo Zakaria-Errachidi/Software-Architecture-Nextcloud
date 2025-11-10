@@ -94,13 +94,16 @@ source: [Wikipédia godot](https://en.wikipedia.org/wiki/Godot_(game_engine))
 ### Who are the main current contributors?
 
 Founders and Leadership :
+
 - Juan Linietsky (aka reduz) – Co-founder and Lead Developer
 - Ariel Manzur (aka punto-) – Co-founder
 - Rémi Verschelde (aka akien-mga) – Project Manager for Godot
+
 The Board of Directors of the Godot Foundation also includes: Bastiaan Olij, Clay John, George Marques, HP van Braam, and Julian Murgia.
 
 Main Technical Contributors :
 According to the official “Teams” page of Godot Engine, several key contributors are responsible for different areas of development.
+
 - Core: Juan Linietsky, George Marques, HP van Braam
 - Build System: Rémi Verschelde, Aaron Franke
 - Scripting & GDScript: George Marques, among others
@@ -114,7 +117,7 @@ sources: [Contact Godot](https://godotengine.org/contact/) [Teams Godot](https:/
 
 Based on community poll conducted by Godot this year and a study about Godot Engine, we learnt that the main users of Godot are hobbyist, the rest being a diverse mix of independent game developers, freelancers, small studios, and educators.
 
-Most users are male developers focused on 2D game creation, with a smaller but growing group working on 3D projects and GUI-based applications. 
+Most users are male developers focused on 2D game creation, with a smaller but growing group working on 3D projects and GUI-based applications.
 The majority are between 26 and 45 years old, moslty from Europe or North America with a minority in Asia.
 
 Most Godot users are self-taught, who mostly works alone or in a smaller scale in groups of 2–5 people using GDScript as their primary programming language. Their projects are generally non-commercial or passion-driven, with only a minority earning revenue through direct sales or donations on platforms like Itch.io and Steam.
@@ -139,7 +142,7 @@ For more dynamic communication, there are **Discord and Matrix** channels where 
 Additionally, the project offers mailing lists for development updates and social media groups on **Reddit, Twitter (X), and Mastodon**
 to promote events, showcase projects, and discuss upcoming features.
 
-Overall, the Godot community is considered one of the most open and welcoming in the open-source ecosystem, 
+Overall, the Godot community is considered one of the most open and welcoming in the open-source ecosystem,
 with a strong emphasis on transparency, documentation, and inclusivity.
 
 sources: [godot_engine_community](https://godotengine.org/fr/)
