@@ -61,8 +61,6 @@ The main users include small and medium-sized enterprises (SMEs) looking for an 
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
-### How is organized the community? (forums, mailing list, web site, etc)
-
 - **Overall structure.** The ecosystem is organized around **Odoo S.A.’s official channels** (website, docs, forums, GitHub) and the **Odoo Community Association (OCA)**, a non-profit that coordinates community projects and governance. ([Odoo][1])
 
 - **Official docs & contribution workflow.** Central documentation includes contributor guides and coding guidelines; external contributors submit changes via GitHub and must sign the **Contributor License Agreement (CLA)**. ([Odoo][2])
