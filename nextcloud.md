@@ -115,6 +115,20 @@ Nextcloud was initiated in **June 2016** by **Frank Karlitschek**, together with
 [Frank Karlitschek – oSC19 Presentation](https://events.opensuse.org/conferences/oSC19/program/proposals/2219)
 
 ### Who are the main current contributors?
+
+- **Louis Chemineau** — Software Engineer, Server & Front-end  
+- **Julien Veyssier** — Software Engineer, Integrations  
+- **Carl Schwan** — Software Engineer, Files Team  
+- **Maxence Lange** — Software Engineer, Server & Full-text Search  
+- **Robin Appelman** — Software Engineer, Server & UX Design  
+- **Tom Schwarz** — Software Engineer, Mobile Team  
+- **Frank Karlitschek** — Founder & CEO (vision, architecture, community direction)  
+- **Joas Schilling** — Software Architect, Core Server & Security  
+- **Björn Schießle** — Software Engineer, Federation & Encryption Systems  
+- **Jan-Christoph Borchardt** — Design Lead, UI/UX & Accessibility  
+**Source:**  
+[Nextcloud – Meet the Team](https://nextcloud.com/team/)  
+
 ### Who are the main users?
 ### How is organized the community? (forums, mailing list, web site, etc)
 
