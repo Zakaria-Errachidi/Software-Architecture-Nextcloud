@@ -114,9 +114,9 @@ Nextcloud was initiated in **June 2016** by **Frank Karlitschek**, together with
 [Nextcloud – About](https://nextcloud.com/about/)  
 [Frank Karlitschek – oSC19 Presentation](https://events.opensuse.org/conferences/oSC19/program/proposals/2219)
 
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who are the main current contributors?
+### Who are the main users?
+### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
