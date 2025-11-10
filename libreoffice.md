@@ -95,7 +95,7 @@ A large portion of users are students and Linux users, since LibreOffice is ofte
 
 The LibreOffice community is organized around The Document Foundation (TDF), a non-profit organization that coordinates global development, communication, and governance. The project emphasizes openness and decentralization, with contributors from all around the world collaborating through various online platforms.
 
-Communication primarily happens through mailing lists, which remain the main discussion channel for both global and local (native-language) communities. There are mailing lists dedicated to development (libreoffice@lists.freedesktop.org), quality assurance, documentation, design, marketing, localization, and user support.
+Communication primarily happens through mailing lists, which remain the main discussion channel for both global and local (native-language) communities. There are mailing lists dedicated to development ("libreoffice@lists.freedesktop.org"), quality assurance, documentation, design, marketing, localization, and user support.
 
 For real-time discussions, community members use IRC channels on Libera.Chat.
 Questions and support are also available through the Ask LibreOffice platform a web-based Q&A site similar to Stack Overflow and via community forums like Nabble.
@@ -104,7 +104,7 @@ The community’s coordination and information sharing take place through the of
 Local “Native Language Communities” maintain their own websites, mailing lists, and support forums to help users in their languages.
 In addition, The Document Foundation manages an authentication and infrastructure system (Single Sign-On, Gerrit code review, Bugzilla, etc.) that enables developers, translators, and QA contributors to collaborate efficiently.
 
-Sources: 
+Sources:
 
 - [LibreOffice Community - Official Site](https://www.libreoffice.org/community/get-involved/)
 - [LibreOffice - Mailing Lists](https://www.libreoffice.org/get-help/mailing-lists)
