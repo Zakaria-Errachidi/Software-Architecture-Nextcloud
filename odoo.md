@@ -61,6 +61,28 @@ The main users include small and medium-sized enterprises (SMEs) looking for an 
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
+* **Overall structure.** The ecosystem is organized around **Odoo S.A.’s official channels** (website, docs, forums, GitHub) and the **Odoo Community Association (OCA)**, a non-profit that coordinates community projects and governance. ([Odoo][1])
+
+* **Official docs & contribution workflow.** Central documentation includes contributor guides and coding guidelines; external contributors submit changes via GitHub and must sign the **Contributor License Agreement (CLA)**. ([Odoo][2])
+
+* **Code hosting & issue tracking.** Source code and bug reports are handled on GitHub (main `odoo/odoo` repo and issue tracker). Continuous integration uses **Runbot** to test branches/PRs. ([GitHub][3])
+
+* **Community Q&A.** Day-to-day support happens on the **Odoo Help Forum** (searchable Q&A, tips, and how-tos). ([Odoo][4])
+
+* **Translations.** Localization is community-driven on **translate.odoo.com** (Weblate), with contribution instructions in the project wiki. The OCA runs its own Weblate for OCA addons. ([Odoo Translations][5])
+
+* **OCA governance & channels.** The OCA organizes work in **PSC teams (Project Steering Committees)**, hosts hundreds of addon repositories on GitHub, and maintains public **mailing lists** for contributors. It also offers a community app store/catalog. Real-time chat happens on **Discord/Matrix** (listed on OCA’s “Contact the community” page). ([Odoo Community Association (OCA)][6])
+
+* **Events.** The community meets at **Odoo Experience** (talks, trainings, networking) and **OCA Days** (code sprints, talks, contributor meetups). ([Odoo][7])
+
+[1]: https://www.odoo.com/page/community "Community"
+[2]: https://www.odoo.com/documentation/19.0/contributing.html "Contributing — Odoo 19.0 documentation"
+[3]: https://github.com/odoo "Odoo · GitHub"
+[4]: https://www.odoo.com/forum "Forum Navigation"
+[5]: https://translate.odoo.com/languages/ "Languages @ Odoo Translations"
+[6]: https://odoo-community.org/page/organization "organization | The Odoo Community Association | OCA"
+[7]: https://www.odoo.com/event/odoo-experience-2025-6601/page/oxp25-introduction "The #1 Tech & Business event in Europe"
+
 ## Evolution of the project
 
 - Project timeline (with key dates)
