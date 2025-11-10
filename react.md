@@ -84,12 +84,12 @@ React uses an **RFC (Request for Comments)** system for proposing and reviewing 
 
 The **main users** of the React framework are a wide range of companies and developers who build dynamic, efficient, and scalable web applications. React is primarily used by:
 
-## Major Tech Companies
+##### Major Tech Companies
 - **Meta (Facebook)** : Creator and primary maintainer of React, used extensively across Facebook, Instagram, and WhatsApp web interfaces.  
 
 - **Netflix**, **Airbnb**, **Uber**, **Dropbox**, and **Atlassian** : Use React for its performance, reusable components, and flexibility in building large-scale web applications.  
 
-## Global Adoption
+##### Global Adoption
 More than **1.5 million companies** worldwide use React, from startups to major enterprises. Its popularity stems from its strong community, ease of integration, and rich ecosystem of supporting tools.  
 
 
