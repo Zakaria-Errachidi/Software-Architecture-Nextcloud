@@ -130,7 +130,18 @@ Nextcloud was initiated in **June 2016** by **Frank Karlitschek**, together with
 [Nextcloud – Meet the Team](https://nextcloud.com/team/)  
 
 ### Who are the main users?
+
 ### How is organized the community? (forums, mailing list, web site, etc)
+
+The **Nextcloud community** is organized around several official platforms that support collaboration, communication, and contribution.  
+The main website [nextcloud.com](https://nextcloud.com) serves as the central hub for information about the project, events, and enterprise services.  
+Community discussions and user support take place on the official forum at [help.nextcloud.com](https://help.nextcloud.com).  
+Developers collaborate on source code, issues, and pull requests through the project’s GitHub organization at [github.com/nextcloud](https://github.com/nextcloud).  
+Mailing lists hosted at [mailman.nextcloud.com](https://mailman.nextcloud.com) are used for coordination within specific teams, while translations are managed via [Transifex](https://www.transifex.com/nextcloud/nextcloud).  
+Official documentation is available at [docs.nextcloud.com](https://docs.nextcloud.com), covering user, administrator, and developer guides.  
+In addition, the community organizes events such as the annual **Nextcloud Conference** and **Contributor Weeks**, announced on the official website and forum.  
+All these platforms together form a transparent and collaborative ecosystem that drives the open-source development of Nextcloud.
+
 
 ## Evolution of the project
 
