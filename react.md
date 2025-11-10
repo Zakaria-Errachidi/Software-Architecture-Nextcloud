@@ -87,18 +87,19 @@ The **main users** of the React framework are a wide range of companies and deve
 
 #### Major Tech Companies
 
-- **Meta (Facebook)** : Creator and primary maintainer of React, used extensively across Facebook, Instagram, and WhatsApp web interfaces.  
+- **Meta (Facebook)** : Creator and primary maintainer of React, used extensively across Facebook, Instagram, and WhatsApp web interfaces.
 
-- **Netflix**, **Airbnb**, **Uber**, **Dropbox**, and **Atlassian** : Use React for its performance, reusable components, and flexibility in building large-scale web applications.  
+- **Netflix**, **Airbnb**, **Uber**, **Dropbox**, and **Atlassian** : Use React for its performance, reusable components, and flexibility in building large-scale web applications.
 
 #### Global Adoption
 
-More than **1.5 million companies** worldwide use React, from startups to major enterprises. Its popularity stems from its strong community, ease of integration, and rich ecosystem of supporting tools.  
+More than **1.5 million companies** worldwide use React, from startups to major enterprises. Its popularity stems from its strong community, ease of integration, and rich ecosystem of supporting tools.
 
-**Sources:**  
-- [eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development?utm_source=chatgpt.com)    
-- [careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/?utm_source=chatgpt.com)  
-- [enlyft.com](https://enlyft.com/tech/products/react?utm_source=chatgpt.com)  
+**Sources:**
+
+- [eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development?utm_source=chatgpt.com)
+- [careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/?utm_source=chatgpt.com)
+- [enlyft.com](https://enlyft.com/tech/products/react?utm_source=chatgpt.com)
 
 In summary, React’s main users are **companies and developers** who focus on creating high-performance, interactive user interfaces — including both **major tech corporations** and **small to medium businesses** worldwide.
 
