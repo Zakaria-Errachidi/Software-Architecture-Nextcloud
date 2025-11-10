@@ -94,6 +94,13 @@ Source :
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
+The Scratch community is based on several formats:
+
+- The main one is the [website](https://scratch.mit.edu/), where all available resources can be found.
+- There is also a [workshop](https://scratch.mit.edu/explore/projects/all) where you can find all the users’ creations.
+- Then, there is a [forum](https://scratch.mit.edu/discuss/) where users can help each other.
+- There’s also a [YouTube channel](https://www.youtube.com/@ProfesseurScratch) with many tutorials.
+
 ## Evolution of the project
 
 - Project timeline (with key dates)
