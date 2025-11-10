@@ -66,6 +66,7 @@ React was first deployed on Facebook's newsfeed in 2011 and later on Instagram i
 **Sources:**  
 [Wikipedia](https://en.wikipedia.org/wiki/React_(software))
 [official react documentation](https://react.dev/community/team)
+
 ### Who are the main current contributors?
 
 React is maintained and developed as an **open-source project** led by **Meta (Facebook)**, with strong collaboration from a worldwide community.
