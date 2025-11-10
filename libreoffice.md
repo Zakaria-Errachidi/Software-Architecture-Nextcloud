@@ -72,11 +72,11 @@ Source:
 
 From the release info for LibreOffice 25.2:
 
-The release had contributions from 176 developers. 
+The release had contributions from 176 developers.
 
-47% of the code-commits came from ~50 developers employed by ecosystem companies (such as Collabora and allotropia) and other organisations. 
+47% of the code-commits came from ~50 developers employed by ecosystem companies (such as Collabora and allotropia) and other organisations.
 
-31% from 7 developers employed by The Document Foundation. 
+31% from 7 developers employed by The Document Foundation.
 
 22% from 119 individual volunteer developers.
 
@@ -86,7 +86,7 @@ Source:
 
 ### Who are the main users?
 
-The main users of LibreOffice are individuals, educational institutions, public administrations, and businesses who prefer a free and open-source office suite. 
+The main users of LibreOffice are individuals, educational institutions, public administrations, and businesses who prefer a free and open-source office suite.
 A large portion of users are students and Linux users, since LibreOffice is often included by default in many Linux distributions.
 
 - [LibreOffice History](https://opensource.com/article/18/9/libreoffice-history)
