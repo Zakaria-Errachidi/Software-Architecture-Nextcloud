@@ -55,6 +55,31 @@ Sources :
 
 ### Who are the main current contributors?
 
+The **main current contributors** of the Scratch Team (ST) are the staff members who maintain and develop the Scratch website, the editor, and community resources.  
+According to the Scratch Wiki, the current active members include (as of 2025):
+
+- **Achal** (*cosmosaura*)  
+- **Addae** (*themorningsun*)  
+- **Aishat** (*LeopardFlash*)  
+- **Amielle** (*originalwow*)  
+- **Annie** (*achouse*)  
+- **Ben** (*wheelsonfire*)  
+- **Chris** (*chrisg*)  
+- **Colby** (*codubee*)  
+- **Craig** (*noncanonical*)  
+- **Cindy** (*floralsunset*)  
+
+These members are part of the **Scratch Team** at the MIT Media Lab, responsible for:
+
+- Developing and maintaining the Scratch website and editor  
+- Supporting and moderating the online community  
+- Creating educational resources and outreach programs  
+
+A complete and updated list on [Scratch Team page on the Scratch Wiki](https://en.scratch-wiki.info/wiki/Scratch_Team).
+Source :
+
+- [Page from Scratch](https://scratch-contributors.github.io/)
+
 ### Who are the main users?
 
 Scratch’s primary users are children aged 8 to 16, but the platform also attracts:
