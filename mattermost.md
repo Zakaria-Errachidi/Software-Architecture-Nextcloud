@@ -1,18 +1,52 @@
-# Software name
+# Mattermost
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
-
-*name of the students working on that analysis.*
+*LEPETZ Thimothée, LEVRAULT Léa, ADJADA Obine, JOAO Ethan*
 
 ## Context
 
-- What is the purpose of the software?
-- What are the main technologies used?
-- Approximate number of users (if possible)
-- Success story: one particularly successful use of the software
+### What is the purpose of the software?
+
+Mattermost is an open-source collaboration platform designed for teams that need secure, reliable, and mission-critical communication. It brings together messaging, file sharing, and workflow tools in one place, helping teams stay organized and focused. What makes Mattermost stand out is its flexibility and full control unlike traditional platforms such as Slack or Teams, it can be fully customized and self-hosted. This means organizations can integrate their own tools, build custom apps, and keep their data entirely on-premises for maximum privacy. Security is at the heart of Mattermost.
+It’s trusted by highly sensitive organizations, including the U.S. Navy and companies in regulated industries, because of its strong encryption, compliance features, and private cloud options. Beyond chat, it also supports audio calls, runbooks, and DevSecOps integrations to streamline CI/CD workflows, cybersecurity operations, and IT incident responses. In short, Mattermost is more than just a chat app, it’s a secure and adaptable communication hub built for serious work. It helps teams coordinate efficiently, protect their information, and stay resilient even in demanding or sensitive environments.
+
+Sources: [https://mattermost.com/platform-overview/](https://mattermost.com/platform-overview/)
+
+### What are the main technologies used?
+
+- Backend: Written in [Go](https://go.dev/), providing high performance and concurrent processing
+- Frontend: [React](https://react.dev/)-based web application
+- Desktop Apps: built with [Electron](https://www.electronjs.org/)
+- Mobile Apps: [React Native](https://reactnative.dev/)
+- Database: [PostgreSQL](https://www.postgresql.org/) for primary data storage
+- Search: [Elasticsearch](https://www.elastic.co/elasticsearch/) (optional) for advanced search capabilities
+- File Storage: Local filesystem or cloud storage ([S3](https://aws.amazon.com/s3/), [MinIO](https://min.io/)) for media and attachments
+- Caching: Built-in support for [Redis](https://redis.io/) for enhanced performance
+- Source : [Mattermost Documentation website](https://docs.mattermost.com/deployment-guide/server/server-deployment-planning.html)
+
+### Approximate number of users (if possible)
+
+- Mattermost is used by over 800 organizations all around the world.
+Amidst those organizations, some are well renowned, such as
+[NASA](https://www.nasa.gov/),[Samsoung](https://www.samsung.com/),
+[Bosch](https://www.bosch.fr/) or even the
+[U.S. Air Force](https://www.airforce.com/).
+- Unfortunately, no precise number of users is available on the net, since
+each organization using Mattermost is not particularly willing to
+communicate the number of employees regularly using Mattermost.
+Furthermore, some organizations may use Mattermost internally without
+informing the company responsible for the software's development and
+its commercial use.
+- Sources : [Mattermost's official website](https://mattermost.com/customers/)
+
+### Success story: one particularly successful use of the software
+
+**USAF improves mission information availability by 4x with mattermost**
+
+From feature tickets to flight plans, information sharing is an essential part of daily operations across the U.S. Department of Defense. But with a highly distributed team and heavy compliance and security demands, sharing communication and documents can become a significant challenge. After using the free Community version of Mattermost for a year and receiving positive feedback from users, Platform One upgraded to Mattermost Enterprise to help support a large-scale modernization of communication and collaboration across the Department.
+
+Mattermost was perfect for that because of it's high availability and scalability, mattermost being open source was also a big plus since they can inspect source code, evaluate security risks, and adapt solutions to meet the DoD’s strict compliance requirements.
+
+Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customers/us-department-of-defense/)
 
 ## Stakeholders
 
