@@ -59,13 +59,14 @@ Source:
 ## Stakeholders
 
 ### Who initiated the project?
+
 The LibreOffice project was initiated in September 2010 by a group of key developers and community members from the existing OpenOffice.org project.
 These individuals, concerned about the future direction of the suite following Oracle's acquisition of Sun Microsystems, created a fork of the codebase and established an independent entity known as The Document Foundation (TDF).
 The creation of TDF and the launch of LibreOffice were driven by the goal of providing a vendor independent, open, and communityfocused platform for the development of the office suite.
 
 Source:
 
--[LibreOffice - Wikipedia](https://en.wikipedia.org/wiki/LibreOffice)
+- [LibreOffice - Wikipedia](https://en.wikipedia.org/wiki/LibreOffice)
 
 ### Who are the main current contributors?
 
@@ -81,7 +82,7 @@ The release had contributions from 176 developers.
 
 Source:
 
--[The Document Foundation Blog](https://blog.documentfoundation.org/blog/2025/02/06/libreoffice-25-2)
+- [The Document Foundation Blog](https://blog.documentfoundation.org/blog/2025/02/06/libreoffice-25-2)
 
 ### Who are the main users?
 
