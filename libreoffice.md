@@ -76,6 +76,12 @@ Source:
 -[The Document Foundation Blog](https://blog.documentfoundation.org/blog/2025/02/06/libreoffice-25-2)
 
 ### Who are the main users?
+
+The main users of LibreOffice are individuals, educational institutions, public administrations, and businesses who prefer a free and open-source office suite. 
+A large portion of users are students and Linux users, since LibreOffice is often included by default in many Linux distributions.
+
+- [LibreOffice History](https://opensource.com/article/18/9/libreoffice-history)
+
 ### How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
