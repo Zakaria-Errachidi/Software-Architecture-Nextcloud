@@ -129,7 +129,21 @@ Nextcloud was initiated in **June 2016** by **Frank Karlitschek**, together with
 **Source:**  
 [Nextcloud – Meet the Team](https://nextcloud.com/team/)  
 
-### Who are the main users?
+### Who are the main users### Who are the main users?
+
+Nextcloud is mainly used by organizations, universities, public institutions, and individuals who need a secure, private, and customizable cloud environment. Many companies adopt Nextcloud as an open-source alternative to commercial cloud storage platforms such as Google Drive, Dropbox, or Microsoft OneDrive to maintain full control of their data and comply with privacy regulations like the GDPR (General Data Protection Regulation).  
+
+Public administrations, especially in Europe, use Nextcloud to ensure data sovereignty and independence from large tech companies. For instance, the German federal government and several French universities have implemented Nextcloud as their internal cloud collaboration platform. It enables file sharing, document editing, calendar synchronization, and secure communication between employees or students.  
+
+Educational institutions use Nextcloud to share teaching materials, assignments, and communication tools in a self-hosted environment. Enterprises also rely on it for managing internal documents, collaborating on projects, and integrating with productivity tools such as OnlyOffice or Collabora Online.  
+
+Finally, many individual users choose Nextcloud for personal cloud storage and backups, appreciating its open-source philosophy, transparency, and strong focus on privacy and security.  
+
+**Sources:**  
+- [Nextcloud Official Website](https://nextcloud.com)  
+- [European Data Protection Supervisor – Nextcloud Case Study](https://edps.europa.eu)  
+- [Wikipedia – Nextcloud](https://en.wikipedia.org/wiki/Nextcloud)  
+- [CNIL – Cloud Services and GDPR Compliance](https://www.cnil.fr)
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
