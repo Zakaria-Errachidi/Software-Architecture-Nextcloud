@@ -1,13 +1,6 @@
 # Odoo
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
-
-**Clément Cardon, Mathis Danquigny, Dylan Torok**
-
----
+*Clément Cardon, Mathis Danquigny, Dylan Torok*
 
 ## Context
 
@@ -48,8 +41,6 @@ Danone Argentina - The Argentinian subsidiary of the global food company Danone 
 Axians NC (New Caledonia) - The New Caledonian branch of Axians, a subsidiary of VINCI Energies, uses Odoo to handle sales, invoicing, inventory, and accounting across its local operations.
 This example highlights Odoo’s flexibility and deployment capabilities even in geographically remote regions.
 *Sources:* [Odoo Customer Page](https://www.odoo.com/fr_FR/customers/axians-nc-1876176), [Axians NC Odoo Instance](https://odoo.myaxians.nc/website/info)
-
----
 
 ## Stakeholders
 
