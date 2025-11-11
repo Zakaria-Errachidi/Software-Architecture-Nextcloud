@@ -1,25 +1,160 @@
-# Software name
+# Nextcloud
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
-
-*name of the students working on that analysis.*
+Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness HAMROUD
 
 ## Context
 
-- What is the purpose of the software?
-- What are the main technologies used?
+### What is the purpose of the software?
+
+Nextcloud’s purpose is to provide a self-hosted cloud platform that allows individuals and organizations to store, share, and collaborate on files securely — while keeping full control over their data.
+
+In simpler terms:
+It’s an open-source alternative to Google Drive, Dropbox, or Microsoft OneDrive that you can host on your own server.
+
+With Nextcloud, you can:
+
+Synchronize and share files between devices
+
+Collaborate on documents, calendars, and contacts
+
+Use built-in apps for chat, video calls, and office work
+
+Ensure privacy, security, and data sovereignty (your data stays on your own infrastructure)
+
+### What are the main technologies used?
+
+#### Core Stack
+
+- **Language (backend)**: PHP ≥ 8.x
+- **Framework style**: MVC-ish, Symfony components (routing, HTTP, config)
+- **Web server**: Apache (mod_php) **or** Nginx + PHP‑FPM
+- **Database**: MariaDB / MySQL / PostgreSQL / SQLite
+- **Frontend**: JavaScript (ES6+), **Vue.js** components
+- **Protocols**: WebDAV (files), CalDAV (calendar), CardDAV (contacts)
+- **Storage**: Local FS **or** External (S3-compatible, FTP, Google Drive, etc.)
+
+#### Key Services & Tools
+
+- **Caching & locking**: Redis (recommended) or Memcached
+- **Background jobs**: Cron / systemd timers
+- **Crypto**: OpenSSL, (encryption; HTTPS/TLS)
+- **Build tooling**: Composer (PHP), npm + webpack (JS/CSS)
+- **Search** (optional): Full‑text search apps (e.g., Elasticsearch/Solr backends)
+
+#### Apps & Integrations (Examples)
+
+- **Nextcloud Talk**: WebRTC (audio/video/chat)
+- **Nextcloud Office**: OnlyOffice or Collabora Online
+- **Mail / Calendar / Contacts**: IMAP, CalDAV, CardDAV
+- **Flow**: Automation & rules engine
+- **External Storage**: S3, SMB, etc.
+
+#### Deployment Options
+
+- **Docker** (official images)
+- **Snap** (Ubuntu)
+- **Manual LAMP**
+
+#### Performance Tips
+
+- Use **Redis** for locking + cache
+- Enable **OPcache** in PHP
+- Put data dir on fast storage; offload big files to **S3** via External Storage
+- Set **cron** (not AJAX) for background jobs
+
+#### Security Basics
+
+- Force **HTTPS**
+- Keep **PHP/web server** updated
+- Restrict file permissions (no web‑write in app code)
+- Use **strong DB creds**, app passwords, 2FA
+
 - Approximate number of users (if possible)
-- Success story: one particularly successful use of the software
+
+### Approximate Number of Nextcloud Users
+
+Nextcloud does not publish an exact, up-to-date number of total users, mainly because many instances are **self-hosted**. However, several sources allow us to estimate a reasonable range.
+
+#### Available Data
+
+- **2018**: over **20 million users** across tens of thousands of servers.  
+  _([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
+
+- **2020–2021**: Nextcloud announced that its user base “grew more than 10-fold in a single year” due to several deployments with millions of users each.  
+  _([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))_
+
+- **August 2022**: more than **22 million users** reported by third-party sources.  
+  _([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))_
+
+- **2024**: approximately **400,000–500,000 Nextcloud servers** online worldwide.  
+  _([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
+
+#### Global Estimate and Key Takeaways
+
+Combining these data points, Nextcloud likely has **between 20 and 30 million users** worldwide, distributed across hundreds of thousands of instances (self-hosted and enterprise). Its decentralized model makes precise statistics hard to determine, but available figures indicate continuous growth since 2018. Today, Nextcloud is one of the **most widely used open-source solutions** for online storage and collaboration.
+
+### Success story: one particularly successful use of the software
+
+- **Source**: [MagentaCLOUD migration to Nextcloud](https://nextcloud.com/blog/case_studies/magentacloud-migration-to-nextcloud/)
+
+Nextcloud has experienced a **remarkable success story** with **Deutsche Telekom**.  
+The German operator adopted the Nextcloud platform to offer its customers a **sovereign and secure cloud solution**, hosted in Germany, under the name **MagentaCLOUD**.
+
+This partnership enabled Deutsche Telekom to **replace American services** (such as Dropbox or Google Drive) with a **European alternative compliant with the GDPR**, ensuring **confidentiality** and **full control over data**.
+
+Today, **more than 2 million users** benefit from this Nextcloud-based infrastructure, integrated and operated by **Deutsche Telekom**.
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who Initiated the Nextcloud Project?
+
+Nextcloud was initiated in **June 2016** by **Frank Karlitschek**, together with a team of experienced open-source developers, to empower users to take back control over their data and communication. Karlitschek had previously started the **ownCloud** project in **2010** with a similar mission of giving users control over their file storage and sharing, and in 2016 he launched Nextcloud as a way to take this vision further with a more open, community-driven approach.
+
+**Sources**:  
+[Nextcloud – About](https://nextcloud.com/about/)  
+[Frank Karlitschek – oSC19 Presentation](https://events.opensuse.org/conferences/oSC19/program/proposals/2219)
+
+### Who are the main current contributors?
+
+- **Louis Chemineau** — Software Engineer, Server & Front-end  
+- **Julien Veyssier** — Software Engineer, Integrations  
+- **Carl Schwan** — Software Engineer, Files Team  
+- **Maxence Lange** — Software Engineer, Server & Full-text Search  
+- **Robin Appelman** — Software Engineer, Server & UX Design  
+- **Tom Schwarz** — Software Engineer, Mobile Team  
+- **Frank Karlitschek** — Founder & CEO (vision, architecture, community direction)  
+- **Joas Schilling** — Software Architect, Core Server & Security  
+- **Björn Schießle** — Software Engineer, Federation & Encryption Systems  
+- **Jan-Christoph Borchardt** — Design Lead, UI/UX & Accessibility  
+**Source:**  
+[Nextcloud – Meet the Team](https://nextcloud.com/team/)  
+
+### Who are the main users### Who are the main users?
+
+Nextcloud is mainly used by organizations, universities, public institutions, and individuals who need a secure, private, and customizable cloud environment. Many companies adopt Nextcloud as an open-source alternative to commercial cloud storage platforms such as Google Drive, Dropbox, or Microsoft OneDrive to maintain full control of their data and comply with privacy regulations like the GDPR (General Data Protection Regulation).  
+
+Public administrations, especially in Europe, use Nextcloud to ensure data sovereignty and independence from large tech companies. For instance, the German federal government and several French universities have implemented Nextcloud as their internal cloud collaboration platform. It enables file sharing, document editing, calendar synchronization, and secure communication between employees or students.  
+
+Educational institutions use Nextcloud to share teaching materials, assignments, and communication tools in a self-hosted environment. Enterprises also rely on it for managing internal documents, collaborating on projects, and integrating with productivity tools such as OnlyOffice or Collabora Online.  
+
+Finally, many individual users choose Nextcloud for personal cloud storage and backups, appreciating its open-source philosophy, transparency, and strong focus on privacy and security.  
+
+**Sources:**  
+[Nextcloud Official Website](https://nextcloud.com)  
+[European Data Protection Supervisor – Nextcloud Case Study](https://edps.europa.eu)  
+[Wikipedia – Nextcloud](https://en.wikipedia.org/wiki/Nextcloud)  
+[CNIL – Cloud Services and GDPR Compliance](https://www.cnil.fr)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The **Nextcloud community** is organized around several official platforms that support collaboration, communication, and contribution.  
+The main website [nextcloud.com](https://nextcloud.com) serves as the central hub for information about the project, events, and enterprise services.  
+Community discussions and user support take place on the official forum at [help.nextcloud.com](https://help.nextcloud.com).  
+Developers collaborate on source code, issues, and pull requests through the project’s GitHub organization at [github.com/nextcloud](https://github.com/nextcloud).  
+Mailing lists hosted at [mailman.nextcloud.com](https://mailman.nextcloud.com) are used for coordination within specific teams, while translations are managed via [Transifex](https://www.transifex.com/nextcloud/nextcloud).  
+Official documentation is available at [docs.nextcloud.com](https://docs.nextcloud.com), covering user, administrator, and developer guides.  
+In addition, the community organizes events such as the annual **Nextcloud Conference** and **Contributor Weeks**, announced on the official website and forum.  
+All these platforms together form a transparent and collaborative ecosystem that drives the open-source development of Nextcloud.
 
 ## Evolution of the project
 

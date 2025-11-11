@@ -44,10 +44,36 @@ This example highlights Odoo’s flexibility and deployment capabilities even in
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project ?
+
+Fabien Pinckaers (Belgium) launched TinyERP in the early 2000s, which later became OpenERP, and was rebranded as Odoo in May 2014.
+(source: [muchconsulting.com](https://muchconsulting.com/blog/odoo-2/odoo-story-79)).
+
+### Who are the main current contributors ?
+
+Odoo S.A. and a large community of open-source contributors.
+(source: [github.com](https://github.com/odoo/odoo)).
+
+### Who are the main users?
+
+The main users include small and medium-sized enterprises (SMEs) looking for an integrated business management suite, developers who build or integrate custom modules and apps, and consultants who implement and tailor Odoo for various clients. Beyond this core group, the platform is also adopted by start-ups seeking rapid deployment and scalability, by organisations that want to replace fragmented tools or legacy systems, and even by larger firms across industries such as manufacturing, retail, services or non-profits.
+(source: [muchconsulting.com](https://muchconsulting.com/blog/odoo-2/odoo-erp-market-71))
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+- **Overall structure.** The ecosystem is organized around **Odoo S.A.’s official channels** (website, docs, forums, GitHub) and the **Odoo Community Association (OCA)**, a non-profit that coordinates community projects and governance. ([Odoo](https://www.odoo.com/page/community), [OCA](https://odoo-community.org/page/organization))
+
+- **Official docs & contribution workflow.** Central documentation includes contributor guides and coding guidelines; external contributors submit changes via GitHub and must sign the **Contributor License Agreement (CLA)**. ([Contributing — Odoo 19.0 documentation](https://www.odoo.com/documentation/19.0/contributing.html))
+
+- **Code hosting & issue tracking.** Source code and bug reports are handled on GitHub (main `odoo/odoo` repo and issue tracker). Continuous integration uses **Runbot** to test branches/PRs. ([Odoo · GitHub](https://github.com/odoo), [Runbot](https://runbot.odoo.com))
+
+- **Community Q&A.** Day-to-day support happens on the **Odoo Help Forum** (searchable Q&A, tips, and how-tos). ([Odoo Forum](https://www.odoo.com/forum))
+
+- **Translations.** Localization is community-driven on **translate.odoo.com** (Weblate), with contribution instructions in the project wiki. The OCA runs its own Weblate for OCA addons. ([Odoo Translations](https://translate.odoo.com/languages/))
+
+- **OCA governance & channels.** The OCA organizes work in **PSC teams (Project Steering Committees)**, hosts hundreds of addon repositories on GitHub, and maintains public **mailing lists** for contributors. It also offers a community app store/catalog. Real-time chat happens on **Discord/Matrix** (linked from OCA’s site). ([Odoo Community Association](https://odoo-community.org/page/organization))
+
+- **Events.** The community meets at **Odoo Experience** (talks, trainings, networking) and **OCA Days** (code sprints, talks, contributor meetups). ([Odoo Experience 2025](https://www.odoo.com/event/odoo-experience-2025-6601/page/oxp25-introduction))
 
 ## Evolution of the project
 
