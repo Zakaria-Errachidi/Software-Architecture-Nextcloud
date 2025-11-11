@@ -37,10 +37,49 @@ He emphasizes that GIMP allowed him to stay creative while balancing his busines
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+The project was initiated in 1995 by Spencer Kimball and Peter Mattis, two students from the University of California, Berkeley.
+They created GIMP as a free and open-source alternative to commercial image editing software such as Adobe Photoshop.
+The project later became part of the GNU Project and is officially known as the GNU Image Manipulation Program.
+[source](https://en.wikipedia.org/wiki/GIMP)
+
+### Who are the main current contributors?
+
+The main contributors to GIMP are volunteer developers and long-time members of the GIMP development team. The project is also supported by the GNOME Foundation and the GNU Project, which provide infrastructure and governance.
+
+Notable long-term contributors include:
+
+- Michael Natterer (mitch) — Core developer and long-time maintainer.
+- Jehan Pagès — Core developer and project coordinator.
+- Øyvind Kolås — Developer of the GEGL library, which powers GIMP’s image processing engine.
+
+These contributors, along with many others from the open-source community, continue to develop and maintain GIMP as a free and open-source graphics editor.
+
+Sources : [Gimp authors](https://www.gimp.org/about/authors.html) / [Gimp and GEGL in 2019](https://www.gimp.org/news/2020/01/04/gimp-and-gegl-in-2019/)
+
+### Who are the main users?
+
+The main users of GIMP are:
+
+- **Graphic designers and digital artists** who use it for photo editing, compositing, and digital art.
+- **Photographers** for color correction, retouching, and image manipulation.
+- **Web designers** for creating icons, UI elements, and web graphics.
+- **Educators and students** using GIMP as a free alternative to paid software for learning image editing.
+- **Open-source enthusiasts** who support free software ecosystems.
+[source](https://retouchinglabs.com/gimp-review)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The GIMP community is highly active and globally distributed. It is organized through several platforms:
+Official website for news, documentation, and downloads → gimp.org
+Discussion forums and chats:
+GIMP Discourse Forum (main community hub)
+Matrix/IRC channels for developers and users
+Discord and social media channels for real-time discussions
+Mailing lists: formerly used, but discontinued in October 2022 and replaced by modern discussion forums.
+Community contributions include bug reporting, translations, tutorials, plugin development, and artwork.
+[source](https://www.gimp.org/discuss.html)
 
 ## Evolution of the project
 
