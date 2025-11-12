@@ -1,6 +1,6 @@
 # Nextcloud
 
-Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness HAMROUD
+*Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud*
 
 ## Context
 
@@ -78,16 +78,16 @@ Nextcloud does not publish an exact, up-to-date number of total users, mainly be
 #### Available Data
 
 - **2018**: over **20 million users** across tens of thousands of servers.  
-  _([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
+  *([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))*
 
 - **2020–2021**: Nextcloud announced that its user base “grew more than 10-fold in a single year” due to several deployments with millions of users each.  
-  _([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))_
+  *([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))*
 
 - **August 2022**: more than **22 million users** reported by third-party sources.  
-  _([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))_
+  *([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))*
 
 - **2024**: approximately **400,000–500,000 Nextcloud servers** online worldwide.  
-  _([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
+  *([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))*
 
 #### Global Estimate and Key Takeaways
 
@@ -165,7 +165,7 @@ All these platforms together form a transparent and collaborative ecosystem that
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
+_The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site._
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
@@ -173,12 +173,11 @@ All these platforms together form a transparent and collaborative ecosystem that
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
+_There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here._
 
-*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
-
-*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
+_This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation._
 
 ## Conclusion
 
-*Your opinion about the software, its design, its evolution, etc.
-Was it easy to contribute?*
+_Your opinion about the software, its design, its evolution, etc.
+Was it easy to contribute?_
