@@ -58,10 +58,59 @@ Source:
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+The LibreOffice project was initiated in September 2010 by a group of key developers and community members from the existing OpenOffice.org project.
+These individuals, concerned about the future direction of the suite following Oracle's acquisition of Sun Microsystems, created a fork of the codebase and established an independent entity known as The Document Foundation (TDF).
+The creation of TDF and the launch of LibreOffice were driven by the goal of providing a vendor independent, open, and community focused platform for the development of the office suite.
+
+Source:
+
+- [LibreOffice - Wikipedia](https://en.wikipedia.org/wiki/LibreOffice)
+
+### Who are the main current contributors?
+
+From the release info for LibreOffice 25.2:
+
+The release had contributions from 176 developers.
+
+47% of the code-commits came from ~50 developers employed by ecosystem companies (such as Collabora and allotropia) and other organizations.
+
+31% from 7 developers employed by The Document Foundation.
+
+22% from 119 individual volunteer developers.
+
+Source:
+
+- [The Document Foundation Blog](https://blog.documentfoundation.org/blog/2025/02/06/libreoffice-25-2)
+
+### Who are the main users?
+
+The main users of LibreOffice are individuals, educational institutions, public administrations, and businesses who prefer a free and open-source office suite.
+A large portion of users are students and Linux users, since LibreOffice is often included by default in many Linux distributions.
+
+- [LibreOffice History](https://opensource.com/article/18/9/libreoffice-history)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The LibreOffice community is organized around The Document Foundation (TDF), a non-profit organization that coordinates global development, communication, and governance. The project emphasizes openness and decentralization, with contributors from all around the world collaborating through various online platforms.
+
+Communication primarily happens through mailing lists, which remain the main discussion channel for both global and local (native-language) communities. There are mailing lists dedicated to development [libreoffice@lists.freedesktop.org](mailto:libreoffice@lists.freedesktop.org), quality assurance, documentation, design, marketing, localization, and user support.
+
+For real-time discussions, community members use IRC channels on Libera.Chat.
+Questions and support are also available through the Ask LibreOffice platform a web-based Q&A site similar to Stack Overflow and via community forums like Nabble.
+
+The community’s coordination and information sharing take place through the official website and the wiki, which provide documentation, project roadmaps, and contribution guidelines.
+Local “Native Language Communities” maintain their own websites, mailing lists, and support forums to help users in their languages.
+In addition, The Document Foundation manages an authentication and infrastructure system (Single Sign-On, Gerrit code review, Bugzilla, etc.) that enables developers, translators, and QA contributors to collaborate efficiently.
+
+Sources:
+
+- [LibreOffice Community - Official Site](https://www.libreoffice.org/community/get-involved/)
+- [LibreOffice - Mailing Lists](https://www.libreoffice.org/get-help/mailing-lists)
+- [The Document Foundation Wiki](https://wiki.documentfoundation.org/Main_Page)
+- [Ask LibreOffice](https://ask.libreoffice.org/)
+- [IRC on Libera.Chat](https://wiki.documentfoundation.org/Website/IRC)
 
 ## Evolution of the project
 
