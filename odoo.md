@@ -78,15 +78,16 @@ The main users include small and medium-sized enterprises (SMEs) looking for an 
 ## Evolution of the project
 
 - **Timeline (highlights)**
-  - **2005 — TinyERP.** Initial public releases of the project in Belgium as TinyERP. ([Wikipedia](https://en.wikipedia.org/wiki/Odoo))
-  - **2008–2009 — OpenERP.** The project is renamed **OpenERP**; the 5.0 generation follows soon after, marking a broader functional scope and web client maturity. ([Wikipedia](https://en.wikipedia.org/wiki/Odoo), [Historical timeline PDF](https://www.guillaumeriviere.name/efrei/2016/cours_openerp_v5-print.pdf))
-  - **2014 — Odoo.** Rebranding from OpenERP to **Odoo** to reflect expansion beyond ERP (CMS, e-commerce, POS, website builder). ([Odoo press release](https://www.odoo.com/page/press-release-2014))
-  - **2015 — Odoo 9 & open-core model.** Introduction of **Enterprise** alongside **Community** (LGPL), formalizing an open-core business model. ([Odoo blog](https://www.odoo.com/blog/odoo-news-5/odoo-community-enterprise-532), [OCA licensing note](https://odoo-community.org/blog/news-updates-1/oca-odoo-meeting-on-licenses-21))
-  - **2019 — Odoo 13.** Major performance jump; Odoo announces “**five times faster** than v12” in real-life cases. ([Odoo 13 blog](https://www.odoo.com/blog/odoo-news-5/meet-odoo-13-562), [Release notes](https://www.odoo.com/odoo-13-release-notes))
-  - **2025 — Odoo 19.** New major version unveiled at **Odoo Experience 2025**, with new apps and platform features (e.g., AI, Equity, ESG). ([Odoo 19 release notes](https://www.odoo.com/odoo-19-release-notes), [Odoo Experience 2025](https://www.odoo.com/event/odoo-experience-2025-6601/page/oxp25-introduction))
+    - **2005 — TinyERP.** Initial public releases of the project in Belgium as TinyERP. ([Wikipedia](https://en.wikipedia.org/wiki/Odoo))
+    - **2008–2009 — OpenERP.** The project is renamed **OpenERP**; the 5.0 generation follows soon after, marking a broader functional scope and web client maturity. ([Wikipedia](https://en.wikipedia.org/wiki/Odoo), [Historical timeline PDF](https://www.guillaumeriviere.name/efrei/2016/cours_openerp_v5-print.pdf))
+    - **2014 — Odoo.** Rebranding from OpenERP to **Odoo** to reflect expansion beyond ERP (CMS, e-commerce, POS, website builder). ([Odoo press release](https://www.odoo.com/page/press-release-2014))
+    - **2015 — Odoo 9 & open-core model.** Introduction of **Enterprise** alongside **Community** (LGPL), formalizing an open-core business model. ([Odoo blog](https://www.odoo.com/blog/odoo-news-5/odoo-community-enterprise-532), [OCA licensing note](https://odoo-community.org/blog/news-updates-1/oca-odoo-meeting-on-licenses-21))
+    - **2019 — Odoo 13.** Major performance jump; Odoo announces “five times faster than v12” in real-life cases. ([Odoo 13 blog](https://www.odoo.com/blog/odoo-news-5/meet-odoo-13-562), [Release notes](https://www.odoo.com/odoo-13-release-notes))
+    - **2025 — Odoo 19.** New major version unveiled at **Odoo Experience 2025**, with new apps and platform features (e.g., AI, Equity, ESG). ([Odoo 19 release notes](https://www.odoo.com/odoo-19-release-notes), [Odoo Experience 2025](https://www.odoo.com/event/odoo-experience-2025-6601/page/oxp25-introduction))
 
 - **Maintenance policy**
-  - Odoo provides bug-fix support for the **last three major versions**. ([Supported versions](https://www.odoo.com/documentation/19.0/fr/administration/supported_versions.html))
+    - Odoo provides bug-fix support for the **last three major versions**. ([Supported versions](https://www.odoo.com/documentation/19.0/fr/administration/supported_versions.html))
+
 
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 - Main technical changes over time
