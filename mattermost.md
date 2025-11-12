@@ -63,7 +63,7 @@ Source : [Mattermost GitHub](https://github.com/mattermost/mattermost)
 
 ### Who are the main users?
 
-Statistically the companies that use Mattermost more are in the Information Technology and Services industry, have between 50 and 200 employees, 10M-50M dollars in revenue and are mostly based in the USA.
+Statistically the companies that use Mattermost more are in the Information Technology and Services industry (27%) or in the Computer Software industry (16%), have between 50 and 200 employees (22%) followed by compagnies who have between 10 and 50 employees and compagnies who have more than 10000 (both at 16%), most of them have between 10 and 50 million dollars or between 1 and 10 million dollars in revenue (both 21%) and not so far behind are compagnies who have more than 1 billions in revenues (20%) they are mostly based, and by a large margin, in the USA (38%) and the second country they are most based in is France (11%).
 
 Source : [enlyft](https://enlyft.com/tech/products/mattermost)
 
