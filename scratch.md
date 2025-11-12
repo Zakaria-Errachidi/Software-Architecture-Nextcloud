@@ -103,10 +103,29 @@ The Scratch community is based on several formats:
 
 ## Evolution of the project
 
-- Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-- Main technical changes over time
-- Main functional changes over time
+### Project timeline (with key dates)
+
+- **October 2003** The first known version of Scratch, Scratch 11Oct03, is released.
+- **October 2005** The first known Scratch project is created.
+- **March 2007** The Scratch Forums were released.
+- **May 2007** The first stable public version of Scratch, 1.0, was released, along with the Scratch Website.
+- **December 2008** The first Scratch Day, an event to celebrate Scratch's release and accomplishments, was hosted.
+- **December 2012** The official project with the three millionth ID was shared on the Scratch Website.
+- **May 2013**  Scratch 2.0 was released to the public.
+- **January 2015** The five millionth account was created.
+- **July 2015** The Scratch Website reached 10 million projects.
+- **March 2018** The number of shared projects exceeded 30 million.
+- **January 2019** Scratch 3.0 was released, and it was officially put on the main Scratch Website.
+- **November 2021** The project with the 600 millionth ID was shared.
+- **April 2024** The official project with an ID of one billion was made and shared.
+
+Sources : [https://en.scratch-wiki.info/wiki/Scratch_Timeline](Timeline from the Scratch Wiki)
+
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
+### Main technical changes over time
+
+### Main functional changes over time
 
 ## Development process
 
