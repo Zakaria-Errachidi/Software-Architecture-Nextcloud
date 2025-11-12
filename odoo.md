@@ -88,7 +88,6 @@ The main users include small and medium-sized enterprises (SMEs) looking for an 
 - **Maintenance policy**
     - Odoo provides bug-fix support for the **last three major versions**. ([Supported versions](https://www.odoo.com/documentation/19.0/fr/administration/supported_versions.html))
 
-
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 - Main technical changes over time
 - Main functional changes over time
