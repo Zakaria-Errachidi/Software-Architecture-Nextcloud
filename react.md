@@ -224,7 +224,7 @@ Its continuous refactoring, community-driven contributions, and architectural in
 
 ### Main technical changes over time
 
-## Main functional changes over time
+### Main functional changes over time
 
 
 ## Development process
