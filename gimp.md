@@ -86,7 +86,15 @@ Community contributions include bug reporting, translations, tutorials, plugin d
 ## Evolution of the project
 
 - Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+According to the project’s stats on Open Hub:
+	•	The project has had 56,252 commits by 870 contributors and covers about 913,690 lines of code.  ￼
+	•	In the last 12 months (Nov 2024 – Nov 2025), there were 2,709 commits and ~100 contributors (up ~8 % commits, ~25 % contributors).  ￼
+	•	Main language: C (~95 %) with some others. Managed under Git and hosted via the GNOME/GitLab infrastructure.  ￼
+These figures show the project is large, mature, and actively maintained.
+[openhub](https://www.openhub.net)
+
 - Main technical changes over time
 - Main functional changes over time
 
