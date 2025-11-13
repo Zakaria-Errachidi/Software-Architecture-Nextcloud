@@ -89,6 +89,7 @@ The main users include small and medium-sized enterprises (SMEs) looking for an 
 **Maintenance policy.** Odoo provides bug-fix support for the **last three major versions**. ([Supported versions](https://www.odoo.com/documentation/19.0/fr/administration/supported_versions.html))
 
 ### Evolution of the source code
+
 According to OpenHub, the Odoo project has logged 176 560 commits by 3 929 contributors, representing about 1 937 355 lines of code. (source: [OpenHub](https://openhub.net/p/odoo))  
 The project is described as a “mature codebase maintained by a very large development team” albeit with “decreasing Y-O-Y commits”. (source: [OpenHub](https://openhub.net/p/odoo))  
 On the official GitHub repository, there are 195 490 commits, 47.2 k stars, 30.4 k forks, and more than 2 300 contributors. (source: [Odoo GitHub Repository](https://github.com/odoo/odoo))  
