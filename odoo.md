@@ -89,8 +89,24 @@ The main users include small and medium-sized enterprises (SMEs) looking for an 
     - Odoo provides bug-fix support for the **last three major versions**. ([Supported versions](https://www.odoo.com/documentation/19.0/fr/administration/supported_versions.html))
 
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-- Main technical changes over time
-- Main functional changes over time
+
+- **Main technical changes over time**
+    From a technical perspective, Odoo has evolved from a monolithic client–server ERP into a modern, web-centric platform with a stable core architecture (PostgreSQL + Python backend, web client + QWeb templates on the frontend) but several deep refactorings over time.
+
+    - **Odoo 8: new ORM “new API” and modern web stack.** Version 8 introduced the “new API” for the ORM, with recordsets, decorators and a more Pythonic, object-oriented programming model, while remaining backward-compatible with the old API. ([ORM API](https://odoo-master.readthedocs.io/en/master/reference/orm.html))
+    - **Odoo 9–10: framework refactoring and new technical modules.** The framework refactoring started in v8 continued in v9 and v10, with a more modular web client and new technical building blocks. ([Odoo-8-release-notes](https://www.odoo.com/fr_FR/blog/actualites-dodoo-5/odoo-8-release-notes-186))
+    - **Transition to Python 3 and modernization of the backend.** Historically, Odoo versions up to 10 ran on Python 2.x, but Odoo 11 is documented as the first LTS release to introduce Python 3 compatibility and to drop official support for Python 2 in the long term. With Odoo 12, the official installation documentation explicitly requires Python 3.5+ for source installs. ([Open-odoo.ru](https://doc.open-odoo.ru/developer/11.0/en/python3.html))
+    - **Odoo 14–15: adoption of OWL and a new web client architecture.** Starting with Odoo 14, Odoo introduced OWL (Odoo Web Library), a TypeScript-based component framework inspired by React and Vue, intended to become the basis of the web client. ([Odoo owl](https://github.com/odoo/owl))
+    - **Performance and scalability improvements.** Odoo 13 is officially presented as “five times faster than v12 in real-life use cases”, thanks to work on the ORM, caching and overall performance. ([Odoo blog](https://www.odoo.com/fr_FR/blog/actualites-dodoo-5/meet-odoo-13-562))
+    
+- **Main functional changes over time**
+    Functionally, Odoo has grown from a classical ERP (accounting, sales, inventory) into a very broad suite of business applications (website, e-commerce, HR, marketing, etc.). The main milestones can be summarized by major versions:
+    - **Odoo 8 (2014): from ERP to “all-in-one” business suite.** The Odoo 8 release notes highlight a new website builder and CMS, integrated eCommerce, Point of Sale, marketing apps, a new warehouse management system and BI improvements, in addition to general usability and productivity enhancements. ([Odoo blog](https://www.odoo.com/fr_FR/blog/actualites-dodoo-5/odoo-8-release-notes-186))
+    - **Odoo 9 (2015): accounting overhaul.** For v9, Odoo announced a complete review of accounting modules and localizations, with a new roadmap for country-specific accounting features. ([Odoo event](https://www.odoo.com/fr_FR/event/opendays-2014-5/track/detailed-roadmap-of-accounting-new-modules-and-improvements-for-version-9-88))
+    - **Odoo 10 (2016): new apps (Studio, Helpdesk, PLM, Maintenance, Quality).** Odoo 10 introduced several major applications: Odoo Studio (no-code customization), Helpdesk, Maintenance for MRP, Product Lifecycle Management and Quality Management, plus an official mobile app. ([bistasolutions](https://www.bistasolutions.com/resources/blogs/odoo-10-explore-the-changes-2/))
+    - **Odoo 11–13 (2017–2019): usability focus and expansion into HR/employee tools.** Odoo 11 focused heavily on usability and performance: the release notes mention backend operations being 2–3× faster, improved accounting UI, and new user experience features such as global keyboard shortcuts and global search. With Odoo 13, the suite expanded strongly into HR and employee-centric apps: Planning, Lunch, Approvals, eLearning, Time Off, plus a very large number of improvements in Accounting and other apps. ([Odoo blog](https://www.odoo.com/fr_FR/odoo-11-release-notes), [erpgap](https://www.erpgap.com/blog/odoo-13-top-new-features/))
+    - **Odoo 15–19 (2021–2025): mature website/eCommerce and new compliance/AI apps.** In recent versions, Odoo has refined the Website/eCommerce experience. ([Odoo](https://www.odoo.com/fr_FR/odoo-15-release-notes))
+    - **Odoo 19 (2025).** introduces entirely new applications, notably AI, Equity (shareholder and cap table management), and ESG (environmental, social and governance tracking). ([Odoo](https://www.odoo.com/fr_FR/odoo-19-release-notes))
 
 ## Development process
 
