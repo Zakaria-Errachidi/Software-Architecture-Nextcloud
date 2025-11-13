@@ -303,11 +303,11 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS digest cycles.
 
 **Sources:**  
-- [React version history](https://en.wikipedia.org/wiki/React_(software))  
-- [React official documentation](https://react.dev)  
-- [Evolution of React](https://dev.to)  
-- [React 19 announcement](https://react.dev)  
-- [GitHub releases](https://github.com/facebook/react/releases)
+-[React version history](https://en.wikipedia.org/wiki/React_(software))  
+-[React official documentation](https://react.dev)  
+-[Evolution of React](https://dev.to)  
+-[React 19 announcement](https://react.dev)  
+-[GitHub releases](https://github.com/facebook/react/releases)
 
 ### Main functional changes over time
 
