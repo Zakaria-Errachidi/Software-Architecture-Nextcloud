@@ -230,6 +230,7 @@ This document provides a detailed, chronological overview.
 #### Initial Release (v0.3–0.9)
 
 **Key Features:**  
+
 - Introduction of **Virtual DOM**  
 - **Component-based architecture**  
 - **JSX** syntax proposal  
@@ -254,6 +255,7 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 #### April 2016 – React 15.0
 
 **Key Points:**  
+
 - Complete rewrite of rendering engine using improved DOM diffing.  
 - Better SVG support.  
 - More reliable updates.
@@ -263,11 +265,13 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 **Released: September 2017**
 
 **Major Architectural Rewrite:**  
+
 - Added **Fiber Reconciler** (new core engine).  
 - Enabled **asynchronous rendering** capabilities.  
 - Much more stable error handling.
 
 **New Features:**  
+
 - **Error Boundaries**  
 - **Portals**  
 - **Fragments** (initial version)  
@@ -295,6 +299,7 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 - One-way data flow “props → UI”
 
 **Impact:**  
+
 Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS digest cycles.
 
 **Sources:**  
