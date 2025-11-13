@@ -224,6 +224,81 @@ Its continuous refactoring, community-driven contributions, and architectural in
 
 ### Main technical changes over time
 
+React has evolved significantly since its release in **2013**,
+introducing new rendering models, APIs, and performance architectures.  
+This document provides a detailed, chronological overview.
+
+#### Initial Release (v0.3–0.9)
+
+**Key Features:** - Introduction of **Virtual DOM**. - **Component-based
+architecture**. - **JSX** syntax proposal. - One‑way data flow “props →
+UI”.
+
+**Impact:**  
+Revolutionized how UIs are built compared to jQuery, Backbone, and
+AngularJS digest cycles.
+
+#### 2014–2015 – React 0.12 → 0.14
+
+**2014 (0.12–0.13)**
+
+-   Stability improvements.
+-   Better support for large apps.
+
+**October 2015 – React 0.14**
+
+-   Introduced `react-dom` package (React split into two packages).
+-   Strengthened component model.
+-   Legacy context API introduced.
+
+#### April 2016 – React 15.0
+
+**Key Points:** - Complete rewrite of rendering engine using improved
+DOM diffing. - Better SVG support. - More reliable updates.
+
+#### 2017 – React 16.0 “Fiber” Architecture
+
+**Released: September 2017**
+
+**Major Architectural Rewrite:** - Added **Fiber Reconciler** (new core
+engine). - Enabled **asynchronous rendering** capabilities. - Much more
+stable error handling.
+
+**New Features:** - **Error Boundaries**  
+- **Portals**  
+- **Fragments** (initial version)  
+- Better server‑side rendering
+
+#### 2018 – React 16.x Updates
+
+**March 2018 – React 16.3**
+
+-   Introduction of the **new Context API**.
+-   New lifecycle methods (`getDerivedStateFromProps`,
+    `getSnapshotBeforeUpdate`).
+-   Deprecation of legacy lifecycles.
+
+**October 2018 – React 16.6**
+
+-   **`React.memo()`**
+-   **`React.lazy()` for code-splitting**
+-   **`<Suspense>` (initial support)**
+
+**Key Features:** - Introduction of **Virtual DOM**. - **Component-based
+architecture**. - **JSX** syntax proposal. - One‑way data flow “props →
+UI”.
+
+**Impact:**  
+Revolutionized how UIs are built compared to jQuery, Backbone, and
+AngularJS digest cycles.
+
+**Sources:**  
+[React version history](https://en.wikipedia.org/wiki/React_(software)) |  
+[React official documentation](https://react.dev ) |  
+[Evolution of React](https://dev.to) | 
+[React 19 announcement](https://react.dev ) |  
+[GitHub releases](https://github.com/facebook/react/releases) 
+
 ### Main functional changes over time
 
 ## Development process
