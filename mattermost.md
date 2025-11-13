@@ -50,10 +50,37 @@ Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customer
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+Mattermost was initiated in 2011 by SpinPunch, an online gaming studio founded by Ian Tien. At that time, the team was using an HTML5 game engine and had developed an internal messaging tool to communicate during game development. Facing limitations with existing solutions, they decided to repurpose and improve their own internal messaging tool. In 2015, Ian Tien and his team transformed this tool into a full open-source project, giving birth Mattermost, a team communication platform designed as an open-source alternative to Slack.
+Sources: [Mattermost's official website](https://mattermost.com/open-source/)
+
+### Who are the main current contributors?
+
+According to the public contribution stats on the official Mattermost GitHub organization, the main current contributors are overwhelmingly engineers employed by Mattermost Inc. The top committers in the last 12 months (commits, PRs, reviews) are almost exclusively members of the core product engineering team at Mattermost Inc. (i.e. people who appear in GitHub with “@mattermost.com” addresses). \
+Individual external volunteers continue to exist but they represent a small minority of code volume compared to the internal team. This confirms that the center of contribution today is the company behind the project itself, Mattermost Inc., who maintain the bulk of development, code review and release engineering.
+
+Source : [Mattermost GitHub](https://github.com/mattermost/mattermost)
+
+### Who are the main users?
+
+Statistically the companies that use Mattermost more are in the Information Technology and Services industry (27%) or in the Computer Software industry (16%), have between 50 and 200 employees (22%) followed by companies who have between 10 and 50 employees and companies who have more than 10000 (both at 16%), most of them have between 10 and 50 million dollars or between 1 and 10 million dollars in revenue (both 21%) and not so far behind are companies who have more than 1 billions in revenues (20%) they are mostly based, and by a large margin, in the USA (38%) and the second country they are most based in is France (11%).
+
+Source : [enlyft](https://enlyft.com/tech/products/mattermost)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+Mattermost's community is organized around several tools.
+Firstly, a [forum](https://forum.mattermost.com/) is hosted by the company to answer question and let the community have a place to talk about their issues with mattermost and discuss its development.
+Since Mattermost is a communication tool, they also have deployed a [Mattermost Server](https://community.mattermost.com) for their community.
+To help people deploy their own server, administer them, and build around the application, a [detailed documentation](https://docs.mattermost.com/) is available too. Furthermore, they have a [dedicated documentation](https://developers.mattermost.com/) for the contributors of the project.
+Mattermost has a [Support ticket website](https://support.mattermost.com/hc/en-us/requests/new) aimed to let people contact via e-mail people who can help them with their problems.
+To accompany developers, Mattermost have a [Github organization](https://github.com/mattermost) regrouping all Mattermost-related projects. They also have made available a tag on [StackOverflow](https://stackoverflow.com/questions/tagged/mattermost) and on [Qiita](https://qiita.com/tags/mattermost), a japanese equivalent of the latter.
+
+Sources :
+
+- [Mattermost's support page](https://mattermost.com/support/)
+- [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
 
 ## Evolution of the project
 
