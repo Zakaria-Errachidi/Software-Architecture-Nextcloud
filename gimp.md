@@ -94,7 +94,6 @@ According to the project’s stats on Open Hub:
   • In the last 12 months (Nov 2024 – Nov 2025), there were 2,709 commits and ~100 contributors (up ~8 % commits, ~25 % contributors).
   • Main language: C (~95 %) with some others. Managed under Git and hosted via the GNOME/GitLab infrastructure.
 
-These figures show the project is large, mature, and actively maintained.
 [openhub](https://www.openhub.net)
 
 - Main technical changes over time
