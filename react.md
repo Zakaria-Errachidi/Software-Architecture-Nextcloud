@@ -224,19 +224,19 @@ Its continuous refactoring, community-driven contributions, and architectural in
 
 ### Main technical changes over time
 
-React has evolved significantly since its release in **2013**,
-introducing new rendering models, APIs, and performance architectures.  
+React has evolved significantly since its release in **2013**, introducing new rendering models, APIs, and performance architectures.  
 This document provides a detailed, chronological overview.
 
 #### Initial Release (v0.3–0.9)
 
-**Key Features:** - Introduction of **Virtual DOM**. - **Component-based
-architecture**. - **JSX** syntax proposal. - One‑way data flow “props →
-UI”.
+**Key Features:**  
+- Introduction of **Virtual DOM**  
+- **Component-based architecture**  
+- **JSX** syntax proposal  
+- One-way data flow “props → UI”
 
 **Impact:**  
-Revolutionized how UIs are built compared to jQuery, Backbone, and
-AngularJS digest cycles.
+Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS digest cycles.
 
 #### 2014–2015 – React 0.12 → 0.14
 
@@ -253,29 +253,32 @@ AngularJS digest cycles.
 
 #### April 2016 – React 15.0
 
-**Key Points:** - Complete rewrite of rendering engine using improved
-DOM diffing. - Better SVG support. - More reliable updates.
+**Key Points:**  
+- Complete rewrite of rendering engine using improved DOM diffing.  
+- Better SVG support.  
+- More reliable updates.
 
 #### 2017 – React 16.0 “Fiber” Architecture
 
 **Released: September 2017**
 
-**Major Architectural Rewrite:** - Added **Fiber Reconciler** (new core
-engine). - Enabled **asynchronous rendering** capabilities. - Much more
-stable error handling.
+**Major Architectural Rewrite:**  
+- Added **Fiber Reconciler** (new core engine).  
+- Enabled **asynchronous rendering** capabilities.  
+- Much more stable error handling.
 
-**New Features:** - **Error Boundaries**  
+**New Features:**  
+- **Error Boundaries**  
 - **Portals**  
 - **Fragments** (initial version)  
-- Better server‑side rendering
+- Better server-side rendering
 
 #### 2018 – React 16.x Updates
 
 **March 2018 – React 16.3**
 
 - Introduction of the **new Context API**.
-- New lifecycle methods (`getDerivedStateFromProps`,
-    `getSnapshotBeforeUpdate`).
+- New lifecycle methods (`getDerivedStateFromProps`, `getSnapshotBeforeUpdate`).
 - Deprecation of legacy lifecycles.
 
 **October 2018 – React 16.6**
@@ -284,20 +287,23 @@ stable error handling.
 - **`React.lazy()` for code-splitting**
 - **`<Suspense>` (initial support)**
 
-**Key Features:** - Introduction of **Virtual DOM**. - **Component-based
-architecture**. - **JSX** syntax proposal. - One‑way data flow “props →
-UI”.
+#### Summary of Core Concepts Introduced
+
+- **Virtual DOM**  
+- **Component-based architecture**  
+- **JSX syntax**  
+- One-way data flow “props → UI”
 
 **Impact:**  
-Revolutionized how UIs are built compared to jQuery, Backbone, and
-AngularJS digest cycles.
+Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS digest cycles.
 
 **Sources:**  
-[React version history](https://en.wikipedia.org/wiki/React_(software)) |  
-[React official documentation](https://react.dev ) |  
-[Evolution of React](https://dev.to) | 
-[React 19 announcement](https://react.dev ) |  
-[GitHub releases](https://github.com/facebook/react/releases) 
+- [React version history](https://en.wikipedia.org/wiki/React_(software))  
+- [React official documentation](https://react.dev)  
+- [Evolution of React](https://dev.to)  
+- [React 19 announcement](https://react.dev)  
+- [GitHub releases](https://github.com/facebook/react/releases)
+
 
 ### Main functional changes over time
 
