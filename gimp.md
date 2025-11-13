@@ -8,9 +8,11 @@
 
 ### What is the purpose of the software?
 
-It is a free and open-source software for photo editing, image composition, and digital artwork creation. It allows users to edit photos, create drawings, make photo montages, and produce graphic elements for the web or print. [source](https://www.gimp.org/downloads)
+It is a free and open-source software for photo editing, image composition, and digital artwork creation. It allows users to edit photos, create drawings, make photo montages, and produce graphic elements for the web or print.
 It is the free and open-source alternative to Adobe Photoshop.
 GIMP is used by graphic designers, photographers, illustrators, and developers alike for image processing.
+
+[source](https://www.gimp.org/downloads)
 
 ### What are the main technologies used?
 
