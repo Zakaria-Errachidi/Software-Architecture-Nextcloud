@@ -185,7 +185,7 @@ Over time, its source code has undergone extensive **refactoring**, **optimizati
 
 React’s repository is hosted on **GitHub**, under the [facebook/react](https://github.com/facebook/react) organization, and demonstrates strong community involvement and frequent updates.
 
-### Activity and Contributions
+#### Activity and Contributions
 
 React’s source code shows an impressive level of ongoing activity:
 
