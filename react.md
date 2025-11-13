@@ -242,14 +242,14 @@ AngularJS digest cycles.
 
 **2014 (0.12–0.13)**
 
--   Stability improvements.
--   Better support for large apps.
+- Stability improvements.
+- Better support for large apps.
 
 **October 2015 – React 0.14**
 
--   Introduced `react-dom` package (React split into two packages).
--   Strengthened component model.
--   Legacy context API introduced.
+- Introduced `react-dom` package (React split into two packages).
+- Strengthened component model.
+- Legacy context API introduced.
 
 #### April 2016 – React 15.0
 
@@ -273,16 +273,16 @@ stable error handling.
 
 **March 2018 – React 16.3**
 
--   Introduction of the **new Context API**.
--   New lifecycle methods (`getDerivedStateFromProps`,
+- Introduction of the **new Context API**.
+- New lifecycle methods (`getDerivedStateFromProps`,
     `getSnapshotBeforeUpdate`).
--   Deprecation of legacy lifecycles.
+- Deprecation of legacy lifecycles.
 
 **October 2018 – React 16.6**
 
--   **`React.memo()`**
--   **`React.lazy()` for code-splitting**
--   **`<Suspense>` (initial support)**
+- **`React.memo()`**
+- **`React.lazy()` for code-splitting**
+- **`<Suspense>` (initial support)**
 
 **Key Features:** - Introduction of **Virtual DOM**. - **Component-based
 architecture**. - **JSX** syntax proposal. - One‑way data flow “props →
