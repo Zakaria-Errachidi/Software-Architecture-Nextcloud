@@ -223,8 +223,9 @@ Its continuous refactoring, community-driven contributions, and architectural in
 [React Documentation](https://react.dev)
 
 ## Main technical changes over time
-  
-- Main functional changes over time
+
+## Main functional changes over time
+
 
 ## Development process
 
