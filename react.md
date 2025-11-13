@@ -226,7 +226,6 @@ Its continuous refactoring, community-driven contributions, and architectural in
 
 ### Main functional changes over time
 
-
 ## Development process
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
