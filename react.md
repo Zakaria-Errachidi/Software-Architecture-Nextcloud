@@ -173,7 +173,6 @@ React started supporting Server Components, letting developers render parts of t
 In **React 19 (previewed in 2024)**, new tools like the React Compiler were introduced to automatically make code faster.
 
 **Sources**
-
 -[React Official Blog](https://en.wikipedia.org/wiki/React_(software))  
 -[Wikipedia (React software page)](https://react.dev/blog)  
 -[Telerik Blog (React Chronological Timeline)](https://www.telerik.com/blogs/react-chronological-timeline?)  
