@@ -101,9 +101,9 @@ More than **1.5 million companies** worldwide use React, from startups to major 
 
 **Sources:**
 
-- [eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development?utm_source=chatgpt.com)
-- [careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/?utm_source=chatgpt.com)
-- [enlyft.com](https://enlyft.com/tech/products/react?utm_source=chatgpt.com)
+- [eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development/)
+- [careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/)
+- [enlyft.com](https://enlyft.com/tech/products/)
 
 In summary, React’s main users are **companies and developers** who focus on creating high-performance, interactive user interfaces — including both **major tech corporations** and **small to medium businesses** worldwide.
 
@@ -171,6 +171,9 @@ A major release with Concurrent Rendering, Automatic Batching, and new Hooks lik
 
 React started supporting Server Components, letting developers render parts of their app on the server for better performance.
 In **React 19 (previewed in 2024)**, new tools like the React Compiler were introduced to automatically make code faster.
+
+**Sources**
+
 
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))  
 - Main technical changes over time  
