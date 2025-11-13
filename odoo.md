@@ -91,7 +91,7 @@ The main users include small and medium-sized enterprises (SMEs) looking for an 
 ### Evolution of the source code
 According to OpenHub, the Odoo project has logged 176 560 commits by 3 929 contributors, representing about 1 937 355 lines of code. (source: [OpenHub](https://openhub.net/p/odoo))  
 The project is described as a “mature codebase maintained by a very large development team” albeit with “decreasing Y-O-Y commits”. (source: [OpenHub](https://openhub.net/p/odoo))  
-On the official GitHub repository, there are 195 490 commits, 47.2 k stars, 30.4 k forks, and more than 2 300 contributors. (source: [Odoo GitHub Repository](https://github.com/odoo/odoo))   
+On the official GitHub repository, there are 195 490 commits, 47.2 k stars, 30.4 k forks, and more than 2 300 contributors. (source: [Odoo GitHub Repository](https://github.com/odoo/odoo))  
 Programming‐language breakdown on the main repo: ~50.8 % Python, ~44.9 % JavaScript (plus small percentages SCSS, CSS, HTML) (source: [Odoo GitHub Repository](https://github.com/odoo/odoo))  
 The project maintains a multi‐branch strategy where each major version of Odoo has its own branch (e.g., “15.0”, “16.0”, “17.0”, “19.0”).  
 The contribution guidelines indicate tags in commit messages for [FIX], [ADD], [REF], [PERF], etc. (source: [Odoo](https://www.odoo.com/documentation/18.0/contributing/development/git_guidelines.html))  
