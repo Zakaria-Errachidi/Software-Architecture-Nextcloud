@@ -196,7 +196,7 @@ React’s source code shows an impressive level of ongoing activity:
 
 This high level of contribution demonstrates the maturity and sustainability of React’s ecosystem.
 
-### Evolution of Major Versions
+#### Evolution of Major Versions
 
 React’s source code has evolved significantly through its main versions, each introducing major architectural changes:
 
