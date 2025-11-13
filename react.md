@@ -309,7 +309,6 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 - [React 19 announcement](https://react.dev)  
 - [GitHub releases](https://github.com/facebook/react/releases)
 
-
 ### Main functional changes over time
 
 ## Development process
