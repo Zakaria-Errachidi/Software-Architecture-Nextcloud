@@ -178,7 +178,50 @@ In **React 19 (previewed in 2024)**, new tools like the React Compiler were intr
 -[Telerik Blog (React Chronological Timeline)](https://www.telerik.com/blogs/react-chronological-timeline?)  
 -[RisingStack Blog (History of React.js)](https://blog.risingstack.com/the-history-of-react-js-on-a-timeline/)  
 
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))  
+### Evolution of the Source Code
+
+According to [OpenHub’s React project page](https://openhub.net/p/facebook-react), **React** is a highly active open-source project that has shown continuous evolution since its initial release by **Facebook (now Meta)** in **2013**.  
+Over time, its source code has undergone extensive **refactoring**, **optimization**, and **feature expansion** to adapt to modern web development practices.
+
+React’s repository is hosted on **GitHub**, under the [facebook/react](https://github.com/facebook/react) organization, and demonstrates strong community involvement and frequent updates.
+
+### Activity and Contributions
+
+React’s source code shows an impressive level of ongoing activity:
+
+  **Thousands of commits** since the first release.  
+  **More than 2,000 individual contributors** worldwide, including developers from **Meta**, **Microsoft**, **Vercel**, and **Shopify**.  
+  Regular merges, bug fixes, and performance improvements are tracked through its GitHub issues and pull requests.  
+  **Continuous Integration (CI)** and **automated testing** ensure stable updates.
+
+This high level of contribution demonstrates the maturity and sustainability of React’s ecosystem.
+
+### Evolution of Major Versions
+
+React’s source code has evolved significantly through its main versions, each introducing major architectural changes:
+
+  **React 0.x – 15.x**: Introduction of the **Virtual DOM** and the concept of **declarative UI components**.  
+  **React 16 (“Fiber”)**: A complete internal rewrite improving rendering performance and modularity.  
+  **React 16.8**: Introduction of **Hooks**, simplifying state management and logic reuse.  
+  **React 17**: Focused on gradual upgrades and compatibility.  
+  **React 18**: Added **Concurrent Rendering**, **Suspense**, and the **Automatic Batching** system.  
+  **Ongoing development**: Work continues on **React Server Components** and **better performance for large-scale applications**.
+
+### Repository Statistics
+
+- **Estimated lines of code:** ~200,000+  
+- **Primary languages:** JavaScript, TypeScript, and some C++ for performance-critical parts.  
+- **License:** MIT License  
+- **Activity level:** Very High (multiple commits weekly)
+
+React’s source code evolution reflects a project that has **grown from a small internal library** to a **core technology in the global web ecosystem**.  
+Its continuous refactoring, community-driven contributions, and architectural innovations (like Hooks and Concurrent Mode) keep React **modern, efficient, and widely adopted** by both startups and tech giants.
+
+**Sources:**  
+[OpenHub React](https://openhub.net/p/facebook-react) |  
+[React GitHub Repository](https://github.com/facebook/react) |  
+[React Documentation](https://react.dev)
+
 - Main technical changes over time  
 - Main functional changes over time
 
