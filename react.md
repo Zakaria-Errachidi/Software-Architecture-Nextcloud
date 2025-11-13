@@ -178,7 +178,7 @@ In **React 19 (previewed in 2024)**, new tools like the React Compiler were intr
 -[Telerik Blog (React Chronological Timeline)](https://www.telerik.com/blogs/react-chronological-timeline?)  
 -[RisingStack Blog (History of React.js)](https://blog.risingstack.com/the-history-of-react-js-on-a-timeline/)  
 
-### Evolution of the Source Code
+## Evolution of the Source Code
 
 According to [OpenHub’s React project page](https://openhub.net/p/facebook-react), **React** is a highly active open-source project that has shown continuous evolution since its initial release by **Facebook (now Meta)** in **2013**.  
 Over time, its source code has undergone extensive **refactoring**, **optimization**, and **feature expansion** to adapt to modern web development practices.
