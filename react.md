@@ -172,7 +172,7 @@ A major release with Concurrent Rendering, Automatic Batching, and new Hooks lik
 React started supporting Server Components, letting developers render parts of their app on the server for better performance.
 In **React 19 (previewed in 2024)**, new tools like the React Compiler were introduced to automatically make code faster.
 
-**Sources**
+**Sources**  
 -[React Official Blog](https://en.wikipedia.org/wiki/React_(software))  
 -[Wikipedia (React software page)](https://react.dev/blog)  
 -[Telerik Blog (React Chronological Timeline)](https://www.telerik.com/blogs/react-chronological-timeline?)  
