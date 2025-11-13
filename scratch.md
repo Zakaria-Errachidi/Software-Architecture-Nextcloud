@@ -41,10 +41,65 @@ It has had an impact around the world such as in UK, Kenya, India, Vietnam, Loui
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+Scratch was conceived and designed through collaborative National Science Foundation grants awarded to Mitchel Resnick and Yasmin Kafai in 2003.
+
+Mitchel Resnick (mres on Scratch) and Andrés Monroy-Hernández (andresmh on Scratch) created
+Scratch so that people (especially children) all over the world could learn how to code.
+
+Sources :
+
+- [Page from the Scratch Wiki](https://en.scratch-wiki.info/wiki/Who_created_Scratch%3F)
+- [Wikipedia page on Scratch](https://en.wikipedia.org/wiki/Scratch_(programming_language))
+
+### Who are the main current contributors?
+
+The **main current contributors** of the Scratch Team (ST) are the staff members who maintain and develop the Scratch website, the editor, and community resources.  
+According to the Scratch Wiki, the current active members include (as of 2025):
+
+- **Achal** (*cosmosaura*)  
+- **Addae** (*themorningsun*)  
+- **Aishat** (*LeopardFlash*)  
+- **Amielle** (*originalwow*)  
+- **Annie** (*achouse*)  
+- **Ben** (*wheelsonfire*)  
+- **Chris** (*chrisg*)  
+- **Colby** (*codubee*)  
+- **Craig** (*noncanonical*)  
+- **Cindy** (*floralsunset*)  
+
+These members are part of the **Scratch Team** at the MIT Media Lab, responsible for:
+
+- Developing and maintaining the Scratch website and editor  
+- Supporting and moderating the online community  
+- Creating educational resources and outreach programs  
+
+A complete and updated list on [Scratch Team page on the Scratch Wiki](https://en.scratch-wiki.info/wiki/Scratch_Team).
+Source :
+
+- [Page from Scratch](https://scratch-contributors.github.io/)
+
+### Who are the main users?
+
+Scratch’s primary users are children aged 8 to 16, but the platform also attracts:
+
+- **Teachers and educators**, who use Scratch to teach programming, math, or art concepts.  
+- **Parents and mentors**, who introduce their children to basic coding logic.  
+- **Students**, who build creative projects, animations, or small games.  
+
+Source :
+
+- [Page from Scratch](https://scratch.mit.edu/help/parents/)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The Scratch community is based on several formats:
+
+- The main one is the [website](https://scratch.mit.edu/), where all available resources can be found.
+- There is also a [workshop](https://scratch.mit.edu/explore/projects/all) where you can find all the users’ creations.
+- Then, there is a [forum](https://scratch.mit.edu/discuss/) where users can help each other.
+- There’s also a [YouTube channel](https://www.youtube.com/@ProfesseurScratch) with many tutorials.
 
 ## Evolution of the project
 
