@@ -97,7 +97,22 @@ According to the project’s stats on Open Hub:
 [openhub](https://www.openhub.net)
 
 - Main technical changes over time
-- Main functional changes over time
+
+### Main functional changes over time
+
+Over the years, GIMP has introduced several major functional improvements:
+
+- [GIMP 2.0](https://www.gimp.org/release-notes/gimp-2.0.html) – Updated Interface & Better Tools
+Improved UI with dockable dialogs, better tool organization, and enhanced support for metadata and formats.
+
+- [GIMP 2.8](https://www.gimp.org/release-notes/gimp-2.8.html) – Single-Window Mode & Export Workflow
+Added optional single-window mode, better workspace management, and a clearer “Save vs Export” workflow.
+
+- [GIMP 3.0](https://www.cgchannel.com/2025/03/gimp-3-0-is-out/) – Major Modernization
+Introduced non-destructive editing (via GEGL), multi-layer selection, improved text styling, off-canvas painting, updated UI, and better file-format support (PSD, JPEG-XL, etc.).
+
+- [Recent 3.x Releases](https://www.gimp.org/news/) – Ongoing Enhancements
+Continued improvements such as expanded GEGL features, new tools, and better performance.
     
 ## Development process
 
