@@ -222,7 +222,7 @@ Its continuous refactoring, community-driven contributions, and architectural in
 [React GitHub Repository](https://github.com/facebook/react) |  
 [React Documentation](https://react.dev)
 
-## Main technical changes over time
+### Main technical changes over time
 
 ## Main functional changes over time
 
