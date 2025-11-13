@@ -207,7 +207,7 @@ React’s source code has evolved significantly through its main versions, each 
   **React 18**: Added **Concurrent Rendering**, **Suspense**, and the **Automatic Batching** system.  
   **Ongoing development**: Work continues on **React Server Components** and **better performance for large-scale applications**.
 
-### Repository Statistics
+#### Repository Statistics
 
 - **Estimated lines of code:** ~200,000+  
 - **Primary languages:** JavaScript, TypeScript, and some C++ for performance-critical parts.  
