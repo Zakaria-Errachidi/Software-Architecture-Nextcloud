@@ -96,7 +96,43 @@ According to the project’s stats on Open Hub:
 
 [openhub](https://www.openhub.net)
 
-- Main technical changes over time
+### Main Technical Changes Over Time
+
+## Migration to GEGL (Generic Graphics Library)
+
+-   **GIMP 2.6**: first introduction of GEGL (initially optional).
+-   **GIMP 2.8**: GEGL used for layer modes and layer groups.
+-   **GIMP 2.10**: GEGL becomes the core processing engine:
+    -   high bit-depth color processing,
+    -   multi-threaded pipeline,
+    -   hardware acceleration,
+    -   linear color workflow.
+
+## Improved Color Management
+
+-   Starting with **GIMP 2.10**, color management becomes native and
+    central.
+-   Support for linear workflows and modern formats (OpenEXR, WebP,
+    etc.).
+
+## Interface Improvements
+
+-   **GIMP 2.6**: window reorganization and "empty image window".
+-   **GIMP 2.10**: dark theme, HiDPI support, and symbolic SVG icons.
+
+## New and Enhanced Editing Features
+
+-   Tools: Warp Transform, Unified Transform.
+-   On‑canvas preview for GEGL filters.
+-   Extended file format support (OpenEXR, WebP, HEIF/AVIF, etc.).
+
+## Modernization of Dependencies
+
+-   Migration to **GTK3** in GIMP 3.0.
+-   More modern interface, improved HiDPI & Wayland support.
+-   More modular architecture and better performance.
+
+
 
 ### Main functional changes over time
 
