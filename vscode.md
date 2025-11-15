@@ -137,7 +137,7 @@ Besides the GitHub Discussions forum, the VS Code community interacts through:
     cache optimization, faster indexing, sorting of obsolete or recently updated extensions: the editor becomes more efficient and easier to organize.
 
 - **Timeline and local history(2024)** 
-    vs code adds a view that allows you to accurately track local changes and Git commits to a file, making it much easier to restore a previous version or understand a change.
+    it adds a view that allows you to accurately track local changes and Git commits to a file, making it much easier to restore a previous version or understand a change.
 
 - **AI Agent Mode(March 2025)** 
     introduction of a built-in AI assistant that can help write, research, analyze, or plan technical tasks directly in the editor.
