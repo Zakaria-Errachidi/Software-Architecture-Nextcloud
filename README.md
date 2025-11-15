@@ -50,3 +50,5 @@ A side objective of this project is to use git/gitlab in a non programming setti
 The process used during this exercise (working on a fork, proposing a merge request, dealing with a code review, producing content both in HTML (development) and PDF (production)) mimics exactly what happens in a real development team.
 
 If you wonder what the emojis mean in the commit messages, take a look at [gitmoji](https://gitmoji.carloscuesta.me).
+
+
