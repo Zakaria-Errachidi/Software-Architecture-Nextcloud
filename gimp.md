@@ -85,6 +85,8 @@ Community contributions include bug reporting, translations, tutorials, plugin d
 
 ## Evolution of the project
 
+### Project timeline (with key dates)
+
 1995 : Creation of GIMP by Spencer Kimball and Peter Mattis at UC Berkeley.
 February 1996 : Release of GIMP 0.54, one of the first public beta versions.
 July 1996 : Release of GIMP 0.60, introducing GTK (GIMP Toolkit).
