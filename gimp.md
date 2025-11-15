@@ -85,7 +85,25 @@ Community contributions include bug reporting, translations, tutorials, plugin d
 
 ## Evolution of the project
 
-- Project timeline (with key dates)
+1995 : Creation of GIMP by Spencer Kimball and Peter Mattis at UC Berkeley.
+February 1996 : Release of GIMP 0.54, one of the first public beta versions.
+July 1996 : Release of GIMP 0.60, introducing GTK (GIMP Toolkit).
+March 2004 : Release of GIMP 2.0, featuring a redesigned UI and dockable dialogs.
+May 2012 : Release of GIMP 2.8, adding Single-Window Mode and the new Save/Export workflow.
+April 2018 : Release of GIMP 2.10, with GEGL as the core image engine and major technical improvements.
+November 2024 : Release of GIMP 3.0 RC1, first major step toward the GTK3-based version.
+December 2024 : Release of GIMP 3.0 RC2 with important bug fixes.
+February 2025 : Release of GIMP 3.0 RC3, last pre-stable version.
+March 2025 : Official release of GIMP 3.0, including non-destructive editing, improved UI, multi-layer selection, and modern format support.
+March 2025 : Release of GIMP 3.0.2, first bug-fix update after the stable release.
+May 2025 : Release of GIMP 3.0.4 with additional fixes and performance improvements.
+September 2025 : Release of GIMP 3.1.4, an early development version leading to GIMP 3.2.
+
+[GIMP Official Release Note](https://www.gimp.org/news/)
+[GIMP Historical Documentation](https://docs.gimp.org/2.10/en/gimp-introduction-history-early-days.html)
+[GIMP 2.0 Release Notes](https://www.gimp.org/release-notes/gimp-2.0.html)
+[GIMP 2.8 Release Notes](https://www.gimp.org/release-notes/gimp-2.8.html)
+[GIMP 2.10 Release Announcement](https://www.gimp.org/news/2018/04/27/gimp-2-10-0-released/)
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
