@@ -127,40 +127,40 @@ Besides the GitHub Discussions forum, the VS Code community interacts through:
 
 ## Main technical changes over time
 
--**Advanced Git integration (April 2016)**
-    VS Code introduces native Git support, with integrated file tracking, comparison, and blame. A solid foundation that will greatly facilitate collaborative work over the years.
+ **Advanced Git integration (April 2016)**
+    vs code introduces native Git support, with integrated file tracking, comparison, and blame. A solid foundation that will greatly facilitate collaborative work over the years.
 
--**Extensions and Marketplace(Since 2016)**
-    From its launch, VS Code has relied on an open ecosystem of extensions. The marketplace has continued to grow, covering more and more languages, frameworks, and tools.
+ **Extensions and Marketplace(Since 2016)**
+    from its launch, VS Code has relied on an open ecosystem of extensions. The marketplace has continued to grow, covering more and more languages, frameworks, and tools.
 
-–**Improved search and advanced extension management(2023-2025)**
-    Cache optimization, faster indexing, sorting of obsolete or recently updated extensions: the editor becomes more efficient and easier to organize.
+ **Improved search and advanced extension management(2023-2025)**
+    cache optimization, faster indexing, sorting of obsolete or recently updated extensions: the editor becomes more efficient and easier to organize.
 
-–**Timeline and local history(2024)** 
-    VS Code adds a view that allows you to accurately track local changes and Git commits to a file, making it much easier to restore a previous version or understand a change.
+ **Timeline and local history(2024)** 
+    vs code adds a view that allows you to accurately track local changes and Git commits to a file, making it much easier to restore a previous version or understand a change.
 
-–**AI Agent Mode(March 2025)** 
-    Introduction of a built-in AI assistant that can help write, research, analyze, or plan technical tasks directly in the editor.
+ **AI Agent Mode(March 2025)** 
+    introduction of a built-in AI assistant that can help write, research, analyze, or plan technical tasks directly in the editor.
 
-–**Incoming/Outgoing Git Change Graph(October 2025)**
-    A clear visualization of changes between branches appears, facilitating merges and code reviews.
+ **Incoming/Outgoing Git Change Graph(October 2025)**
+    a clear visualization of changes between branches appears, facilitating merges and code reviews.
 
-–**Copilot Edits(2025)**
-    VS Code allows Copilot to edit multiple files at once based on natural instructions, simplifying complex refactorings.
+ **Copilot Edits(2025)**
+    it allows Copilot to edit multiple files at once based on natural instructions, simplifying complex refactorings.
 
-–**Markdown diagnostics and AI prompt preparation(2025)**
-    Addition of intelligent tools to improve the quality of Markdown files, particularly those intended for language models.
+ **Markdown diagnostics and AI prompt preparation(2025)**
+    addition of intelligent tools to improve the quality of Markdown files, particularly those intended for language models.
 
-–**Specialized AI sub-agents(2025)**
-    It introduces agents dedicated to specific tasks: context understanding, planning, technical conflict management, etc.
+ **Specialized AI sub-agents(2025)**
+    it introduces agents dedicated to specific tasks: context understanding, planning, technical conflict management, etc.
 
-–**Enhanced user experience(2025)**
-    More customizable interface, native macOS authentication, enhanced debugger: numerous improvements enhance user comfort.
+ **Enhanced user experience(2025)**
+    more customizable interface, native macOS authentication, enhanced debugger: numerous improvements enhance user comfort.
 
-–**Instant SCM graph(2025)**
-    Direct, visual access to Git changes, ideal for quickly navigating between commits and branches.
+ **Instant SCM graph(2025)**
+    direct, visual access to Git changes, ideal for quickly navigating between commits and branches.
 
-–**New practical features(2025)**
+ **New practical features(2025)**
     SVG preview, improved log and variable search, smarter autocompletion, optimized console display, and enhanced diagnostics.
 
 ***Source***: [The evolution of Vs code ](https://code.visualstudio.com/updates/v1_106)
