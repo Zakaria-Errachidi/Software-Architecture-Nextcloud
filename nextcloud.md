@@ -161,34 +161,42 @@ All these platforms together form a transparent and collaborative ecosystem that
 ### Project timeline (with key dates)
 
 #### **2016**
+
 - **June 2, 2016**: Nextcloud project officially launched (fork of ownCloud).
 - **June 14, 2016**: Nextcloud Server **v9** released.
 - **August 25, 2016**: Nextcloud Server **v10** released.
 - **December 13, 2016**: Nextcloud Server **v11** released.
 
 #### **2017**
+
 - **May 22, 2017**: Nextcloud Server **v12** released.
 
 #### **2018**
+
 - **February 6, 2018**: Nextcloud Server **v13** released (improved UI, encryption, performance).
 - **September 10, 2018**: Nextcloud Server **v14** released (2FA, video verification).
 - **December 10, 2018**: Nextcloud Server **v15** released (Mastodon integration, Collabora improvements).
 - **April 2018**: Nextcloud awarded German **Bundescloud** contract.
 
 #### **2019**
+
 - **April 25, 2019**: Nextcloud Server **v16** released (ACLs, projects, neural login protection).
 - **August 2019**: France, Sweden, and the Netherlands adopt Nextcloud for secure transfers.
 
 #### **2020**
+
 - **January 16, 2020**: Nextcloud **18 “Nextcloud Hub”** released — introduces integrated office suite and major collaboration features.
 
 #### **2023**
+
 - **April 21, 2023** — **Nextcloud 26 Enterprise** released with AI features, Tables app, Notes app improvements, Talk enhancements.
 
 #### **2024**
+
 - **May 23, 2024**: **Nextcloud 29 Enterprise** released.
 
 #### **2025**
+
 - **September 27, 2025**: Planned release of **Nextcloud Hub 25 “Autumn”**, marking transition to annual/seasonal naming.
 
 **Sources:** 
