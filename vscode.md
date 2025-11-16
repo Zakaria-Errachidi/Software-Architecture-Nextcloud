@@ -130,7 +130,7 @@ The evolution of Visual Studio Code’s source code, as tracked by platforms suc
 
 - **Key points include:**
 
-    - The codebase is primarily developed in **TypeScript**, which has steadily expanded and been refined.  
+    - The codebase is primarily developed in **TypeScript**, which has steadily expanded and been refined. 
     - OpenHub statistics reveal a large and continuously growing **community of contributors** collaborating worldwide.  
     - Frequent commits illustrate ongoing improvements spanning **bug fixes, performance enhancements, and new feature additions**.  
     - Major technical milestones captured include:
