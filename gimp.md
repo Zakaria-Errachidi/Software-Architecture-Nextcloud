@@ -160,7 +160,6 @@ According to the project’s stats on Open Hub:
 [gimp](https://www.gimp.org/release-notes/gimp-2.10.html)
 [linux](https://linuxfr.org/news/gimp-3-0-arrive)
 
-
 ### Main functional changes over time
 
 Over the years, GIMP has introduced several major functional improvements:
