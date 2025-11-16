@@ -4,7 +4,6 @@
 
 ## Context
 
-<<<<<<< HEAD
 ### What is the purpose of the software?
 * What is the purpose of the software?
 
