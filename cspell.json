@@ -87,6 +87,10 @@
         "Qiita",
         "enlyft",
         "Tien",
+	"COCOMO",
+	"FIPS",
+	"Bleve",
+	"mmctl",
         "Codespaces",
         "Informatique",
         "Dissirama",
@@ -215,11 +219,7 @@
         "Borchardt",
         "Transifex",
         "CNIL",
-        "Godot",
-	"COCOMO",
-	"FIPS",
-	"Bleve",
-	"mmctl"
+        "Godot"
     ],
     "flagWords": []
 }
