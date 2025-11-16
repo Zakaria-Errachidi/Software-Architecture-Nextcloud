@@ -207,13 +207,11 @@ React’s source code has evolved significantly through its main versions, each 
 
 #### Repository Statistics
 
-- **Estimated lines of code:** ~200,000+  
-- **Primary languages:** JavaScript, TypeScript, and some C++ for performance-critical parts.  
-- **License:** MIT License  
-- **Activity level:** Very High (multiple commits weekly)
-
-React’s source code evolution reflects a project that has **grown from a small internal library** to a **core technology in the global web ecosystem**.  
-Its continuous refactoring, community-driven contributions, and architectural innovations (like Hooks and Concurrent Mode) keep React **modern, efficient, and widely adopted** by both startups and tech giants.
+- **Lines of code:** ~200,000+  
+- **Primary languages:** JavaScript, TypeScript, and some C++ for performance-critical parts. 
+- **Stars**: 241,000+
+- **Forks**: 49.9k+
+- **Activity level:** multiple commits weekly
 
 **Sources:**  
 [OpenHub React](https://openhub.net/p/facebook-react) |  
