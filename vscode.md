@@ -130,18 +130,19 @@ The evolution of Visual Studio Code’s source code, as tracked by platforms suc
 
 - **Key points include:**
 
-- The codebase is primarily developed in **TypeScript**, which has steadily expanded and been refined.  
-- OpenHub statistics reveal a large and continuously growing **community of contributors** collaborating worldwide.  
-- Frequent commits illustrate ongoing improvements spanning **bug fixes, performance enhancements, and new feature additions**.  
-- Major technical milestones captured include:
-  - Enhanced **Git integration**  
-  - Support for multiple platforms  
-  - An **extensible API** for third-party extensions  
-  - Integration of **AI-assisted coding tools**  
-- The continuous increase in **code complexity and functionality** demonstrates the adaptability and maturity of the project in addressing modern software development needs.
+    - The codebase is primarily developed in **TypeScript**, which has steadily expanded and been refined.  
+    - OpenHub statistics reveal a large and continuously growing **community of contributors** collaborating worldwide.  
+    - Frequent commits illustrate ongoing improvements spanning **bug fixes, performance enhancements, and new feature additions**.  
+    - Major technical milestones captured include:
+    
+        - Enhanced **Git integration**  
+        - Support for multiple platforms  
+        - An **extensible API** for third-party extensions  
+        - Integration of **AI-assisted coding tools**  
+    - The continuous increase in **code complexity and functionality** demonstrates the adaptability and maturity of the project in addressing modern software development needs.
 
 - **Summary:**  
-OpenHub’s data confirms Visual Studio Code as a **leading open-source editor**, supported by a vibrant ecosystem and **constant innovation** through active community contributions.
+    OpenHub’s data confirms Visual Studio Code as a **leading open-source editor**, supported by a vibrant ecosystem and **constant innovation** through active community contributions.
 
 ### Main technical changes over time
 
