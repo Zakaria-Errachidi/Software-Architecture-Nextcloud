@@ -125,7 +125,7 @@ Besides the GitHub Discussions forum, the VS Code community interacts through:
 - Project timeline (with key dates)
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
-## Main technical changes over time
+### Main technical changes over time
 
 - **Advanced Git integration (April 2016)**
     vs code introduces native Git support, with integrated file tracking, comparison, and blame. A solid foundation that will greatly facilitate collaborative work over the years.
