@@ -167,7 +167,7 @@ This version focused on making upgrades easier, not adding new features. It help
 
 A major release with Concurrent Rendering, Automatic Batching, and new Hooks like useTransition. It made apps feel faster and more responsive.
 
-**2023–2024 – React 19 **
+**2023–2024 – React 19**
 
 React started supporting Server Components, letting developers render parts of their app on the server for better performance.
 In **React 19**, new tools like the React Compiler were introduced to automatically make code faster.
