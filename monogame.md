@@ -12,11 +12,13 @@ Source: [MonoGame GitHub](https://github.com/MonoGame/MonoGame)
 ### What are the main technologies used?
 
 MonoGame is built on several key technologies:
-    - MonoGame is fundamentally a **.NET framework**
-    - Primarily **C#**, but with **C/C++** components for performance-critical sections and **HLSL** for shader programming
-    - Support of multiple Rendering backends for compatibility:
-    **OpenGL**, **DirectX** (10+ and experimental 12), **Vulkan** (experimental)
-    - MonoGame is based on the architecture of **Microsoft's XNA Framework**, reimplemented for modern platforms  
+
+- MonoGame is fundamentally a **.NET framework**
+- Primarily **C#**, but with **C/C++** components for performance-critical sections and **HLSL** for shader programming
+- Support of multiple Rendering backends for compatibility:
+**OpenGL**, **DirectX** (10+ and experimental 12), **Vulkan** (experimental)
+- MonoGame is based on the architecture of **Microsoft's XNA Framework**, reimplemented for modern platforms  
+
 Source: [MonoGame GitHub](https://github.com/MonoGame/MonoGame)
 
 ### Users of MonoGame
@@ -44,9 +46,53 @@ Sources: [Wikipédia](https://en.wikipedia.org/wiki/MonoGame), [Codemag](https:/
 
 ### Who are the main current contributors?
 
+The members of the [board team](https://monogame.net/about/) are great contributors on the code or in the infrastructure of MonoGame such as:  
+
+- Dean Ellis as the President
+- Marko Jeremic as the Board Chairman
+- Dominique Louis as the Treasurer
+- Simon Jackson as the Corporate Secretary
+- Tom Spilman as the Banking Matters
+- Thomas Altenburger as the Board Member  
+
+And they all greatly contribute to the MonoGame [GitHub](https://github.com/MonoGame/MonoGame/graphs/contributors?from=10%2F09%2F2022&to=02%2F11%2F2025), from 2022 to 2025 the others main contributors who aren't on the board member team are [AristurtleDev](https://github.com/AristurtleDev) ,[disappeaTed](https://github.com/disappeaTed) and of course [JakeLegendXIII](https://github.com/JakeLegendXIII).
+
 ### Who are the main users?
 
+Here are some of the main users of the MonoGame framework, along with how they use it:
+
+1. **Stardew Valley**
+
+- Developed by Eric Barone (known as ConcernedApe) using C# and .NET.
+- Its modding announcement states that in version 1.5.5, the game switched from XNA to MonoGame (64-bit) to allow broader platform support.
+- This indicates MonoGame is used to provide cross-platform compatibility (Windows, Mac, Linux, consoles).
+- Use case: A high‐profile indie title using MonoGame to reach multiple platforms.
+
+1. **Celeste**
+
+- Developed by Maddy Makes Games. The tools page for the game says:
+
+    > FNA & MonoGame... we use them to build the game cross-platform (Mac/Linux/Consoles).
+- Use case: An indie platformer leveraging MonoGame for multi-platform deployment.
+
+1. **Ska Studios**
+
+- Their games were originally built with XNA. And when moving to non-Microsoft consoles they switched to MonoGame (or used it) because XNA no longer supported those targets.
+- Use case: A small studio using MonoGame to continue supporting their codebase and deploy across platforms including consoles.
+
+1. **Sickhead Games**
+
+- The company is known for porting indie games (including console ports) and states involvement with MonoGame.
+- Use case: An external studio using MonoGame to help port games and support multiple platforms.
+
+Sources: [GitHub](https://github.com/Dannode36/StardewValleyDecompiled), [Stardew Valley Forums](https://forums.stardewvalley.net/threads/important-announcement-for-modders-stardew-valley-64-bit.8669/), [Celeste Tumblr](https://celestegame.tumblr.com/tools), [Ska Studios Wikipédia](https://en.wikipedia.org/wiki/Ska_Studios)
+
 ### How is organized the community? (forums, mailing list, web site, etc)
+
+The community is organized into [GitHub discussions](https://github.com/MonoGame/MonoGame/discussions), [forums](https://community.monogame.net/), a [Discord server](https://discord.com/invite/monogame), a [Reddit sub](https://www.reddit.com/r/monogame/), a [Facebook page](https://www.facebook.com/monogamecommunity).  
+Moreover, MonoGame maintains official social media accounts on [X](https://x.com/MonoGameTeam) and [YouTube](https://www.youtube.com/MonoGame).  
+Finally, users can contribute directly to the project through the [GitHub issues section](https://github.com/MonoGame/MonoGame/issues).  
+Sources: [MonoGame / Community](https://monogame.net/community/)
 
 ## Evolution of the project
 
