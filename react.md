@@ -244,7 +244,7 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 
 **October 2015 – React 0.14**
 
-- Introduced `react-dom` package (React split into two packages).
+- Introduced `react-dom` package.
 - Strengthened component model.
 - Legacy context API introduced.
 
@@ -262,7 +262,7 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 
 **Major Architectural Rewrite:**  
 
-- Added **Fiber Reconciler** (new core engine).  
+- Added **Fiber Reconciler**.  
 - Enabled **asynchronous rendering** capabilities.  
 - Much more stable error handling.
 
@@ -270,7 +270,7 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 
 - **Error Boundaries**  
 - **Portals**  
-- **Fragments** (initial version)  
+- **Fragments** 
 - Better server-side rendering
 
 #### 2018 – React 16.x Updates
