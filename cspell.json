@@ -215,7 +215,11 @@
         "Borchardt",
         "Transifex",
         "CNIL",
-        "Godot"
+        "Godot",
+	"COCOMO",
+	"FIPS",
+	"Bleve",
+	"mmctl"
     ],
     "flagWords": []
 }
