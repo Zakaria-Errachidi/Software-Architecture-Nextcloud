@@ -199,6 +199,7 @@ Bug fixes
 * Fixed messaging permissions between users without shared teams
 * Fixed unnecessary email verification for SAML/LDAP users
 * Fixed thread view crashes and Elasticsearch issues for new users
+
 Sources: https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html
 
 
