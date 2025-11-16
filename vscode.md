@@ -134,7 +134,7 @@ The evolution of Visual Studio Code’s source code, as tracked by platforms suc
     - OpenHub statistics reveal a large and continuously growing **community of contributors** collaborating worldwide.  
     - Frequent commits illustrate ongoing improvements spanning **bug fixes, performance enhancements, and new feature additions**.  
     - Major technical milestones captured include:
-    
+
         - Enhanced **Git integration**  
         - Support for multiple platforms  
         - An **extensible API** for third-party extensions  
