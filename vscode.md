@@ -251,7 +251,39 @@ The evolution of Visual Studio Code’s source code, as tracked by platforms suc
 
 ***Source***: [The evolution of Vs code](https://code.visualstudio.com/updates/v1_106)
 
-- Main functional changes over time
+### Main functional changes over time
+
+Major functional changes in Visual Studio Code (VS Code) over time include numerous enhancements for code management, command line experience, and collaborative tools.
+
+**Recent Key Developments**
+
+    - Since the October 2025 release (version 1.106), VS Code offers advanced settings management, enabling configuration of specialized scenarios.
+
+    - Major improvements to the integrated terminal, addressing challenges with sub-command handling and the integration of grammar for PowerShell and Bash, making automation more reliable and accurate for advanced use cases.
+
+    - Introduction of a graphical display in source control to visualize incoming and outgoing changes (the "Graph incoming/outgoing changes" feature), clarifying branch and contribution management.
+
+**Other Notable Features Added Recently**
+
+    - Ability to quickly preview images and videos within Markdown files by simply hovering over the file path.
+
+    - Enhanced handling of duplicate headers and renaming in Markdown.
+
+    - More keyboard shortcut customization options for a better tailored user experience.
+
+    - General availability of workspace-local extensions, allowing project-specific extension installations rather than global.
+
+    - Support for the latest TypeScript version in its dedicated extension.
+
+**History and Code Changes Management**
+
+    - Advanced file history visualization through the Timeline interface and detailed modification tracking, whether changes come from Git, TFVC, or Azure DevOps source control.
+
+    - Ability to easily compare local and remote changes, identify file contributors, and track merges across main and secondary branches.
+
+All these functional evolutions make VS Code increasingly modular, powerful, and suited for individual or team work—while allowing professionals to precisely track functional changes over time.
+
+***Source***: [Main Functional Changes in VS Code](https://code.visualstudio.com/updates/v1_106)
 
 ## Development process
 
