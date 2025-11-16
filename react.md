@@ -139,7 +139,7 @@ React was first created by Jordan Walke, a Facebook engineer. He wanted to make 
 **2013 – React Goes Public (Open Source)**
 
 React was officially released to the public at JSConf US (May 2013).
-It surprised many developers because of its Virtual DOM and component-based design — ideas that were new at the time.
+It surprised many developers because of its Virtual DOM and component that were new at the time.
 
 **2015 – React Native Released**
 
@@ -147,30 +147,30 @@ Facebook launched React Native, allowing developers to use React to build mobile
 
 **2016 – React 15**
 
-React got faster and more stable. This version improved how React updates the DOM (the web page structure).
+React got faster and more stable. This version improved how React updates the DOM.
 
-**2017 – React 16 (Fiber Architecture)**
+**2017 – React 16**
 
 A big update called Fiber changed how React handles rendering.
 This made apps smoother and faster. React 16 also added Error Boundaries and Fragments.
 
-**2019 – React 16.8 (Hooks Introduced)**
+**2019 – React 16.8**
 
 Hooks completely changed how people write React code.
 With Hooks, developers can use state and other React features in simple functional components instead of complex class components.
 
-**2020 – React 17 ("No New Features")**
+**2020 – React 17**
 
 This version focused on making upgrades easier, not adding new features. It helped prepare for bigger updates coming later.
 
-**2022 – React 18 Released**
+**2022 – React 18**
 
 A major release with Concurrent Rendering, Automatic Batching, and new Hooks like useTransition. It made apps feel faster and more responsive.
 
-**2023–2024 – React Server Components and React 19 (Preview)**
+**2023–2024 – React 19 **
 
 React started supporting Server Components, letting developers render parts of their app on the server for better performance.
-In **React 19 (previewed in 2024)**, new tools like the React Compiler were introduced to automatically make code faster.
+In **React 19**, new tools like the React Compiler were introduced to automatically make code faster.
 
 **Sources**  
 -[React Official Blog](https://en.wikipedia.org/wiki/React_(software))  
