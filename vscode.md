@@ -122,7 +122,73 @@ Besides the GitHub Discussions forum, the VS Code community interacts through:
 
 ## Evolution of the project
 
-- Project timeline (with key dates)
+### Project timeline (with key dates)
+
+- **April 29, 2015 - Announcement of Visual Studio Code**
+  Visual Studio Code is unveiled for the first time at the Build conference, introducing a lightweight, cross-platform editor designed for modern developers.
+
+- **November 2015 - Release of the Code–OSS Source Code**
+  Microsoft publishes the Code–OSS source code under the MIT license, opening the door to large-scale community contributions and fast-paced evolution of the editor.
+
+- **April 2016 - Official Release of Visual Studio Code**
+  After a highly active preview period, VS Code reaches its first stable release, marking its maturity and rapidly growing adoption across the development ecosystem.
+
+- **February 2021 - Version 1.54**
+  This update brings native Apple Silicon support, persistent terminal restoration, numerous accessibility enhancements, and richer support for product icon themes.
+
+- **July 2023 - Version 1.81**
+  VS Code receives major accessibility improvements, a faster and more capable diff editor, and an improved Copilot experience offering smoother and more responsive interactions.
+
+- **August 2023 - Version 1.82**
+  The update boosts overall stability, introduces built-in port forwarding, enhances Sticky Scroll, and delivers a smarter diff editor—especially for code movement detection.
+
+- **September 2023 - Version 1.83**
+  VS Code improves readability and navigation, upgrades pull request comment workflows, strengthens editor profiles, and integrates more advanced Python tooling.
+
+- **August 2024 - Version 1.93**
+  This release adds a modernized profile manager, improves Python and notebook testing tools, and enhances Copilot with experimental features such as test generation and custom instruction support.
+
+- **October 2024 - Version 1.95**
+  The update introduces Copilot Edits for multi-file code changes, a better-integrated Copilot Chat, and smarter management of imports and diagnostics.
+
+- **November 2024 - Version 1.96**
+  VS Code enables the free Copilot plan, adds an overtype mode, improves JavaScript/TypeScript autocompletion, enhances debugging tools, and expands Copilot’s contextual awareness.
+
+- **January 2025 - Version 1.97**
+  This version debuts Next Edit Suggestions with intelligent previews of code modifications, improves the command palette, and enhances workflow automation through Copilot.
+
+- **February 2025 - Version 1.98**
+  The new Agent Mode is introduced, enabling Copilot to perform complex actions; Copilot Vision gains image-understanding capabilities, and terminal IntelliSense becomes more powerful and context-aware.
+
+- **March 2025 - Version 1.99**
+  Agent Mode becomes stable, featuring new built-in tools that significantly boost productivity by automating tasks and enabling faster, more contextual interactions.
+
+- **April 2025 - Version 1.100**
+  Next Edit Suggestions becomes enabled by default, custom instructions integrate more deeply, Copilot Chat performance improves, and multi-window handling is greatly optimized.
+
+- **May 2025 - Version 1.101**
+  MCP support expands with new features such as sampling and server publishing, Copilot Chat gains better structured interactions, and the coding agent becomes more reliable for executing tasks.
+
+- **June 2025 - Version 1.102**
+  Copilot Chat becomes open source, custom instructions evolve into automatic suggestions, auto-approved terminal commands speed up development, and MCP reaches full General Availability.
+
+- **7 July 2025 - Version 1.103**
+The July 2025 release of Visual Studio Code (version 1.103) brings a wide range of improvements across chat, tools, productivity, and accessibility. This update introduces support for GPT-5 and GPT-5 mini with better prompt handling, along with new chat checkpoints that let you easily restore previous states. The tool picker has been redesigned, and there’s now experimental grouping for large MCP toolsets. Terminal handling is more reliable thanks to improved auto-approval, better detection of input prompts, and clearer error reporting. Tasks also get a boost with support for compound tasks and a new experimental to-do list for tracking workflow. Chat has been refined with editable requests, math rendering, smoother model management, and support for remote Azure DevOps indexes. Other additions include MCP server autostart, structured output, expanded accessibility features, AI-powered settings search, experimental usage insights, inline chat tools for notebooks, uv virtual-environment dependency support, Git worktree management, improved repository views, smarter terminal suggestions, and numerous UI and performance refinements throughout the editor.
+
+- **August 2025 - version 1.104**
+This update enhances VS Code with smarter model selection and support for extensions to contribute models. It improves security by confirming edits to sensitive files and running terminal commands safely, while productivity is boosted with tools to reduce distractions in chat-based file edits and enrich conversations using an AGENTS.md file.
+
+- **September 2025 - version 1.105**
+ This update focuses on security, productivity, and AI-powered development. The GitHub Copilot Chat extension received security updates, while macOS users benefit from native authentication and OS notifications for task completion and chat responses. Developer productivity is boosted with the Plan Agent, which helps break down and hand off complex coding tasks, and AI-assisted merge conflict resolution. Agent tools also see improvements, including integration with OpenAI Codex and support for subagents to manage context autonomously.
+
+- **October 2025 - version 1.106**
+This update brings major improvements across three key areas: productivity, security, and the overall coding experience. Agent HQ offers a central hub to launch, monitor, and review both local and remote agent sessions from Copilot or OpenAI Codex. Security upgrades give users greater confidence when delegating tasks to AI, while editor enhancements make everyday coding smoother and more enjoyable.
+
+[Visual Studio Code October 2025 (v1.106) Release Notes](https://code.visualstudio.com/updates/v1_106)
+
+[Visual Studio Code Releases on GitHub](https://github.com/microsoft/vscode/releases)
+
+[Visual Studio Code - Wikipedia](https://en.wikipedia.org/wiki/Visual_Studio_Code)
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
