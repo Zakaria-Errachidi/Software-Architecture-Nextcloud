@@ -98,9 +98,23 @@ Sources: https://mattermost.com/open-source/
 
 ## Evolution of the project
 
-
 ### Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
+| Date | Key Event | Description |
+|------|-----------|-------------|
+| 2011 | Origin of the project at SpinPunch | Mattermost was originally created as an internal chat tool at SpinPunch, a video game company. [Mattermost.com][1] |
+| 06-2015 | Open-source release | The Mattermost project was officially released as open-source. [Mattermost.com][1] |
+| 02-10-2015 | Version 1.0 | Release of Mattermost 1.0 (first stable version). [Wikipedia][2] |
+| 02-2019 | Series A funding ($20M) | Mattermost raised $20 million to accelerate product development. [Mattermost.com][3] |
+| 19-06-2019 | Series B funding ($50M) | YC Continuity led a $50 million Series B round, significantly strengthening the company. [Mattermost.com][4] |
+
+[1]: https://mattermost.com/open-source
+[2]: https://en.wikipedia.org/wiki/Mattermost
+[3]: https://mattermost.com/blog/mattermost-raises-20m-to-help-make-the-world-safer-and-more-productive
+[4]: https://mattermost.com/blog/yc-leads-50m-series-b-in-mattermost-as-open-source-slack-alternative 
+
+
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
 In a Nutshell, Mattermost has had 17,024 commits made by 923 contributors
 representing 781,693 lines of code
@@ -113,7 +127,6 @@ October 2022 was the month with the most contributors, it been 62, after that ar
 
 https://openhub.net/p/Mattermost
 
-* Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
 ### Main technical changes over time
 
@@ -188,8 +201,6 @@ Bug fixes
 * Fixed thread view crashes and Elasticsearch issues for new users
 Sources: https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html
 
-
-- Main functional changes over time
 
 ## Development process
 
