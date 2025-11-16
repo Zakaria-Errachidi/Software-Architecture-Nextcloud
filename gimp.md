@@ -122,41 +122,39 @@ According to the project’s stats on Open Hub:
 
 ### Main Technical Changes Over Time
 
-## Migration to GEGL (Generic Graphics Library)
+**Migration to GEGL (Generic Graphics Library) :**
 
--   **GIMP 2.6**: first introduction of GEGL (initially optional).
--   **GIMP 2.8**: GEGL used for layer modes and layer groups.
--   **GIMP 2.10**: GEGL becomes the core processing engine:
-    -   high bit-depth color processing,
-    -   multi-threaded pipeline,
-    -   hardware acceleration,
-    -   linear color workflow.
+- **GIMP 2.6**: first introduction of GEGL (initially optional).
+- **GIMP 2.8**: GEGL used for layer modes and layer groups.
+- **GIMP 2.10**: GEGL becomes the core processing engine:
+    - high bit-depth color processing,
+    - multi-threaded pipeline,
+    - hardware acceleration,
+    - linear color workflow.
 
-## Improved Color Management
+**Improved Color Management :**
 
--   Starting with **GIMP 2.10**, color management becomes native and
+- Starting with **GIMP 2.10**, color management becomes native and
     central.
--   Support for linear workflows and modern formats (OpenEXR, WebP,
+- Support for linear workflows and modern formats (OpenEXR, WebP,
     etc.).
 
-## Interface Improvements
+**Interface Improvements :**
 
--   **GIMP 2.6**: window reorganization and "empty image window".
--   **GIMP 2.10**: dark theme, HiDPI support, and symbolic SVG icons.
+- **GIMP 2.6**: window reorganization and "empty image window".
+- **GIMP 2.10**: dark theme, HiDPI support, and symbolic SVG icons.
 
-## New and Enhanced Editing Features
+**New and Enhanced Editing Features :**
 
--   Tools: Warp Transform, Unified Transform.
--   On‑canvas preview for GEGL filters.
--   Extended file format support (OpenEXR, WebP, HEIF/AVIF, etc.).
+- Tools: Warp Transform, Unified Transform.
+- On‑canvas preview for GEGL filters.
+- Extended file format support (OpenEXR, WebP, HEIF/AVIF, etc.).
 
-## Modernization of Dependencies
+**Modernization of Dependencies :**
 
--   Migration to **GTK3** in GIMP 3.0.
--   More modern interface, improved HiDPI & Wayland support.
--   More modular architecture and better performance.
-
-
+- Migration to **GTK3** in GIMP 3.0.
+- More modern interface, improved HiDPI & Wayland support.
+- More modular architecture and better performance.
 
 ### Main functional changes over time
 
@@ -173,7 +171,7 @@ Introduced non-destructive editing (via GEGL), multi-layer selection, improved t
 
 - [Recent 3.x Releases](https://www.gimp.org/news/) – Ongoing Enhancements
 Continued improvements such as expanded GEGL features, new tools, and better performance.
-    
+
 ## Development process
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
