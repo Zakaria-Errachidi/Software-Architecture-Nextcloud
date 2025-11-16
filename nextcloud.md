@@ -200,12 +200,12 @@ All these platforms together form a transparent and collaborative ecosystem that
 - **September 27, 2025**: Planned release of **Nextcloud Hub 25 “Autumn”**, marking transition to annual/seasonal naming.
 
 **Sources:** 
+[Nextcloud 29 Enterprise — Changelogs](https://portal.nextcloud.com/article/Changelogs/Nextcloud-29-Enterprise)  
+[Nextcloud — Wikipedia](https://en.wikipedia.org/wiki/Nextcloud)  
+[“Nextcloud Hub 25 Autumn is coming — Sept 27 2025” (Reddit)](https://www.reddit.com/r/NextCloud/comments/1mv9qz4/nextcloud_hub_25_autumn_is_coming_sept_27_2025)
 
-- [Nextcloud 29 Enterprise — Changelogs](https://portal.nextcloud.com/article/Changelogs/Nextcloud-29-Enterprise)  
-- [Nextcloud — Wikipedia](https://en.wikipedia.org/wiki/Nextcloud)  
-- [“Nextcloud Hub 25 Autumn is coming — Sept 27 2025” (Reddit)](https://www.reddit.com/r/NextCloud/comments/1mv9qz4/nextcloud_hub_25_autumn_is_coming_sept_27_2025)
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 - Main technical changes over time
 - Main functional changes over time
 
