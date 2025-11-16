@@ -129,7 +129,7 @@ Nextcloud was initiated in **June 2016** by **Frank Karlitschek**, together with
 **Source:**  
 [Nextcloud – Meet the Team](https://nextcloud.com/team/)  
 
-### Who are the main users### Who are the main users?
+### Who are the main users ?
 
 Nextcloud is mainly used by organizations, universities, public institutions, and individuals who need a secure, private, and customizable cloud environment. Many companies adopt Nextcloud as an open-source alternative to commercial cloud storage platforms such as Google Drive, Dropbox, or Microsoft OneDrive to maintain full control of their data and comply with privacy regulations like the GDPR (General Data Protection Regulation).  
 

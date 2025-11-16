@@ -79,10 +79,71 @@ source: [cassette-beasts](https://www.pcgamer.com/cassette-beasts-is-the-best-po
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+Godot was initially created by 2 persons, Juan Linietsky and Ariel Manzue. It was developed in Argentine, in the city of Buenos Aires, And was first made for companies in Latin America before being publicly released in 2014.
+To be more specific, it was Linietsky who decided to release the source code on github, as he was planning on moving away from Argentina.
+
+source: [Wikipédia godot](https://en.wikipedia.org/wiki/Godot_(game_engine))
+
+### Who are the main current contributors?
+
+Founders and Leadership :
+
+- Juan Linietsky (aka reduz) – Co-founder and Lead Developer
+- Ariel Manzur (aka punto-) – Co-founder
+- Rémi Verschelde (aka akien-mga) – Project Manager for Godot
+
+The Board of Directors of the Godot Foundation also includes: Bastiaan Olij, Clay John, George Marques, HP van Braam, and Julian Murgia.
+
+Main Technical Contributors :
+According to the official “Teams” page of Godot Engine, several key contributors are responsible for different areas of development.
+
+- Core: Juan Linietsky, George Marques, HP van Braam
+- Build System: Rémi Verschelde, Aaron Franke
+- Scripting & GDScript: George Marques, among others
+- Rendering: Clay John, Bastiaan Olij, Hugo Locurcio
+- Platforms: Pāvels Nadtočajevs, Rémi Verschelde
+- Documentation / Website / Community: Hugo Locurcio, Rémi Verschelde, etc
+
+sources: [Contact Godot](https://godotengine.org/contact/) [Teams Godot](https://godotengine.org/teams/) [Governance Godot](https://godotengine.org/governance/)
+
+### Who are the main users?
+
+Based on community poll conducted by Godot this year and a study about Godot Engine, we learnt that the main users of Godot are hobbyist, the rest being a diverse mix of independent game developers, freelancers, small studios, and educators.
+
+Most users are male developers focused on 2D game creation, with a smaller but growing group working on 3D projects and GUI-based applications.
+The majority are between 26 and 45 years old, mostly from Europe or North America with a minority in Asia.
+
+Most Godot users are self-taught, who mostly works alone or in a smaller scale in groups of 2–5 people using GDScript as their primary programming language. Their projects are generally non-commercial or passion-driven, with only a minority earning revenue through direct sales or donations on platforms like Itch.io and Steam.
+
+sources: [community poll](https://docs.google.com/forms/d/e/1FAIpQLScKWGJoLEeNW1qrsDfZRfk7gHultapacH5ZhQmo9XRZADW1IQ/viewanalytics)
+[study on godot](https://arxiv.org/html/2401.01909v2/#S1)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The Godot community is highly active and well-structured across multiple platforms, fostering collaboration and
+knowledge sharing among developers of all levels. The main hub of interaction is the official **Godot Engine website**,
+which provides: documentation, tutorials, and access to the source code.
+
+Developers and contributors mainly communicate through the official **Godot forums and the Godot Q&A platform**,
+where users can ask questions, share projects, and report bugs.
+
+The community also maintains a strong presence on GitHub, where development is coordinated through issue tracking, pull requests,
+and project discussions.
+
+For more dynamic communication, there are **Discord and Matrix** channels where both beginners and advanced users can exchange in real time.
+
+Additionally, the project offers mailing lists for development updates and social media groups on **Reddit, Twitter (X), and Mastodon**
+to promote events, showcase projects, and discuss upcoming features.
+
+Overall, the Godot community is considered one of the most open and welcoming in the open-source ecosystem,
+with a strong emphasis on transparency, documentation, and inclusivity.
+
+sources: [godot_engine_community](https://godotengine.org/fr/)
+         [github_godot](https://github.com/godotengine/godot)
+         [reddit_godot](https://www.reddit.com/r/godot/)
+         [discord_godot](https://discord.com/invite/godotengine)
 
 ## Evolution of the project
 
