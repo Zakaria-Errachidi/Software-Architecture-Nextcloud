@@ -307,6 +307,19 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 
 ### Main functional changes over time
 
+Initial phase defined by the Virtual DOM, component encapsulation, and a strict one-way data-flow model.
+Then, stabilization introduced the split between react and react-dom, a structured context mechanism, and tightened lifecycle semantics.
+A major shift came with Fiber, adding an asynchronous scheduler, resilient error handling, and segmented rendering.
+Functional expansion followed with Hooks, moving stateful logic into pure functions and eliminating reliance on class components.
+Later versions consolidated concurrent rendering, automatic batching, and server-side execution paths that offload computation from the client.
+
+sources: 
+[React v16.0 dev blog](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)
+[React v19 dev blog](https://react.dev/blog/2024/12/05/react-19)
+[Introduction aux Hooks](https://fr.legacy.reactjs.org/docs/hooks-intro.html)
+[A deep dive into React Fiber](https://blog.logrocket.com/deep-dive-react-fiber/)
+[Inside React 16 (Fiber)](https://www.letanure.dev/blog/2017-07-20--inside-react16-fiber)
+
 ## Development process
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
