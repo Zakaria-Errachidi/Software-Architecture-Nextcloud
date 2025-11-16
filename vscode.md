@@ -136,10 +136,10 @@ Besides the GitHub Discussions forum, the VS Code community interacts through:
 - **Improved search and advanced extension management(2023-2025)**
     cache optimization, faster indexing, sorting of obsolete or recently updated extensions: the editor becomes more efficient and easier to organize.
 
-- **Timeline and local history(2024)** 
+- **Timeline and local history(2024)**
     it adds a view that allows you to accurately track local changes and Git commits to a file, making it much easier to restore a previous version or understand a change.
 
-- **AI Agent Mode(March 2025)** 
+- **AI Agent Mode(March 2025)**
     introduction of a built-in AI assistant that can help write, research, analyze, or plan technical tasks directly in the editor.
 
 - **Incoming/Outgoing Git Change Graph(October 2025)**
@@ -163,12 +163,7 @@ Besides the GitHub Discussions forum, the VS Code community interacts through:
 - **New practical features(2025)**
     SVG preview, improved log and variable search, smarter autocompletion, optimized console display, and enhanced diagnostics.
 
-***Source***: [The evolution of Vs code ](https://code.visualstudio.com/updates/v1_106)
-
-
-
-
-
+***Source***: [The evolution of Vs code](https://code.visualstudio.com/updates/v1_106)
 
 - Main functional changes over time
 
