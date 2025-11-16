@@ -47,10 +47,6 @@ From feature tickets to flight plans, information sharing is an essential part o
 Mattermost was perfect for that because of it's high availability and scalability, mattermost being open source was also a big plus since they can inspect source code, evaluate security risks, and adapt solutions to meet the DoD’s strict compliance requirements.
 Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customers/us-department-of-defense/)
 
-- What are the main technologies used?
-- Approximate number of users (if possible)
-- Success story: one particularly successful use of the software
-
 ## Stakeholders
 
 ### Who initiated the project?
@@ -87,10 +83,6 @@ Sources :
 - [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
 
 Sources: [https://mattermost.com/open-source/](https://mattermost.com/open-source/)
-
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
 
 ## Evolution of the project
 
