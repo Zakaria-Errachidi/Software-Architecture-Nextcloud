@@ -74,7 +74,7 @@ React is maintained and developed as an **open-source project** led by **Meta (F
 The main contributors are:
 
 **Meta**: which still maintains and leads the project, managing releases and the overall roadmap.  
-**Open-source contributors **: including engineers from major companies like **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
+**Open-source contributors**: including engineers from major companies like **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
 **The React Core Team**: composed of Meta engineers and community maintainers responsible for the architecture, releases, and official documentation of React.
 
 These contributors work together via GitHub through an open development model, where all issues, and proposals are public.  
