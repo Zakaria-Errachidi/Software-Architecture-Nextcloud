@@ -39,6 +39,7 @@ its commercial use.
 - Sources : [Mattermost's official website](https://mattermost.com/customers/)
 
 ### Success story: one particularly successful use of the software
+
 **USAF improves mission information availability by 4x with mattermost**
 
 From feature tickets to flight plans, information sharing is an essential part of daily operations across the U.S. Department of Defense. But with a highly distributed team and heavy compliance and security demands, sharing communication and documents can become a significant challenge. After using the free Community version of Mattermost for a year and receiving positive feedback from users, Platform One upgraded to Mattermost Enterprise to help support a large-scale modernization of communication and collaboration across the Department.
@@ -81,8 +82,9 @@ Mattermost has a [Support ticket website](https://support.mattermost.com/hc/en-u
 To accompany developers, Mattermost have a [Github organization](https://github.com/mattermost) regrouping all Mattermost-related projects. They also have made available a tag on [StackOverflow](https://stackoverflow.com/questions/tagged/mattermost) and on [Qiita](https://qiita.com/tags/mattermost), a japanese equivalent of the latter.
 
 Sources :
--  [Mattermost's support page](https://mattermost.com/support/)
--  [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
+
+- [Mattermost's support page](https://mattermost.com/support/)
+- [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
 
 Sources: [https://mattermost.com/open-source/](https://mattermost.com/open-source/)
 
@@ -105,7 +107,7 @@ Sources: [https://mattermost.com/open-source/](https://mattermost.com/open-sourc
 [1]: [https://mattermost.com/open-source](https://mattermost.com/open-source)
 [2]: [https://en.wikipedia.org/wiki/Mattermost](https://en.wikipedia.org/wiki/Mattermost)
 [3]: [https://mattermost.com/blog/mattermost-raises-20m-to-help-make-the-world-safer-and-more-productive](https://mattermost.com/blog/mattermost-raises-20m-to-help-make-the-world-safer-and-more-productive)
-[4]: [https://mattermost.com/blog/yc-leads-50m-series-b-in-mattermost-as-open-source-slack-alternative](https://mattermost.com/blog/yc-leads-50m-series-b-in-mattermost-as-open-source-slack-alternative) 
+[4]: [https://mattermost.com/blog/yc-leads-50m-series-b-in-mattermost-as-open-source-slack-alternative](https://mattermost.com/blog/yc-leads-50m-series-b-in-mattermost-as-open-source-slack-alternative)
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
@@ -153,7 +155,6 @@ Mattermost had a lot of changes on its technical side, since its first public re
 | 2025-03-14    | [Server v10.6.0](https://github.com/mattermost/mattermost/tree/v10.6.0)           | Minimum supported version of PostreSQL is now v13+. End of support for PostgreSQL v11 and v12.  |
 | 2025-10-16    | [Server v11.0.1](https://github.com/mattermost/mattermost/tree/v11.0.1)           | Minimum supported version of PostreSQL is now v14+. End of support for PostgreSQL v13.  |
 | 2025-11-14    | [Server v11.1.0](https://github.com/mattermost/mattermost/tree/v11.1.0)           | Mattermost Web application now using React 18 instead of React 17.    |
-
 
 ### Main functional changes over time
 
