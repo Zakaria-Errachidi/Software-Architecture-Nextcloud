@@ -126,7 +126,22 @@ Besides the GitHub Discussions forum, the VS Code community interacts through:
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
+The evolution of Visual Studio Code’s source code, as tracked by platforms such as OpenHub, highlights the project’s robust growth and active development since its inception in 2015. OpenHub provides detailed insights into metrics such as lines of code, contributor counts, commit frequency, and code changes over time, reflecting the project’s dynamic progression.
 
+- **Key points include:**
+
+- The codebase is primarily developed in **TypeScript**, which has steadily expanded and been refined.  
+- OpenHub statistics reveal a large and continuously growing **community of contributors** collaborating worldwide.  
+- Frequent commits illustrate ongoing improvements spanning **bug fixes, performance enhancements, and new feature additions**.  
+- Major technical milestones captured include:
+  - Enhanced **Git integration**  
+  - Support for multiple platforms  
+  - An **extensible API** for third-party extensions  
+  - Integration of **AI-assisted coding tools**  
+- The continuous increase in **code complexity and functionality** demonstrates the adaptability and maturity of the project in addressing modern software development needs.
+
+- **Summary:**  
+OpenHub’s data confirms Visual Studio Code as a **leading open-source editor**, supported by a vibrant ecosystem and **constant innovation** through active community contributions.
 
 ### Main technical changes over time
 
@@ -167,23 +182,6 @@ Besides the GitHub Discussions forum, the VS Code community interacts through:
     SVG preview, improved log and variable search, smarter autocompletion, optimized console display, and enhanced diagnostics.
 
 ***Source***: [The evolution of Vs code](https://code.visualstudio.com/updates/v1_106)
-
-The evolution of Visual Studio Code’s source code, as tracked by platforms such as OpenHub, highlights the project’s robust growth and active development since its inception in 2015. OpenHub provides detailed insights into metrics such as lines of code, contributor counts, commit frequency, and code changes over time, reflecting the project’s dynamic progression.
-
-- **Key points include:**
-
-- The codebase is primarily developed in **TypeScript**, which has steadily expanded and been refined.  
-- OpenHub statistics reveal a large and continuously growing **community of contributors** collaborating worldwide.  
-- Frequent commits illustrate ongoing improvements spanning **bug fixes, performance enhancements, and new feature additions**.  
-- Major technical milestones captured include:
-  - Enhanced **Git integration**  
-  - Support for multiple platforms  
-  - An **extensible API** for third-party extensions  
-  - Integration of **AI-assisted coding tools**  
-- The continuous increase in **code complexity and functionality** demonstrates the adaptability and maturity of the project in addressing modern software development needs.
-
-- **Summary:**  
-OpenHub’s data confirms Visual Studio Code as a **leading open-source editor**, supported by a vibrant ecosystem and **constant innovation** through active community contributions.
 
 - Main functional changes over time
 
