@@ -123,6 +123,47 @@ Sources : [https://en.scratch-wiki.info/wiki/Scratch_Timeline](Timeline from the
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
+The source code of Scratch has gone through major rewrites, each corresponding to a new generation of the software:
+
+#### Scratch 1.x (2003–2013)
+
+- Developed in **Squeak (Smalltalk)**
+- Distributed as a **desktop-only offline editor**
+- Limited online interaction (project sharing only)
+
+Sources : [https://en.scratch-wiki.info/wiki/Scratch_1.0](Scratch Wiki)
+
+#### Scratch 2.0 (2013–2019)
+
+- Fully rewritten in **Adobe Flash / ActionScript 3**
+- Introduction of the **web-based editor**
+- New features such as:
+  - **Cloud variables**
+  - **New block editor**
+- Partially open-source, with Flash preventing full publication
+
+Sources : [https://en.scratch-wiki.info/wiki/Scratch_2.0](Scratch Wiki)
+
+#### Scratch 3.0 (2019–present)
+
+- Completely rewritten using modern web technologies:
+  - **JavaScript**
+  - **React**
+  - **Blockly** (custom fork: *scratch-blocks*)
+  - **WebGL** via *scratch-render*
+- Organized into a modular open-source architecture:
+  - **scratch-vm** (Virtual Machine)
+  - **scratch-gui** (Interface)
+  - **scratch-blocks** (Block editor)
+  - **scratch-render**, **scratch-audio**, **scratch-l10n**, etc.
+- Entirely open-source under BSD-3 license
+- Active GitHub development using:
+  - Continuous Integration
+  - Automated testing
+  - Frequent fixes and internationalization updates
+
+Sources : [https://github.com/scratchfoundation](Scratch Repositories)
+
 ### Main technical changes over time
 
 ### Main functional changes over time
