@@ -85,6 +85,18 @@ Sources :
 
 - Project timeline (with key dates)
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
+In a Nutshell, Mattermost has had 17,024 commits made by 923 contributors
+representing 781,693 lines of code
+It took an estimated 218 years of effort (COCOMO model) starting with its first commit in December, 2015
+In the lasts 12 month (November 15 2024 — November 15 2025) there was 615 Commits (65 or 11% more than previous 12 months) for 77 Contributors
+(minus 4 or 4% from previous 12 months).
+The month that have seen the most commits is November 2022 with 390 commits with coming right after, February of 2018 with 321 commits.
+The month with the most added lines of codes is and by a lot march 2021 with 68, 842 lines the following month is at "only" 29,574 lines and is July of 2022.
+October 2022 was the month with the most contributors, it been 62, after that are two month with both 58 contributors which are October 2019 and October 2021.
+
+https://openhub.net/p/Mattermost
+
 - Main technical changes over time
 - Main functional changes over time
 
