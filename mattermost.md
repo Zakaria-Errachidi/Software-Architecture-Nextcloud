@@ -39,19 +39,16 @@ its commercial use.
 - Sources : [Mattermost's official website](https://mattermost.com/customers/)
 
 ### Success story: one particularly successful use of the software
-
 **USAF improves mission information availability by 4x with mattermost**
 
 From feature tickets to flight plans, information sharing is an essential part of daily operations across the U.S. Department of Defense. But with a highly distributed team and heavy compliance and security demands, sharing communication and documents can become a significant challenge. After using the free Community version of Mattermost for a year and receiving positive feedback from users, Platform One upgraded to Mattermost Enterprise to help support a large-scale modernization of communication and collaboration across the Department.
 
 Mattermost was perfect for that because of it's high availability and scalability, mattermost being open source was also a big plus since they can inspect source code, evaluate security risks, and adapt solutions to meet the DoD’s strict compliance requirements.
-
 Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customers/us-department-of-defense/)
 
 - What are the main technologies used?
 - Approximate number of users (if possible)
 - Success story: one particularly successful use of the software
-
 
 ## Stakeholders
 
@@ -84,8 +81,8 @@ Mattermost has a [Support ticket website](https://support.mattermost.com/hc/en-u
 To accompany developers, Mattermost have a [Github organization](https://github.com/mattermost) regrouping all Mattermost-related projects. They also have made available a tag on [StackOverflow](https://stackoverflow.com/questions/tagged/mattermost) and on [Qiita](https://qiita.com/tags/mattermost), a japanese equivalent of the latter.
 
 Sources :
-- [Mattermost's support page](https://mattermost.com/support/)
-- [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
+-  [Mattermost's support page](https://mattermost.com/support/)
+-  [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
 
 Sources: [https://mattermost.com/open-source/](https://mattermost.com/open-source/)
 
@@ -151,7 +148,7 @@ Mattermost had a lot of changes on its technical side, since its first public re
 | 2024-01-16    | [Server v9.4.0](https://github.com/mattermost/mattermost/tree/v9.4.0)             | Edge minimum supported version is now 118+.   |
 | 2024-05-16    | [Server v9.8.0](https://github.com/mattermost/mattermost/tree/v9.8.0)             | Edge and Chromium minimum supported versions are now 122+.   |
 | 2024-06-14    | [Server v9.9.0](https://github.com/mattermost/mattermost/tree/v9.9.0)             | macOS minimum supported versions is now 12+ and Safari's is now 17+.   |
-| 2024-08-16    | [Server v9.11.0](https://github.com/mattermost/mattermost/tree/v9.11.0)           | Ubuntu Noble support added.   |
+| 2024-08-16    | [Server v9.11.0](https://github.com/mattermost/mattermost/tree/v9.11.0)           | Ubuntu Noble support added.  |
 | 2024-09-16    | [Server v10.0.0](https://github.com/mattermost/mattermost/tree/v10.0.0)           | MySQL servers no longer supported    |
 | 2025-03-14    | [Server v10.6.0](https://github.com/mattermost/mattermost/tree/v10.6.0)           | Minimum supported version of PostreSQL is now v13+. End of support for PostgreSQL v11 and v12.  |
 | 2025-10-16    | [Server v11.0.1](https://github.com/mattermost/mattermost/tree/v11.0.1)           | Minimum supported version of PostreSQL is now v14+. End of support for PostgreSQL v13.  |
