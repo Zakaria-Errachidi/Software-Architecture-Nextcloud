@@ -35,61 +35,38 @@ Sources: https://mattermost.com/open-source/
 
 Mattermost introduced several functional changes between versions 11.0 and 11.1, including UI improvements, administration features, integration enhancements, removals and bug fixes.
 
-
-
 \#### User interface
 
--Added pop-out thread windows in the Desktop App
-
--Desktop app version now shown and copyable
-
--Updated pre-packaged plugins (GitHub, GitLab, Jira, Boards, Calls, MS Teams)
-
--Removed MS Teams Sync plugin
-
--French language support downgraded (Beta → Alpha)
-
-
+* Added pop-out thread windows in the Desktop App
+* Desktop app version now shown and copyable
+* Updated pre-packaged plugins (GitHub, GitLab, Jira, Boards, Calls, MS Teams)
+* Removed MS Teams Sync plugin
+* French language support downgraded (Beta → Alpha)
 
 \#### Administration
 
--Admins can now edit user attributes in the System Console
-
--Added advanced attribute-based access control options
-
--Updated SAML signature to SHA256; added FIPS-compliant images
-
-
+* Admins can now edit user attributes in the System Console
+* Added advanced attribute-based access control options
+* Updated SAML signature to SHA256; added FIPS-compliant images
 
 \#### Intégrations and dialogs
 
--Added Date and DateTime dialog types
-
--Improved interactive dialogs (dynamic refresh, multi-select, forms)
-
--New plugin hook: EmailNotificationWillBeSent
-
-
+* Added Date and DateTime dialog types
+* Improved interactive dialogs (dynamic refresh, multi-select, forms)
+* New plugin hook: EmailNotificationWillBeSent
 
 \#### Functional deprecations and removals
 
--Playbooks v1, Bleve Search, and MySQL support removed
-
--GitLab SSO removed from Team Edition
-
--Deprecated mmctl commands removed
-
--Archived channels always visible; related setting removed
-
-
+* Playbooks v1, Bleve Search, and MySQL support removed
+* GitLab SSO removed from Team Edition
+* Deprecated mmctl commands removed
+* Archived channels always visible; related setting removed
 
 \#### Bug fixes
 
--Fixed messaging permissions between users without shared teams
-
--Fixed unnecessary email verification for SAML/LDAP users
-
--Fixed thread view crashes and Elasticsearch issues for new users
+* Fixed messaging permissions between users without shared teams
+* Fixed unnecessary email verification for SAML/LDAP users
+* Fixed thread view crashes and Elasticsearch issues for new users
 
 
 
