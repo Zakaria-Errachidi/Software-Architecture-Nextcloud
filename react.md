@@ -73,12 +73,12 @@ React is maintained and developed as an **open-source project** led by **Meta (F
 
 The main contributors are:
 
-**Meta (Facebook)**: which still maintains and leads the project, managing releases and the overall roadmap.  
-**Open-source contributors from around the world**: including engineers from major companies such as **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
+**Meta**: which still maintains and leads the project, managing releases and the overall roadmap.  
+**Open-source contributors **: including engineers from major companies like **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
 **The React Core Team**: composed of Meta engineers and community maintainers responsible for the architecture, releases, and official documentation of React.
 
-These contributors work together via GitHub through an **open development model**, where all discussions, issues, and proposals are public.  
-React uses an **RFC (Request for Comments)** system for proposing and reviewing new features transparently.
+These contributors work together via GitHub through an open development model, where all issues, and proposals are public.  
+React uses an Request for Comments system for proposing and reviewing new features transparently for its development.
 
 **Sources:**  
 [React How to Contribute (Official Docs)](https://legacy.reactjs.org/docs/how-to-contribute.html) |  
@@ -87,11 +87,11 @@ React uses an **RFC (Request for Comments)** system for proposing and reviewing 
 
 ### Who are the main users?
 
-The **main users** of the React framework are a wide range of companies and developers who build dynamic, efficient, and scalable web applications. React is primarily used by:
+The main users of the React framework are a wide range of companies and developers who build dynamic, efficient, and scalable web applications. React is primarily used by:
 
 #### Major Tech Companies
 
-- **Meta (Facebook)** : Creator and primary maintainer of React, used extensively across Facebook, Instagram, and WhatsApp web interfaces.
+- **Meta** : Creator and primary maintainer of React, used extensively across Facebook, Instagram, and WhatsApp web interfaces.
 
 - **Netflix**, **Airbnb**, **Uber**, **Dropbox**, and **Atlassian** : Use React for its performance, reusable components, and flexibility in building large-scale web applications.
 
@@ -130,7 +130,7 @@ The React community is mainly organized around its official website. It offers d
 
 ## Evolution of the project
 
-### Project timeline (with key dates)
+### Project timeline 
 
 **2011 – Creation at Facebook**
 
@@ -180,21 +180,19 @@ In **React 19 (previewed in 2024)**, new tools like the React Compiler were intr
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
-According to [OpenHub’s React project page](https://openhub.net/p/facebook-react), **React** is a highly active open-source project that has shown continuous evolution since its initial release by **Facebook (now Meta)** in **2013**.  
-Over time, its source code has undergone extensive **refactoring**, **optimization**, and **feature expansion** to adapt to modern web development practices.
+React is an active open-source project that has shown continuous evolution since its initial release by Meta in 2013.  
+Over time, its source code has undergone extensive refactoring, optimization, and feature expansion to adapt to modern web development.
 
-React’s repository is hosted on **GitHub**, under the [facebook/react](https://github.com/facebook/react) organization, and demonstrates strong community involvement and frequent updates.
+React’s repository is hosted on **GitHub**, under the [facebook/react](https://github.com/facebook/react) organization, and shows strong community involvement and frequent updates.
 
 #### Activity and Contributions
 
 React’s source code shows an impressive level of ongoing activity:
 
-  **Thousands of commits** since the first release.  
-  **More than 2,000 individual contributors** worldwide, including developers from **Meta**, **Microsoft**, **Vercel**, and **Shopify**.  
+  Thousands of commit since the first release.  
+  More than 2,000 individual contributors worldwide, including developers from Meta, Microsoft, Vercel, and Shopify.  
   Regular merges, bug fixes, and performance improvements are tracked through its GitHub issues and pull requests.  
-  **Continuous Integration (CI)** and **automated testing** ensure stable updates.
-
-This high level of contribution demonstrates the maturity and sustainability of React’s ecosystem.
+  Continuous Integration.
 
 #### Evolution of Major Versions
 
