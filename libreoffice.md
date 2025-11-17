@@ -165,6 +165,27 @@ Sources:
 
 ### Main technical changes over time
 
+Over the years, LibreOffice has undergone significant technical evolution, beginning with its fork from OpenOffice.org in 2010, which set the stage for a massive cleanup of the inherited StarOffice codebase. Much of the early development effort focused on removing obsolete components, modernizing the architecture, and rewriting large parts of the code in more up-to-date C++, which improved maintainability and opened the door to faster innovation.
+
+As the project matured, the rendering pipeline saw several transformations. The initial attempt to adopt OpenGL was gradually abandoned due to instability on multiple platforms, eventually leading to the adoption of the Skia graphics engine, which brought more reliable rendering and better performance, especially on Windows.
+
+Compatibility with Microsoft Office formats evolved steadily as well, with continuous improvements to the OOXML import/export filters, better support for DOCX, XLSX, and PPTX features, more accurate layout reproduction, and an expanded implementation of Excel functions and VBA interoperability.
+
+The user interface also modernized, most notably with the introduction of the Notebookbar, offering a ribbon-like experience alongside the traditional toolbar model, and new icon themes that harmonized the look across operating systems. The Calc engine benefited from internal optimizations, including a more capable formula interpreter and increased use of parallelism for large spreadsheets.
+
+As part of the project’s expansion, LibreOffice also ventured into the online editing space, leading to the creation of LibreOffice Online, which later evolved mainly through Collabora Online while LibreOffice continued focusing on the desktop suite. Improvements to the build system, the testing framework, and support for modern standards like ODF 1.3 and enhanced PDF export also marked the project’s ongoing modernization.
+
+These technical changes illustrate a long-term effort to streamline the legacy core, adopt more robust rendering and performance technologies, strengthen interoperability, and ensure LibreOffice remains a powerful, open, and modern office suite.
+
+Sources:
+
+- [A brief history of LibreOffice](https://opensource.com/article/23/2/libreoffice-history)
+- [LibreOffice Git Lands Its Skia Drawing Code](https://www.phoronix.com/news/LibreOffice-Skia-Landed)
+- [LibreOffice 4.1 Release Notes – The Document Foundation](https://wiki.documentfoundation.org/ReleaseNotes/4.1)
+- [Development - NotebookBar - Wiki LibreOffice](https://wiki.documentfoundation.org/Development/NotebookBar)
+- [ODF – The Document Foundation Wiki](https://wiki.documentfoundation.org/ODF)
+- [Security & Quality Backgrounder 2023 - The Document Fundation](https://blog.documentfoundation.org/wp-content/uploads/2023/12/tdf-libreofficesecurity.pdf)
+
 ### Main functional changes over time
 
 ## Development process
