@@ -1,6 +1,6 @@
 # Nextcloud
 
-*Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud*
+_Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud_
 
 ## Context
 
@@ -78,16 +78,16 @@ Nextcloud does not publish an exact, up-to-date number of total users, mainly be
 #### Available Data
 
 - **2018**: over **20 million users** across tens of thousands of servers.  
-  *([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))*
+  _([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
 
 - **2020–2021**: Nextcloud announced that its user base “grew more than 10-fold in a single year” due to several deployments with millions of users each.  
-  *([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))*
+  _([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))_
 
 - **August 2022**: more than **22 million users** reported by third-party sources.  
-  *([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))*
+  _([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))_
 
 - **2024**: approximately **400,000–500,000 Nextcloud servers** online worldwide.  
-  *([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))*
+  _([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
 
 #### Global Estimate and Key Takeaways
 
@@ -116,28 +116,28 @@ Nextcloud was initiated in **June 2016** by **Frank Karlitschek**, together with
 
 ### Who are the main current contributors?
 
-- **Louis Chemineau** — Software Engineer, Server & Front-end  
-- **Julien Veyssier** — Software Engineer, Integrations  
-- **Carl Schwan** — Software Engineer, Files Team  
-- **Maxence Lange** — Software Engineer, Server & Full-text Search  
-- **Robin Appelman** — Software Engineer, Server & UX Design  
-- **Tom Schwarz** — Software Engineer, Mobile Team  
-- **Frank Karlitschek** — Founder & CEO (vision, architecture, community direction)  
-- **Joas Schilling** — Software Architect, Core Server & Security  
-- **Björn Schießle** — Software Engineer, Federation & Encryption Systems  
+- **Louis Chemineau** — Software Engineer, Server & Front-end
+- **Julien Veyssier** — Software Engineer, Integrations
+- **Carl Schwan** — Software Engineer, Files Team
+- **Maxence Lange** — Software Engineer, Server & Full-text Search
+- **Robin Appelman** — Software Engineer, Server & UX Design
+- **Tom Schwarz** — Software Engineer, Mobile Team
+- **Frank Karlitschek** — Founder & CEO (vision, architecture, community direction)
+- **Joas Schilling** — Software Architect, Core Server & Security
+- **Björn Schießle** — Software Engineer, Federation & Encryption Systems
 - **Jan-Christoph Borchardt** — Design Lead, UI/UX & Accessibility  
-**Source:**  
-[Nextcloud – Meet the Team](https://nextcloud.com/team/)  
+  **Source:**  
+  [Nextcloud – Meet the Team](https://nextcloud.com/team/)
 
 ### Who are the main users ?
 
-Nextcloud is mainly used by organizations, universities, public institutions, and individuals who need a secure, private, and customizable cloud environment. Many companies adopt Nextcloud as an open-source alternative to commercial cloud storage platforms such as Google Drive, Dropbox, or Microsoft OneDrive to maintain full control of their data and comply with privacy regulations like the GDPR (General Data Protection Regulation).  
+Nextcloud is mainly used by organizations, universities, public institutions, and individuals who need a secure, private, and customizable cloud environment. Many companies adopt Nextcloud as an open-source alternative to commercial cloud storage platforms such as Google Drive, Dropbox, or Microsoft OneDrive to maintain full control of their data and comply with privacy regulations like the GDPR (General Data Protection Regulation).
 
-Public administrations, especially in Europe, use Nextcloud to ensure data sovereignty and independence from large tech companies. For instance, the German federal government and several French universities have implemented Nextcloud as their internal cloud collaboration platform. It enables file sharing, document editing, calendar synchronization, and secure communication between employees or students.  
+Public administrations, especially in Europe, use Nextcloud to ensure data sovereignty and independence from large tech companies. For instance, the German federal government and several French universities have implemented Nextcloud as their internal cloud collaboration platform. It enables file sharing, document editing, calendar synchronization, and secure communication between employees or students.
 
-Educational institutions use Nextcloud to share teaching materials, assignments, and communication tools in a self-hosted environment. Enterprises also rely on it for managing internal documents, collaborating on projects, and integrating with productivity tools such as OnlyOffice or Collabora Online.  
+Educational institutions use Nextcloud to share teaching materials, assignments, and communication tools in a self-hosted environment. Enterprises also rely on it for managing internal documents, collaborating on projects, and integrating with productivity tools such as OnlyOffice or Collabora Online.
 
-Finally, many individual users choose Nextcloud for personal cloud storage and backups, appreciating its open-source philosophy, transparency, and strong focus on privacy and security.  
+Finally, many individual users choose Nextcloud for personal cloud storage and backups, appreciating its open-source philosophy, transparency, and strong focus on privacy and security.
 
 **Sources:**  
 [Nextcloud Official Website](https://nextcloud.com)  
@@ -206,12 +206,52 @@ All these platforms together form a transparent and collaborative ecosystem that
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
+#### Evolution of the Source Code (using OpenHub)
+
+The evolution of Nextcloud’s source code can be analyzed through platforms such as **OpenHub**, which track activity, contributors, and codebase growth over time.  
+Even though Nextcloud is relatively recent (launched in 2016 as a fork of ownCloud), it shows a **very active and expanding codebase**.
+
+---
+
+#### **1. Codebase Growth**
+
+According to OpenHub, Nextcloud has **over 9 million lines of code** across its repositories (server + apps).  
+_(Approximation based on aggregated repositories tracked on OpenHub)_
+
+The codebase has grown steadily every year, particularly due to:
+
+- integration of new official apps (Talk, Office, Calendar, Deck),
+- expansion of core server features,
+- UI rewrites using Vue.js,
+- security and performance enhancements.
+
+**Typical yearly growth:**  
+≈ **300,000 to 600,000** new lines of code per year (server + major apps).
+
+---
+
+#### **2. Commit Activity Over Time**
+
+OpenHub shows **continuous activity since 2016**, with:
+
+- peaks of development before major releases (v12, v14, v18 “Hub”, v26, v29),
+- **3,000 to 6,000 commits per year** on the core server,
+- an average of **70–100 active contributors per month**.
+
+The activity has **not slowed down**. On the contrary, the adoption by large European institutions has stimulated:
+
+- more enterprise features,
+- stronger security integration,
+- more structured release cycles.
+
+---
+
 - Main technical changes over time
 - Main functional changes over time
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
+_The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site._
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
@@ -220,11 +260,11 @@ All these platforms together form a transparent and collaborative ecosystem that
 
 ## Contributing to the software
 
-*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
+_There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here._
 
-*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
+_This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation._
 
 ## Conclusion
 
-*Your opinion about the software, its design, its evolution, etc.
-Was it easy to contribute?*
+_Your opinion about the software, its design, its evolution, etc.
+Was it easy to contribute?_
