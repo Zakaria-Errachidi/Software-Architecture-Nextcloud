@@ -182,7 +182,16 @@ sources: [openhub_godot](https://openhub.net/p/godotengine)
          [godot_v4](https://godotengine.org/article/godot-4-0-sets-sail)
 
 ### Main technical changes over time
+
 ### Main functional changes over time
+Over time, Godot Engine has introduced major functional improvements that expanded what developers can build.
+Godot 3 added a modern PBR 3D renderer, C# scripting support, better animation tools, and a clearer scene system, greatly improving both 2D and 3D workflows.
+
+Godot 4 then brought a complete overhaul of key tools, including a redesigned TileMap editor, real-time global illumination (SDFGI), more advanced particles and shaders, a new navigation system with dynamic navmesh baking, and built-in OpenXR support for VR.
+These changes made the engine more powerful, modern, and easier to use for complex projects.
+
+sources:    [Godot 3.0](https://godotengine.org/article/godot-3-0-released/)
+            [Godot 4.0](https://godotengine.org/article/godot-4-0-sets-sail/)
 
 ## Development process
 
