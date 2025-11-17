@@ -339,11 +339,11 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - **Team management (“Teams”)**: improved Circles + team overview dashboard, making it easier to manage shared resources (Deck boards, Talk rooms, etc.).
 - **Forms ↔ Tables integration**: data submitted via Nextcloud Forms can be automatically synced into Tables / spreadsheets.
 - In Hub 25 (Autumn):
-    - UI redesign: lighter look, new icons, themes, more tactile feel.
-    - New document / sheet / presentation templates out of the box, plus user-managed custom templates.
-    - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI).
-    - Talk improvements: message threading, live transcription, better status indicators, automation, device management.
-    - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
+        - UI redesign: lighter look, new icons, themes, more tactile feel.
+        - New document / sheet / presentation templates out of the box, plus user-managed custom templates.
+        - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI).
+        - Talk improvements: message threading, live transcription, better status indicators, automation, device management.
+        - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
 
 #### AI & Assistant Features
 
@@ -371,6 +371,7 @@ Over time, Nextcloud’s functional evolution has been marked by:
 9. Modernizing UI and improving user experience across the board.
 
 **Sources:**
+
 - [Nextcloud Blog](https://nextcloud.com/blog/welcome-to-nextcloud/)
 - [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-9-has-arrived/)
 - [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-talk-12-is-here/)
