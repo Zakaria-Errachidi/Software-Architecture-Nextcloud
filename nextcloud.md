@@ -320,10 +320,10 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 #### Collaboration & Communication Enhancements
 
 - In **Nextcloud Talk**:
-  - “Raise Hand” feature in video calls.
-  - Message status indicators (sent, seen).
-  - Bridge support to external chat/video platforms (Slack, MS Teams, IRC, Matrix, etc.).
-  - Improved call UI: collapsible video bar, screen sharing, better device selection, lower CPU usage.
+        - “Raise Hand” feature in video calls.
+        - Message status indicators (sent, seen).
+        - Bridge support to external chat/video platforms (Slack, MS Teams, IRC, Matrix, etc.).
+        - Improved call UI: collapsible video bar, screen sharing, better device selection, lower CPU usage.
 
 #### Team & Approval Workflows (Hub 21+)
 
