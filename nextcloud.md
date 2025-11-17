@@ -206,8 +206,6 @@ All these platforms together form a transparent and collaborative ecosystem that
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
-#### Evolution of the Source Code (using OpenHub)
-
 The evolution of Nextcloud’s source code can be analyzed through platforms such as **OpenHub**, which track activity, contributors, and codebase growth over time.  
 Even though Nextcloud is relatively recent (launched in 2016 as a fork of ownCloud), it shows a **very active and expanding codebase**.
 
