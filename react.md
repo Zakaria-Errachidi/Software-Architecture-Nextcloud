@@ -221,7 +221,6 @@ React’s source code has evolved significantly through its main versions, each 
 ### Main technical changes over time
 
 React has evolved significantly since its release in **2013**, introducing new rendering models, APIs, and performance architectures.  
-This document provides a detailed, chronological overview.
 
 #### Initial Release (v0.3–0.9)
 
@@ -239,13 +238,13 @@ This document provides a detailed, chronological overview.
 - Stability improvements.
 - Better support for large apps.
 
-**October 2015 – React 0.14**
+**2015 – React 0.14**
 
 - Introduced `react-dom` package.
 - Strengthened component model.
 - Legacy context API introduced.
 
-#### April 2016 – React 15.0
+#### 2016 – React 15.0
 
 **Key Points:**  
 
