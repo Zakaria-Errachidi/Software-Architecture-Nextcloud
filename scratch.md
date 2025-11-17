@@ -192,6 +192,7 @@ Over the years, Scratch has undergone several major technical evolutions that ha
 
 Across these changes, Scratch has remained faithful to its core mission: making programming accessible, playful, and creative for young learners worldwide.
 
+Sources : [Scratch update history](https://en.scratch-wiki.info/wiki/Scratch_Update_History)
 ### Main functional changes over time
 
 ## Development process
