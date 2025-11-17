@@ -194,7 +194,26 @@ Across these changes, Scratch has remained faithful to its core mission: making 
 
 Sources : [Scratch update history](https://en.scratch-wiki.info/wiki/Scratch_Update_History)
 
-### Main functional changes over time
+### Main functional changes over time (Scratch)
+
+#### Scratch 1.x (2007–2012)
+- Première version locale basée sur Flash.  
+- Introduction des blocs visuels, sprites, costumes et sons.
+
+#### Scratch 2.0 (2013–2018)
+- Éditeur en ligne modernisé.  
+- Ajout des listes, clonage, et premières extensions.  
+- Plateforme de partage améliorée.
+
+#### Scratch 3.0 (2019–présent)
+- Passage à HTML5, compatible tablettes.  
+- Interface plus accessible et nombreuses nouvelles extensions.  
+- Bibliothèques graphiques et audio enrichies.
+
+Sources :
+- [Wikipedia](https://en.wikipedia.org/wiki/Scratch_)
+- [SparkFun Education](https://blog.sparkfuneducation.com/the-changing-faces-of-scratch)
+- [Education North Tyneside](https://education.northtyneside.gov.uk/scratch-how-a-colourful-cat-changed-coding-forever)
 
 ## Development process
 
