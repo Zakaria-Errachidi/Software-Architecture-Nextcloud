@@ -165,6 +165,7 @@ Sources : [https://en.scratch-wiki.info/wiki/Scratch_2.0](Scratch Wiki)
 Sources : [https://github.com/scratchfoundation](Scratch Repositories)
 
 ### Main technical changes over time
+
 Over the years, Scratch has undergone several major technical evolutions that have shaped how learners create and share projects:
 
 1. **Transition from Scratch 1.x to Scratch 2.0 (2013)**  
@@ -190,6 +191,7 @@ Over the years, Scratch has undergone several major technical evolutions that ha
    - Continued development of ScratchJr and offline editors to broaden access across devices.
 
 Across these changes, Scratch has remained faithful to its core mission: making programming accessible, playful, and creative for young learners worldwide.
+
 ### Main functional changes over time
 
 ## Development process
