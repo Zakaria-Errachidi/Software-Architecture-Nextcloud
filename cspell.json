@@ -63,6 +63,12 @@
         "Odoo",
         "odoo",
         "Coiffe",
+        "refactorings",
+        "recordsets",
+        "Pythonic",
+        "Helpdesk",
+        "bistasolutions",
+        "erpgap",
         "Kodershop",
         "Axians",
         "Werkzeug",
@@ -187,6 +193,7 @@
         "Sickhead",
         "Stardew",
         "Barone",
+        "Rebranding",
         "José",
         "Farias",
         "Reiss",
@@ -216,6 +223,7 @@
         "Transifex",
         "Bundescloud",
         "CNIL",
+        "MGCB",
         "Godot"
     ],
     "flagWords": []
