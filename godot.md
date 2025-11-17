@@ -148,12 +148,21 @@ sources: [godot_engine_community](https://godotengine.org/fr/)
 ## Evolution of the project
 
 ### Project timeline (with key dates)
+
+The Godot engine was first code-named “Larvotor” in 2001 during its first phase of development. Over the course of the following ten years, it changed names a few times: first “Legacy”, then “NG3D”, “Larvita”, and finally Godot.
+In 2014, Linietsky decided to leave Argentina, releasing the source code for Godot at the same time on a public GitHub.
+
+Godot joined the Software Freedom Conservancy on 4 November 2015. Its first version launched on 15 December 2014, and its second version was released in February 2016. The 3.0 update was launched in 2018, implementing C#.
+
+The 4.0 alpha was released early 2022 and was polished over the year before being fully launched with Vulkan support in 2023.
+source: [Wikipédia](https://en.wikipedia.org/wiki/Godot_(game_engine))
+
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
 According to OpenHub, Godot Engine has logged 78 836 commits (2 036 462 lines of code) by 3 637 contributors.
 It seems to be a well established, mature codebase, maintained by a very large development team, and with stable Y-O-Y commits.
 
-On the official GitHub repository, if we look only at the godot part since it got launched in 2014, there are 67 254 commits, 103k stars, and 23.6k forks, based on those commits we can see that the activity bloomed during the Covid era and that now this is stable with around 2k commits every three months.  
+On the official GitHub repository, if we look only at the godot part since it got launched in 2014, there are 67 254 commits, 103k stars, and 23.6k forks, based on those commits we can see that the activity bloomed during the Covid era and that now this is stable with around 2k commits every three months.
 
 If we look at the latest big evolution (Godot 4) we can see that they wanted to modernize the entire engine, to improves performance, rendering quality, and the development workflow to support larger, more complex, and more professional games while staying fully open-source and easy to use.
 
@@ -167,7 +176,7 @@ To graduate his evolution, Godot Engine chose to get a major.minor.patch version
 
 - Patch versions: Bug fixes, security updates, platform support. Fully backwards compatible.
 
-Each major.minor pair forms a stable branch, which then receives patch releases.  
+Each major.minor pair forms a stable branch, which then receives patch releases.
 A stable branch is supported at least until the next stable branch is released and receives its first patch.
 The previous major version becomes a long-term supported branch once a new major is released.
 Within a minor series, only the latest patch receives support.
@@ -184,6 +193,7 @@ sources: [openhub_godot](https://openhub.net/p/godotengine)
 ### Main technical changes over time
 
 ### Main functional changes over time
+
 Over time, Godot Engine has introduced major functional improvements that expanded what developers can build.
 Godot 3 added a modern PBR 3D renderer, C# scripting support, better animation tools, and a clearer scene system, greatly improving both 2D and 3D workflows.
 
