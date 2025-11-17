@@ -113,7 +113,7 @@
         "Blockly",
         "gdscript",
         "appbrain",
-        "ROUAMI", 
+        "ROUAMI",
         "ATMANI",
         "KOROGHLI",
         "hayat",
@@ -225,6 +225,9 @@
         "sandboxing",
         "CNIL",
         "MGCB",
+        "ONLYOFFICE",
+        "Docu",
+        "fullscreen",
         "Godot"
     ],
     "flagWords": []
