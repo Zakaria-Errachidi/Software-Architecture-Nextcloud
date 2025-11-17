@@ -248,30 +248,35 @@ The activity has **not slowed down**. On the contrary, the adoption by large Eur
 
 Over the years, Nextcloud has undergone significant technical evolution, transforming from a simple file synchronization service into a complete collaboration platform. The project’s technical progress can be observed through major architectural updates, new features, performance improvements, and integration of modern technologies.
 
-**2016–2017: Foundation and early improvements**  
+**2016–2017: Foundation and early improvements**
+
 - Forked from ownCloud and introduced a cleaner governance model with transparent community contributions.  
 - Improved file synchronization performance and strengthened the server-side API.  
 - Reworked the sharing system to enhance security and permissions handling.  
 
-**2018–2019: Expansion into a full collaboration suite**  
+**2018–2019: Expansion into a full collaboration suite**
+
 - Introduction of **Nextcloud Hub**, combining files, calendar, contacts, communication tools, and online office integration.  
 - Addition of **Nextcloud Talk**, enabling audio/video calls and messaging on a self-hosted infrastructure.  
 - Integration of document editing tools like OnlyOffice and Collabora Online.  
 - Improved WebDAV performance and client synchronization stability.  
 
-**2020–2021: Enhanced productivity and workflow automation**  
+**2020–2021: Enhanced productivity and workflow automation**
+
 - Introduction of **workflow management features**, allowing administrators to automate file actions, approvals, or security rules.  
 - Major refactor of the front-end using more modern JavaScript frameworks and modular components.  
 - Security upgrades such as sandboxing, brute-force protection, and enforced 2FA support.  
 - Optimization of large-scale deployments, including better caching and database indexing.  
 
-**2022–2023: Scalability, AI integration, and user experience**  
+**2022–2023: Scalability, AI integration, and user experience**
+
 - Integration of AI-based features such as smart recommendations, improved search, and automatic photo categorization.  
 - Redesign of the user interface with more responsive components for mobile and desktop clients.  
 - Increased federation capabilities, allowing secure communication and file sharing between independent Nextcloud servers.  
 - Expansion of the app ecosystem with redesigned Calendar, Mail, and Photos modules.
 
-**2024–2025: Stability, enterprise readiness, and performance improvements**  
+**2024–2025: Stability, enterprise readiness, and performance improvements**
+
 - Continued modernization of internal APIs and improved compatibility with PHP 8+ versions.  
 - Deep integration with productivity suites, improved file locking mechanisms, and optimized memory usage.  
 - Major improvements in end-to-end encryption, making it more reliable and easier to deploy at scale.  
