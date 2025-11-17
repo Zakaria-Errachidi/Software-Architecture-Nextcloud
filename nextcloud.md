@@ -290,7 +290,94 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - [GitHub – Nextcloud Server Changelog](https://github.com/nextcloud/server/releases)  
 - [OpenHub – Nextcloud Project](https://www.openhub.net/p/nextcloud)  
 
-- Main functional changes over time
+### Main functional changes over time
+
+#### Early “Hub” Transform: Nextcloud Hub (around v18–v20)  
+- Introduction of **Nextcloud Hub**, making Nextcloud a full on-premises content collaboration platform, not just file sync.   
+- Added **workflow automation** via **Nextcloud Flow**: trigger actions like converting documents, sending notifications, etc.   
+- **File locking** to prevent conflicts when multiple users edit the same file.   
+- **Workspaces**: contextual collaboration spaces for folders.   
+- Built-in **ONLYOFFICE** (later Nextcloud Office) for collaborative document editing.   
+- Richer **groupware**: upgraded Calendar (resource booking, free/busy views), Mail, Contacts.   
+- **Talk (chat & video)**: redesigned UI, support for message replies, integration with Flow.   
+
+#### Automation & Whiteboard (Hub 9)  
+- Massive **design refresh** to make the UI cleaner, more modern, more efficient.   
+- **Windmill-based automation engine** in Flow (Hub 9) allows complex workflows: parsing forms, sending emails, integrating with external services.   
+- **Nextcloud Whiteboard**: collaborative, shared canvas for drawing, brainstorming, planning — even inside Talk calls.   
+- **Federated chat and video calls**: Hub 9 brings federation not just for file sharing but also for Talk (chat & calls) across instances.   
+- Integration of **AI / Nextcloud Assistant**: support for many languages, in-chat assistance, follow-up reminders, phishing detection.  
+
+#### Knowledge Management & Office (Nextcloud Office)  
+- **Collectives**: a wiki / knowledge base built into Nextcloud, allowing collaborative docs, WYSIWYG editing, access control.  
+- In Collectives / Text: ability to mention users, table of contents, link headers between documents, better markdown support.  
+- Document **templates**: create meeting notes, invoices, slides, etc., from pre-built templates.  
+- **Author colors** in Nextcloud Text: during collaborative editing each user’s contributions are color-coded.  
+
+#### Collaboration & Communication Enhancements  
+- In **Nextcloud Talk**:  
+  - “Raise Hand” feature in video calls.   
+  - Message status indicators (sent, seen).   
+  - Bridge support to external chat/video platforms (Slack, MS Teams, IRC, Matrix, etc.).   
+  - Improved call UI: collapsible video bar, screen sharing, better device selection, lower CPU usage.   
+
+#### Team & Approval Workflows (Hub 21+)  
+- **Circles**: user-defined groups to manage teams, share files, create chat rooms.   
+- Integrated **task and chat management**: you can turn a chat message into a task, or share a deck card into a chat.   
+- **Approval workflows**: admins can define approval flows; users can request document approval.   
+- **PDF signing**: integration with DocuSign, LibreSign, EIDEasy for document signatures.   
+- Better **groupware**: Trash bin feature in Calendar, resource booking, improved email threading & filtering.   
+
+#### Enhancements in Later Hub Versions (Hub 8, Hub 25, etc.)  
+- **Interactive widgets** (Hub 8): embed apps (like calendars, deck boards) as widgets in other apps (Talk chats, text files, etc.).   
+- **Team management (“Teams”)**: improved Circles + team overview dashboard, making it easier to manage shared resources (Deck boards, Talk rooms, etc.). 
+- **Forms ↔ Tables integration**: data submitted via Nextcloud Forms can be automatically synced into Tables / spreadsheets.   
+- In Hub 25 (Autumn):  
+  - UI redesign: lighter look, new icons, themes, more tactile feel.   
+  - New document / sheet / presentation templates out of the box, plus user-managed custom templates.   
+  - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI).   
+  - Talk improvements: message threading, live transcription, better status indicators, automation, device management. 
+  - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.   
+
+#### AI & Assistant Features  
+- **Nextcloud Assistant**: introduced to help with productivity (chat summaries, reply suggestions, data-driven answers).  
+- **Transcription & translation**: live speech transcription in Talk (Hub 25), multi-language support via AI.   
+
+#### Other Notable Functional Additions  
+- **Peer-to-Peer (P2P) Backup**: built-in P2P backup solution for private users.   
+- **Federated sharing extended**: not just file sharing but also chats, whiteboard sessions, calls support across Nextcloud instances.   
+- **Interactive, real-time document collaboration**: tighter integration of office suite with chat / Talk / Flow. (through Nextcloud Office and Flow)   
+
+#### Summary
+
+Over time, Nextcloud’s functional evolution has been marked by:
+
+1. Transforming from a **file-sync tool** to a **full collaboration platform** (“Nextcloud Hub”).
+2. Adding **automation** via Flow, enabling workflows, approval systems, and integrations.
+3. Introducing **real-time collaboration tools**: Whiteboard, collaborative office editing, interactive widgets.
+4. Enhancing **communication**: richer chat & video calls (Talk), cross-instance federation, status features.
+5. Building **team features**: Circles, Teams, approval workflows, and task-chat integration.
+6. Strengthening **knowledge management** through Collectives.
+7. Integrating **AI/assistant capabilities** for productivity, chat summaries, and live transcription.
+8. Providing **backup and data resilience** via P2P backup.
+9. Modernizing UI and improving user experience across the board.
+
+**Sources:**  
+- https://nextcloud.com/blog/welcome-to-nextcloud/  
+- https://nextcloud.com/blog/nextcloud-9-has-arrived/  
+- https://nextcloud.com/blog/nextcloud-12-brings-more-security-and-a-new-collaboration-features/  
+- https://nextcloud.com/blog/nextcloud-talk-12-is-here/  
+- https://nextcloud.com/blog/nextcloud-18-hub-is-here/  
+- https://nextcloud.com/blog/nextcloud-flow-makes-everyday-tasks-easier/  
+- https://nextcloud.com/blog/nextcloud-hub-is-here/  
+- https://nextcloud.com/blog/nextcloud-18-hub-whats-new/  
+- https://nextcloud.com/blog/nextcloud-hub-21-with-up-to-10x-better-performance-is-here/  
+- https://nextcloud.com/blog/nextcloud-talk-comes-with-new-features-in-hub-21/  
+- https://nextcloud.com/blog/nextcloud-hub-23-brings-you-a-new-generation-of-collaboration/  
+- https://nextcloud.com/blog/whiteboard-realtime-collaboration-in-hub-23/  
+- https://nextcloud.com/blog/nextcloud-hub-4-is-here/  
+- https://nextcloud.com/blog/hub-4-brings-powerful-ai-to-nextcloud/  
+- https://nextcloud.com/blog/nextcloud-hub-6-is-here/  
 
 ## Development process
 
