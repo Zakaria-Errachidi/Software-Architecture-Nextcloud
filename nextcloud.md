@@ -284,7 +284,8 @@ Over the years, Nextcloud has undergone significant technical evolution, transfo
 
 Overall, Nextcloud’s technical evolution reflects a continuous focus on performance, security, modularity, and community-driven innovation. The platform has matured into a scalable, privacy-focused, and feature-rich ecosystem suitable for personal, academic, and enterprise use.
 
-**Sources:**  
+**Sources:**
+
 - [Nextcloud Blog – Release Announcements](https://nextcloud.com/blog)  
 - [GitHub – Nextcloud Server Changelog](https://github.com/nextcloud/server/releases)  
 - [OpenHub – Nextcloud Project](https://www.openhub.net/p/nextcloud)  
