@@ -293,6 +293,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 ### Main functional changes over time
 
 #### Early “Hub” Transform: Nextcloud Hub (around v18–v20)
+
 - Introduction of **Nextcloud Hub**, making Nextcloud a full on-premises content collaboration platform, not just file sync.
 - Added **workflow automation** via **Nextcloud Flow**: trigger actions like converting documents, sending notifications, etc.
 - **File locking** to prevent conflicts when multiple users edit the same file.
@@ -302,6 +303,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - **Talk (chat & video)**: redesigned UI, support for message replies, integration with Flow.
 
 #### Automation & Whiteboard (Hub 9)
+
 - Massive **design refresh** to make the UI cleaner, more modern, more efficient.
 - **Windmill-based automation engine** in Flow (Hub 9) allows complex workflows: parsing forms, sending emails, integrating with external services.
 - **Nextcloud Whiteboard**: collaborative, shared canvas for drawing, brainstorming, planning — even inside Talk calls.
@@ -309,12 +311,14 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - Integration of **AI / Nextcloud Assistant**: support for many languages, in-chat assistance, follow-up reminders, phishing detection.
 
 #### Knowledge Management & Office (Nextcloud Office)
+
 - **Collectives**: a wiki / knowledge base built into Nextcloud, allowing collaborative docs, WYSIWYG editing, access control.
 - In Collectives / Text: ability to mention users, table of contents, link headers between documents, better markdown support.
 - Document **templates**: create meeting notes, invoices, slides, etc., from pre-built templates.
 - **Author colors** in Nextcloud Text: during collaborative editing each user’s contributions are color-coded.
 
 #### Collaboration & Communication Enhancements
+
 - In **Nextcloud Talk**:
   - “Raise Hand” feature in video calls.
   - Message status indicators (sent, seen).
@@ -322,6 +326,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
   - Improved call UI: collapsible video bar, screen sharing, better device selection, lower CPU usage.
 
 #### Team & Approval Workflows (Hub 21+)
+
 - **Circles**: user-defined groups to manage teams, share files, create chat rooms.
 - Integrated **task and chat management**: you can turn a chat message into a task, or share a deck card into a chat.
 - **Approval workflows**: admins can define approval flows; users can request document approval.
@@ -329,6 +334,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - Better **groupware**: Trash bin feature in Calendar, resource booking, improved email threading & filtering.
 
 #### Enhancements in Later Hub Versions (Hub 8, Hub 25, etc.)
+
 - **Interactive widgets** (Hub 8): embed apps (like calendars, deck boards) as widgets in other apps (Talk chats, text files, etc.).
 - **Team management (“Teams”)**: improved Circles + team overview dashboard, making it easier to manage shared resources (Deck boards, Talk rooms, etc.).
 - **Forms ↔ Tables integration**: data submitted via Nextcloud Forms can be automatically synced into Tables / spreadsheets.
@@ -340,10 +346,12 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
   - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
 
 #### AI & Assistant Features
+
 - **Nextcloud Assistant**: introduced to help with productivity (chat summaries, reply suggestions, data-driven answers).
 - **Transcription & translation**: live speech transcription in Talk (Hub 25), multi-language support via AI.
 
 #### Other Notable Functional Additions
+
 - **Peer-to-Peer (P2P) Backup**: built-in P2P backup solution for private users.
 - **Federated sharing extended**: not just file sharing but also chats, whiteboard sessions, calls support across Nextcloud instances.
 - **Interactive, real-time document collaboration**: tighter integration of office suite with chat / Talk / Flow. (through Nextcloud Office and Flow)
