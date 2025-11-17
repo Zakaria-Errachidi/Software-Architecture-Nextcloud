@@ -197,15 +197,18 @@ Sources : [Scratch update history](https://en.scratch-wiki.info/wiki/Scratch_Upd
 ### Main functional changes over time (Scratch)
 
 #### Scratch 1.x (2007–2012)
+
 - First local version based on Flash.
 - Introduction of visual blocks, sprites, costumes, and sounds.
 
 #### Scratch 2.0 (2013–2018)
+
 - Modernized online editor.
 - Addition of lists, cloning, and early extensions.
 - Improved sharing platform.
 
 #### Scratch 3.0 (2019–present)
+
 - Transition to HTML5, tablet-compatible.
 - More accessible interface and many new extensions.
 - Expanded graphic and audio libraries.
