@@ -61,26 +61,26 @@ And they all greatly contribute to the MonoGame [GitHub](https://github.com/Mono
 
 Here are some of the main users of the MonoGame framework, along with how they use it:
 
-1. **Stardew Valley**
+**Stardew Valley**
 
 - Developed by Eric Barone (known as ConcernedApe) using C# and .NET.
 - Its modding announcement states that in version 1.5.5, the game switched from XNA to MonoGame (64-bit) to allow broader platform support.
 - This indicates MonoGame is used to provide cross-platform compatibility (Windows, Mac, Linux, consoles).
 - Use case: A high‐profile indie title using MonoGame to reach multiple platforms.
 
-1. **Celeste**
+**Celeste**
 
 - Developed by Maddy Makes Games. The tools page for the game says:
 
     > FNA & MonoGame... we use them to build the game cross-platform (Mac/Linux/Consoles).
 - Use case: An indie platformer leveraging MonoGame for multi-platform deployment.
 
-1. **Ska Studios**
+**Ska Studios**
 
 - Their games were originally built with XNA. And when moving to non-Microsoft consoles they switched to MonoGame (or used it) because XNA no longer supported those targets.
 - Use case: A small studio using MonoGame to continue supporting their codebase and deploy across platforms including consoles.
 
-1. **Sickhead Games**
+**Sickhead Games**
 
 - The company is known for porting indie games (including console ports) and states involvement with MonoGame.
 - Use case: An external studio using MonoGame to help port games and support multiple platforms.
@@ -96,10 +96,80 @@ Sources: [MonoGame / Community](https://monogame.net/community/)
 
 ## Evolution of the project
 
-- Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-- Main technical changes over time
-- Main functional changes over time
+### Project timeline (with key dates)
+
+- 2009 : José Antonio Farias created XNA Touch, a project to run Microsoft XNA games on iPhone.
+
+- 2009 : Bill Reiss created SilverSprite to run XNA games on the web (Silverlight).
+
+- 2010 : MonoGame started, based on ideas from XNA Touch and SilverSprite.
+
+- 2011/2012 : MonoGame became open source and started to support many platforms (Windows, Mac, Linux, Android, iOS).
+
+- 2013 : First big games made with MonoGame were released (for example [FEZ](https://fr.wikipedia.org/wiki/Fez_(jeu_vid%C3%A9o)) and [Bastion](https://store.steampowered.com/app/107100/Bastion/?l=french)).
+
+- 2015 : MonoGame 3.4  
+This version added new tools for developers, making it easier to create and test games.  
+It also improved performance, so games could run faster and smoother on different devices.  
+
+- 2020 : MonoGame 3.8  
+This version was updated to work with modern .NET Core, the latest Microsoft platform for apps.  
+It also fixed many bugs and added better support for new computers and mobile devices, making it easier to create cross-platform games.  
+
+### Evolution of the source code
+
+MonoGame's codebase has grown into a mature, multi-language framework over fifteen years of public development. The OpenHub snapshot from November 2025 reports 27,020 commits by 553 contributors, covering roughly 333k lines of code with C# providing 81% of the codebase, C++ about 14%, and the remainder shared between build scripts and shader assets. Activity is still steady: the project logged 360 commits from 41 distinct contributors between November 2024 and November 2025, even if that volume is 35% lower than the previous year, which signals a stabilization phase after the heavy refactors that accompanied the 3.8 series.
+
+Key structural changes in the repository over the last few cycles illustrate how the framework keeps pace with platform requirements:
+
+| Period | Source evolution highlight | Impact on the codebase |
+| --- | --- | --- |
+| July 2020 | 3.8 branch switched project templates to modern .NET SDK-style projects and widened .NET Core support, replacing the legacy MonoGame installer tooling. | Simplified project files, removed legacy MSBuild targets, and enabled cross-platform builds through the standard `dotnet` CLI. |
+| 2023-2024 | Content pipeline tooling (`MGCB`) moved from global tools into per-project `dotnet-tools.json` manifests, and the recommended target framework stepped up to .NET 9 with 3.8.4.1. | Reduced mismatch between template tooling and runtime packages; repository added new templates and CI scripts to generate tool manifests. |
+| October 2024 | v3.8.4.1 release line introduced policy-driven updates (Google 16KB requirement, iOS API updates) plus refreshed project templates and NuGet metadata. | Added platform-specific build fixes (Android/iOS), updated NuGet packaging scripts, and introduced new automation for template regeneration. |
+| August-November 2025 | 3.8.5 develop builds integrated experimental DirectX 12 and Vulkan backends, refactored the pipeline builder, and updated SDL/OpenAL native dependencies. | Significant native interop churn (new DX12 bindings, Vulkan memory allocator updates) and content pipeline refactors improving dependency caching and versioning. |
+
+These milestones illustrate that most recent code churn centres on keeping the native backends and tooling current while the managed gameplay API stays comparatively stable. The repository's modular organization (framework, content pipeline, platform templates, native libs) allows these areas to evolve at different speeds without destabilizing the whole framework.
+
+Sources: [MonoGame on OpenHub](https://openhub.net/p/MonoGame), [OpenHub activity](https://openhub.net/p/MonoGame/commits/summary), [Migration for v3.8.x to latest](https://docs.monogame.net/articles/migration/migrate_38.html), [v3.8.4.1 release notes](https://github.com/MonoGame/MonoGame/releases/tag/v3.8.4.1), [v3.8.5-develop.13 prerelease notes](https://github.com/MonoGame/MonoGame/releases/tag/v3.8.5-develop.13)
+
+### Main technical changes over time
+
+| Date | Version / Milestone | Main Technical Changes |
+|------|----------------------|-------------------------|
+| ~ September 2009 | [XnaTouch / precursor to MonoGame](https://pt.wikipedia.org/wiki/MonoGame) | First iPhone-oriented version: 2D sprites, audio, limited touch input. |
+| Late 2011 | [MonoGame 2.0](https://pt.wikipedia.org/wiki/MonoGame) | Official renaming to “MonoGame”, migration to GitHub, extended Mac/Linux support. |
+| March 29, 2012 | [MonoGame 2.5](https://pt.wikipedia.org/wiki/MonoGame) | Multi-platform fixes, improved compatibility with XNA 4.0. |
+| September 23, 2018 | [MonoGame 3.7](https://community.monogame.net/t/monogame-3-7/10971) | Nintendo Switch support, SDL improvements, DirectX fixes, removal of deprecated APIs. |
+| August 10, 2020 | [MonoGame 3.8](https://en.wikipedia.org/wiki/MonoGame) | Move to SDK-style projects, installation via NuGet, modernization of the MGCB content pipeline. |
+| August 16, 2024 | [MonoGame 3.8.2](https://monogame.net/blog/2024-08-16-monogame-382) | Migration to .NET 8, MGCB becomes a local tool, UWP support removed. |
+| October 2025 | [MonoGame 3.8.4.1 (NuGet)](https://www.nuget.org/packages/monogame.framework.windowsdx) | Full .NET 8 support, updated content pipeline dependencies. |
+
+Migration from older XNA-style project/assembly to modern .NET (SDK-style, NuGet).
+
+Support for newer .NET runtime (.NET 6, .NET 8) and dropping some older technologies (VS 2019, 32-bit build, UWP).
+
+Content pipeline modernization: MGCB tool changes (global → local), updated dependencies (FreeType, FreeImage), improved cross-platform content building.
+
+Expanded platform support: consoles, mobile, Linux/macOS, wider device range.
+
+Addition of more advanced graphics capabilities beyond original XNA scope (RenderTarget3D, multiple windows).
+
+Input/game pad improvements and platform compatibility fixes, performance optimizations.
+
+Removal of legacy APIs or behaviors (e.g., some XNA-only namespaces, scaling/rotation matrix props) requiring developers to adapt.
+
+### Main functional changes over time
+
+Over time, MonoGame has evolved functionally to simplify game development and expand platform support while remaining faithful to its XNA roots.
+
+The framework gradually improved its cross-platform compatibility, now supporting Windows, macOS, Linux, iOS, Android, and major consoles. Development became smoother thanks to the MonoGame Templates and the MGCB Editor, which streamline project setup and content management.
+
+Integration with modern tools such as Visual Studio Code, Rider, and GitHub Actions made MonoGame easier to build and deploy. The content pipeline also gained better caching, compression, and versioning, improving asset handling across platforms.
+
+Finally, automation in builds and community-driven updates accelerated releases, ensuring more stability and faster integration of new features.
+
+Sources : [MonoGame blog](https://monogame.net/blog/), [MonoGame documentation](https://docs.monogame.net/articles/index.html), [GitHub releases](https://github.com/MonoGame/MonoGame/releases)
 
 ## Development process
 
