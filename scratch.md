@@ -165,7 +165,31 @@ Sources : [https://en.scratch-wiki.info/wiki/Scratch_2.0](Scratch Wiki)
 Sources : [https://github.com/scratchfoundation](Scratch Repositories)
 
 ### Main technical changes over time
+Over the years, Scratch has undergone several major technical evolutions that have shaped how learners create and share projects:
 
+1. **Transition from Scratch 1.x to Scratch 2.0 (2013)**  
+   - Rewriting the editor in Adobe Flash.  
+   - Introduction of the online project editor.  
+   - More advanced blocks and improved asset management.
+
+2. **Shift to Scratch 3.0 (2019)**  
+   - Complete rebuild using HTML5, JavaScript, and WebGL to replace Flash.  
+   - Support for tablets and touch interfaces.  
+   - Modular “extensions” system allowing interaction with hardware (micro:bit, LEGO, Makey Makey…) and online services.
+
+3. **Growth of cloud features**  
+   - Cloud variables enabling real-time interactions between users' projects.  
+   - Strengthened moderation and data policies to support a large online community.
+
+4. **Improved performance and accessibility**  
+   - Better rendering with WebGL.  
+   - Updated sounds, vector graphics support, and enhanced interface accessibility.
+
+5. **Expansion of the Scratch ecosystem**  
+   - New APIs for educators and researchers.  
+   - Continued development of ScratchJr and offline editors to broaden access across devices.
+
+Across these changes, Scratch has remained faithful to its core mission: making programming accessible, playful, and creative for young learners worldwide.
 ### Main functional changes over time
 
 ## Development process
