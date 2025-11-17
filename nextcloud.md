@@ -297,7 +297,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - Introduction of **Nextcloud Hub**, making Nextcloud a full on-premises content collaboration platform, not just file sync.
 - Added **workflow automation** via **Nextcloud Flow**: trigger actions like converting documents, sending notifications, etc.
 - **File locking** to prevent conflicts when multiple users edit the same file.
-- **Workspaces**: contextual collaboration spaces for folders.   
+- **Workspaces**: contextual collaboration spaces for folders.
 - Built-in **ONLYOFFICE** (later Nextcloud Office) for collaborative document editing.
 - Richer **groupware**: upgraded Calendar (resource booking, free/busy views), Mail, Contacts.
 - **Talk (chat & video)**: redesigned UI, support for message replies, integration with Flow.
@@ -339,11 +339,11 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - **Team management (“Teams”)**: improved Circles + team overview dashboard, making it easier to manage shared resources (Deck boards, Talk rooms, etc.).
 - **Forms ↔ Tables integration**: data submitted via Nextcloud Forms can be automatically synced into Tables / spreadsheets.
 - In Hub 25 (Autumn):
-  - UI redesign: lighter look, new icons, themes, more tactile feel.
-  - New document / sheet / presentation templates out of the box, plus user-managed custom templates.
-  - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI).
-  - Talk improvements: message threading, live transcription, better status indicators, automation, device management.
-  - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
+    - UI redesign: lighter look, new icons, themes, more tactile feel.
+    - New document / sheet / presentation templates out of the box, plus user-managed custom templates.
+    - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI).
+    - Talk improvements: message threading, live transcription, better status indicators, automation, device management.
+    - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
 
 #### AI & Assistant Features
 
