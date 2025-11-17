@@ -147,7 +147,9 @@ Sources:
 [LibreOffice turns 15: a celebration of freedom, collaboration and open technologies and standards - The Document Foundation Blog](https://blog.documentfoundation.org/blog/2025/09/28/libreoffice-turns-15/)
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
 ### Main technical changes over time
+
 ### Main functional changes over time
 
 ## Development process
