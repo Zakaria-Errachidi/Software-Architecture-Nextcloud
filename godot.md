@@ -191,6 +191,20 @@ sources: [openhub_godot](https://openhub.net/p/godotengine)
          [godot_v4](https://godotengine.org/article/godot-4-0-sets-sail)
 
 ### Main technical changes over time
+Over time, the Godot Engine’s technical foundation has undergone substantial transformation, as reflected by its commit history and major architectural revisions.
+According to OpenHub and the official GitHub repository, the engine has accumulated tens of thousands of commits from a large and diverse contributor base, indicating a mature, actively maintained, and steadily evolving codebase. 
+
+The development pace notably accelerated during the Covid period and has since stabilized, averaging a consistent volume of contributions each quarter.
+A major technical milestone came with Godot 4, which represented a full modernization of the engine’s core. 
+
+This release introduced a rewritten rendering backend (based on Vulkan), a new multi-threaded architecture for improved performance, and extensive refactoring to support larger-scale, more professional game projects.
+These structural changes aimed to significantly boost rendering quality, engine responsiveness, and overall scalability while preserving the engine’s open-source accessibility.
+
+Subsequent versions, such as 4.6, focused on technical refinement: performance optimizations in the editor, cleaner UI rendering, improved debugging and profiling tools, and stabilization of systems introduced in earlier 4.x releases. These updates, while less dramatic than the Godot 4 overhaul, strengthened the engine’s reliability and developer experience.
+
+The engine’s technical evolution is also guided by a clear versioning strategy (major.minor.patch), ensuring predictable cycles of innovation and stability. Multiple branches remain supported simultaneously—including older 3.x and 4.x versions—through bug fixes, security patches, and platform-specific updates, before eventually transitioning to long-term support as new major versions are released.
+
+sources: [openhub_godot](https://openhub.net/p/godotengine)
 
 ### Main functional changes over time
 
