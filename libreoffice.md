@@ -114,10 +114,41 @@ Sources:
 
 ## Evolution of the project
 
-- Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-- Main technical changes over time
-- Main functional changes over time
+### Project timeline (with key dates)
+
+Date et Événement clé
+
+1985: Sortie de *Star-Writer I* par Marco Börries.                                                        
+1992: Première version de StarOffice 1.0.                                                             
+1999: Sun Microsystems achète StarDivision.                                                               
+13 octobre 2000: Sun ouvre le code de StarOffice pour créer OpenOffice.org. 
+30 avril 2002: Sortie d’OpenOffice.org 1.0
+Octobre 2005: Sortie d’OpenOffice.org 2.0
+Octobre 2008: Sortie d’OpenOffice.org 3.0
+26 janvier 2010: Oracle acquiert Sun Microsystems.
+28 septembre 2010: Annonce de The Document Foundation (TDF) et création du fork LibreOffice.
+Janvier 2011: Première version stable de LibreOffice — LibreOffice 3.3
+17 février 2012: Constitution légale de The Document Foundation à Berlin (Stiftung).
+Février 2013: Sortie de LibreOffice 4.0 avec de nombreuses améliorations (filtres d’import, etc.).
+Août 2015: Sortie de LibreOffice 5.0.
+28 septembre 2015: LibreOffice fête ses 5 ans.
+2021: Sorties de LibreOffice 7.1 (3 février) et 7.2 (19 août).
+28 septembre 2025: LibreOffice fête ses 15 ans depuis l’annonce du fork.
+
+Sources:
+
+[LibreOffice Timeline  LibreOffice - Free and private office suite - Based on OpenOffice - Compatible with Microsoft](https://www.libreoffice.org/about-us/libreoffice-timeline)
+[History - The Document Foundation Wiki](https://wiki.documentfoundation.org/History)
+[Appendix B Open Source, Standards, Document](https://documentation.libreoffice.org/assets/Uploads/Documentation/en/GS5.2/HTML/GS5216-OpenSourceStandardDoc.html)
+[Getting Started Guide 24.8 - Appendix B, Open Source, Open Standards, OpenDocument](https://books.libreoffice.org/en/GS248/GS24815-OpenSourcesStandardsDoc.html)
+[The history & pre-](https://es.libreoffice.org/assets/libocon2020/Slides/2020-10-16-libreoffice-history.pdf)
+[Five years of LibreOffice - The Document Foundation Blog](https://blog.documentfoundation.org/blog/2015/09/28/five-years-of-libreoffice/)
+[Annual Report 2021: LibreOffice releases and updates - The Document Foundation Blog](https://blog.documentfoundation.org/blog/2022/04/08/annual-report-2021-libreoffice-releases-and-updates/)
+[LibreOffice turns 15: a celebration of freedom, collaboration and open technologies and standards - The Document Foundation Blog](https://blog.documentfoundation.org/blog/2025/09/28/libreoffice-turns-15/)
+
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+### Main technical changes over time
+### Main functional changes over time
 
 ## Development process
 
