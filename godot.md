@@ -191,6 +191,7 @@ sources: [openhub_godot](https://openhub.net/p/godotengine)
          [godot_v4](https://godotengine.org/article/godot-4-0-sets-sail)
 
 ### Main technical changes over time
+
 Over time, the Godot Engine’s technical foundation has undergone substantial transformation, as reflected by its commit history and major architectural revisions.
 According to OpenHub and the official GitHub repository, the engine has accumulated tens of thousands of commits from a large and diverse contributor base, indicating a mature, actively maintained, and steadily evolving codebase.
 
