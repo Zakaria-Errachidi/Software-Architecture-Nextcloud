@@ -192,7 +192,7 @@ The main functional changes in LibreOffice over time have centered on significan
 
 Since its launch, development has focused on enhancing file compatibility with proprietary formats like DOCX and XLSX, often outpacing its predecessor, Apache OpenOffice.
 
-Functionally, this has included constant refinement of features like Track Changes in Writer, the addition of numerous new functions in Calc to match modern spreadsheet standards (CHOOSECOLS, HSTACK, etc), and the introduction of optional, modern UIs such as the NotebookBar.
+Functionally, this has included constant refinement of features like Track Changes in Writer, the addition of numerous new functions in Calc to match modern spreadsheet standards and the introduction of optional, modern UIs such as the NotebookBar.
 
 Furthermore, the project has expanded beyond the desktop through the development of LibreOffice Online (now supported by ecosystem partners like Collabora), enabling cloud based viewing and editing.
 
