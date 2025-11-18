@@ -298,7 +298,7 @@ All these functional evolutions make VS Code increasingly modular, powerful, and
   The main engineering team at Microsoft decides what features and fixes are prioritized during planning cycles. They work in monthly iterations ("sprints") and publish a public roadmap. Each release is carefully planned through "iteration plans" and reviewed for quality before publishing.
   
 - **Community Contributions & Feedback**
-  VS Code is developed in the open on GitHub. Users worldwide suggest ideas, report bugs, and submit pull requests. The team evaluates all issues, feedback, and accepted contributions, regularly communicating changes and priorities. Community-driven suggestions can influence the roadmap and make it into future releases if they're valuable or widely requested.
+  Vs code is developed in the open on GitHub. Users worldwide suggest ideas, report bugs, and submit pull requests. The team evaluates all issues, feedback, and accepted contributions, regularly communicating changes and priorities. Community-driven suggestions can influence the roadmap and make it into future releases if they're valuable or widely requested.
 
 - **Release Planning & Review ("Endgame")**
   Before every release, there's an "endgame" phase:  
@@ -311,8 +311,8 @@ All these functional evolutions make VS Code increasingly modular, powerful, and
 
 ***Sources:***
 
-- [Release Process · microsoft/vscode Wiki](https://github.com/microsoft/vscode/wiki/Release-Process) [web:42]  
-- [VS Code public repository on GitHub](https://github.com/microsoft/vscode) [web:42]
+- [Release Process · microsoft/vscode Wiki](https://github.com/microsoft/vscode/wiki/Release-Process) 
+- [VS Code public repository on GitHub](https://github.com/microsoft/vscode)
 
 
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
