@@ -310,7 +310,7 @@ All these functional evolutions make VS Code increasingly modular, powerful, and
   Roadmaps, iteration plans, candidates, and blocking issues are visible to everyone on GitHub, ensuring transparency about what’s included in each release.
 
 ***Sources:***
-  [Release process microsoft vscode wiki](https://github.com/microsoft/vscode/wiki/Release-Process)
+  [Release process microsoft vscode wiki](https://github.com/microsoft/vscode/wiki/Release-Process),
   [Vs code public repository on GitHub](https://github.com/microsoft/vscode)
 
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
