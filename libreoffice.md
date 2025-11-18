@@ -163,6 +163,49 @@ Sources:
 
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
+**Note**: OpenHub (formerly Ohloh) has experienced reliability issues since its acquisition by Black Duck Software. Nevertheless, available historical data provides useful indicators of the project's evolution.
+
+#### Overall Project Metrics
+
+According to OpenHub, LibreOffice represents a massive codebase with approximately **7.2 million lines of code** (compared to Apache OpenOffice's 11.2 million). This **35% reduction** demonstrates significant cleanup and modernization efforts since the 2010 fork from OpenOffice.org.
+
+The development effort is estimated at approximately **3,096 years** using the COCOMO model, spanning from the first commit in September 2000 to recent contributions.
+
+**Primary languages breakdown:**
+- C++: ~70% (core functionality)
+- Java: ~10% (UNO components)
+- XML: ~8% (document formats)
+- Python, JavaScript: remaining percentage
+
+#### Contributor Activity Evolution
+
+**Growth phase (2010-2015):**
+- Started with the fork in September 2010
+- Attracted at least **3 new developers per month**
+- Reached **1,000 total developers** by October 2015
+- Monthly commits: 1,250-3,000 with peaks in early 2014
+
+**Maturity phase (2015-present):**
+- Active contributors: decreased from 350 to ~275 annually (consolidation phase)
+- Monthly active developers: stable at ~80
+- Current code contributors: **298** (OpenHub)
+- Total contributors: **~2,000 individuals** (as of October 2024, including OpenOffice.org heritage)
+
+**Comparison with Apache OpenOffice:**
+LibreOffice has become the dominant fork with 298 current contributors vs. only 39 for Apache OpenOffice.
+
+#### Recent Activity (2024-2025)
+
+The project maintains strong momentum:
+- **LibreOffice 25.2** (February 2025): 176 developers contributed, 647,961 downloads in first week
+- Contribution breakdown: 47% from ecosystem companies, 31% from TDF employees, 22% from volunteers
+- Regular release cycle maintained with consistent quality improvements
+
+**Sources:**
+- [OpenHub LibreOffice Project](https://openhub.net/p/libreoffice)
+- [The Document Foundation Blog - Statistics](https://blog.documentfoundation.org/blog/2016/01/01/libreoffice-the-numbers/)
+- [LibreOffice 25.2 Release Info](https://blog.documentfoundation.org/blog/2025/02/06/libreoffice-25-2)
+
 ### Main technical changes over time
 
 Over the years, LibreOffice has undergone significant technical evolution, beginning with its fork from OpenOffice.org in 2010, which set the stage for a massive cleanup of the inherited StarOffice codebase. Much of the early development effort focused on removing obsolete components, modernizing the architecture, and rewriting large parts of the code in more up-to-date C++, which improved maintainability and opened the door to faster innovation.
