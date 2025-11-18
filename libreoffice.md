@@ -188,6 +188,19 @@ Sources:
 
 ### Main functional changes over time
 
+The main functional changes in LibreOffice over time have centered on significantly improving Microsoft Office interoperability, modernizing the user interface, and expanding its platform reach.
+
+Since its launch, development has focused on enhancing file compatibility with proprietary formats like DOCX and XLSX, often outpacing its predecessor, Apache OpenOffice.
+
+Functionally, this has included constant refinement of features like Track Changes in Writer, the addition of numerous new functions in Calc to match modern spreadsheet standards (CHOOSECOLS, HSTACK, etc), and the introduction of optional, modern UIs such as the NotebookBar.
+
+Furthermore, the project has expanded beyond the desktop through the development of LibreOffice Online (now supported by ecosystem partners like Collabora), enabling cloud based viewing and editing.
+
+Sources:
+
+- [LibreOffice - Wikipedia](https://en.wikipedia.org/wiki/LibreOffice)
+- [LibreOffice timeline — LibreOffice](https://newdesign2.libreoffice.org/changes/156474/en-us/libreoffice-timeline/)
+
 ## Development process
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
