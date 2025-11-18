@@ -291,7 +291,30 @@ All these functional evolutions make VS Code increasingly modular, powerful, and
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
+
+### Who decides what's in a release ?
+
+- **Core VS Code Team (Microsoft)**
+  The main engineering team at Microsoft decides what features and fixes are prioritized during planning cycles. They work in monthly iterations ("sprints") and publish a public roadmap. Each release is carefully planned through "iteration plans" and reviewed for quality before publishing.
+  
+- **Community Contributions & Feedback**
+  VS Code is developed in the open on GitHub. Users worldwide suggest ideas, report bugs, and submit pull requests. The team evaluates all issues, feedback, and accepted contributions, regularly communicating changes and priorities. Community-driven suggestions can influence the roadmap and make it into future releases if they're valuable or widely requested.
+
+- **Release Planning & Review ("Endgame")**
+  Before every release, there's an "endgame" phase:  
+    - A dedicated release branch is created.
+    - Only thoroughly tested, reviewed, and verified changes ("candidates") are included.
+    - Blocking issues and key bugs are resolved, and the release is stabilized before public deployment.
+
+- **Open Communication & Transparency**
+  Roadmaps, iteration plans, candidates, and blocking issues are visible to everyone on GitHub, ensuring transparency about what’s included in each release.
+
+***Sources:***
+
+- [Release Process · microsoft/vscode Wiki](https://github.com/microsoft/vscode/wiki/Release-Process) [web:42]  
+- [VS Code public repository on GitHub](https://github.com/microsoft/vscode) [web:42]
+
+
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
