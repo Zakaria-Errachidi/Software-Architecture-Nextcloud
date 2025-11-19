@@ -229,8 +229,8 @@ Looking at Scratch’s version history:
 
 - Scratch 1.0, 1.1 and 1.2 was released in 2007.
 - Scratch 1.3 was released in 2008
-- Scratch 1.4 was released in 2009. 
-- Scratch 2.0 was released in 2013. 
+- Scratch 1.4 was released in 2009.
+- Scratch 2.0 was released in 2013.
 - Scratch 3.0 was released 2019.
 
 That suggests major version releases happen roughly every 4–6 years, but there's no fixed schedule.
@@ -241,10 +241,10 @@ and discarded Flash based technology in the 3.0 release.
 
 Additionally, Scratch is not publicly structured around sprints
 
-Therefore it seems hard to qualify the developpemnt process as agile, as the public release cadence is too slow,
+Therefore it seems hard to qualify the development process as agile, as the public release cadence is too slow,
 and we don’t have evidence of time-boxed sprints or rapid, public-facing iterations.
 
-However, internally, it's quite likely they use incremental and adaptive practices, 
+However, internally, it's quite likely they use incremental and adaptive practices,
 because they need to respond to changing web technologies and user/community feedback.
 So, they may follow some hybrid model rather than a pure “agile” framework like Scrum
 
