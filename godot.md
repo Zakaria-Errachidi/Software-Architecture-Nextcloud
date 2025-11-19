@@ -79,17 +79,147 @@ source: [cassette-beasts](https://www.pcgamer.com/cassette-beasts-is-the-best-po
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+Godot was initially created by 2 persons, Juan Linietsky and Ariel Manzue. It was developed in Argentine, in the city of Buenos Aires, And was first made for companies in Latin America before being publicly released in 2014.
+To be more specific, it was Linietsky who decided to release the source code on github, as he was planning on moving away from Argentina.
+
+source: [Wikipédia godot](https://en.wikipedia.org/wiki/Godot_(game_engine))
+
+### Who are the main current contributors?
+
+Founders and Leadership :
+
+- Juan Linietsky (aka reduz) – Co-founder and Lead Developer
+- Ariel Manzur (aka punto-) – Co-founder
+- Rémi Verschelde (aka akien-mga) – Project Manager for Godot
+
+The Board of Directors of the Godot Foundation also includes: Bastiaan Olij, Clay John, George Marques, HP van Braam, and Julian Murgia.
+
+Main Technical Contributors :
+According to the official “Teams” page of Godot Engine, several key contributors are responsible for different areas of development.
+
+- Core: Juan Linietsky, George Marques, HP van Braam
+- Build System: Rémi Verschelde, Aaron Franke
+- Scripting & GDScript: George Marques, among others
+- Rendering: Clay John, Bastiaan Olij, Hugo Locurcio
+- Platforms: Pāvels Nadtočajevs, Rémi Verschelde
+- Documentation / Website / Community: Hugo Locurcio, Rémi Verschelde, etc
+
+sources: [Contact Godot](https://godotengine.org/contact/) [Teams Godot](https://godotengine.org/teams/) [Governance Godot](https://godotengine.org/governance/)
+
+### Who are the main users?
+
+Based on community poll conducted by Godot this year and a study about Godot Engine, we learnt that the main users of Godot are hobbyist, the rest being a diverse mix of independent game developers, freelancers, small studios, and educators.
+
+Most users are male developers focused on 2D game creation, with a smaller but growing group working on 3D projects and GUI-based applications.
+The majority are between 26 and 45 years old, mostly from Europe or North America with a minority in Asia.
+
+Most Godot users are self-taught, who mostly works alone or in a smaller scale in groups of 2–5 people using GDScript as their primary programming language. Their projects are generally non-commercial or passion-driven, with only a minority earning revenue through direct sales or donations on platforms like Itch.io and Steam.
+
+sources: [community poll](https://docs.google.com/forms/d/e/1FAIpQLScKWGJoLEeNW1qrsDfZRfk7gHultapacH5ZhQmo9XRZADW1IQ/viewanalytics)
+[study on godot](https://arxiv.org/html/2401.01909v2/#S1)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The Godot community is highly active and well-structured across multiple platforms, fostering collaboration and
+knowledge sharing among developers of all levels. The main hub of interaction is the official **Godot Engine website**,
+which provides: documentation, tutorials, and access to the source code.
+
+Developers and contributors mainly communicate through the official **Godot forums and the Godot Q&A platform**,
+where users can ask questions, share projects, and report bugs.
+
+The community also maintains a strong presence on GitHub, where development is coordinated through issue tracking, pull requests,
+and project discussions.
+
+For more dynamic communication, there are **Discord and Matrix** channels where both beginners and advanced users can exchange in real time.
+
+Additionally, the project offers mailing lists for development updates and social media groups on **Reddit, Twitter (X), and Mastodon**
+to promote events, showcase projects, and discuss upcoming features.
+
+Overall, the Godot community is considered one of the most open and welcoming in the open-source ecosystem,
+with a strong emphasis on transparency, documentation, and inclusivity.
+
+sources: [godot_engine_community](https://godotengine.org/fr/)
+         [github_godot](https://github.com/godotengine/godot)
+         [reddit_godot](https://www.reddit.com/r/godot/)
+         [discord_godot](https://discord.com/invite/godotengine)
 
 ## Evolution of the project
 
-- Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-- Main technical changes over time
-- Main functional changes over time
+### Project timeline (with key dates)
+
+The Godot engine was first code-named “Larvotor” in 2001 during its first phase of development. Over the course of the following ten years, it changed names a few times: first “Legacy”, then “NG3D”, “Larvita”, and finally Godot.
+In 2014, Linietsky decided to leave Argentina, releasing the source code for Godot at the same time on a public GitHub.
+
+Godot joined the Software Freedom Conservancy on 4 November 2015. Its first version launched on 15 December 2014, and its second version was released in February 2016. The 3.0 update was launched in 2018, implementing C#.
+
+The 4.0 alpha was released early 2022 and was polished over the year before being fully launched with Vulkan support in 2023.
+source: [Wikipédia](https://en.wikipedia.org/wiki/Godot_(game_engine))
+
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
+According to OpenHub, Godot Engine has logged 78 836 commits (2 036 462 lines of code) by 3 637 contributors.
+It seems to be a well established, mature codebase, maintained by a very large development team, and with stable Y-O-Y commits.
+
+On the official GitHub repository, if we look only at the godot part since it got launched in 2014, there are 67 254 commits, 103k stars, and 23.6k forks, based on those commits we can see that the activity bloomed during the Covid era and that now this is stable with around 2k commits every three months.
+
+If we look at the latest big evolution (Godot 4) we can see that they wanted to modernize the entire engine, to improves performance, rendering quality, and the development workflow to support larger, more complex, and more professional games while staying fully open-source and easy to use.
+
+More recently, in version 4.6, most of the work has gone into refinement: faster editors, cleaner visuals, and better profiling or debugging tools.
+
+To graduate his evolution, Godot Engine chose to get a major.minor.patch versioning system :
+
+- Major versions: Breaking changes requiring significant porting (e.g., 3.x → 4.x).
+
+- Minor versions: New features with minimal expected breakage. Some small incompatibilities may occur.
+
+- Patch versions: Bug fixes, security updates, platform support. Fully backwards compatible.
+
+Each major.minor pair forms a stable branch, which then receives patch releases.
+A stable branch is supported at least until the next stable branch is released and receives its first patch.
+The previous major version becomes a long-term supported branch once a new major is released.
+Within a minor series, only the latest patch receives support.
+
+Nowadays Godot is looking at his 4.6 version, but there are still 5 versions who receives fixes for bugs and security issues (3.5 and 4.2), and 3 of them as well get patches that enable platform support (3.6, 4.3 and 4.4).
+In addition,of the current stable version 4.5 and the latest minor of v3, version 3.6, still in Beta.
+
+sources: [openhub_godot](https://openhub.net/p/godotengine)
+         [github_godot](https://github.com/godotengine/godot)
+         [godot_releasse_policy](https://docs.godotengine.org/en/stable/about/release_policy.html)
+         [godot_v4_6](https://jettelly.com/blog/godot-4-6-a-first-look-at-what-s-coming-next)
+         [godot_v4](https://godotengine.org/article/godot-4-0-sets-sail)
+
+### Main technical changes over time
+
+Over time, the Godot Engine’s technical foundation has undergone substantial transformation, as reflected by its commit history and major architectural revisions.
+According to OpenHub and the official GitHub repository, the engine has accumulated tens of thousands of commits from a large and diverse contributor base, indicating a mature, actively maintained, and steadily evolving codebase.
+
+The development pace notably accelerated during the Covid period and has since stabilized, averaging a consistent volume of contributions each quarter.
+A major technical milestone came with Godot 4, which represented a full modernization of the engine’s core.
+
+This release introduced a rewritten rendering backend (based on Vulkan), a new multi-threaded architecture for improved performance, and extensive refactoring to support larger-scale, more professional game projects.
+These structural changes aimed to significantly boost rendering quality, engine responsiveness, and overall scalability while preserving the engine’s open-source accessibility.
+
+Subsequent versions, such as 4.6, focused on technical refinement: performance optimizations in the editor, cleaner UI rendering, improved debugging and profiling tools, and stabilization of systems introduced in earlier 4.x releases. These updates, while less dramatic than the Godot 4 overhaul, strengthened the engine’s reliability and developer experience.
+
+The engine’s technical evolution is also guided by a clear versioning strategy (major.minor.patch), ensuring predictable cycles of innovation and stability. Multiple branches remain supported simultaneously—including older 3.x and 4.x versions—through bug fixes, security patches, and platform-specific updates, before eventually transitioning to long-term support as new major versions are released.
+
+sources: [openhub_godot](https://openhub.net/p/godotengine)
+         [github_godot](https://github.com/godotengine/godot)
+         [godot_v4_6](https://jettelly.com/blog/godot-4-6-a-first-look-at-what-s-coming-next)
+         [godot_v4](https://godotengine.org/article/godot-4-0-sets-sail)
+
+### Main functional changes over time
+
+Over time, Godot Engine has introduced major functional improvements that expanded what developers can build.
+Godot 3 added a modern PBR 3D renderer, C# scripting support, better animation tools, and a clearer scene system, greatly improving both 2D and 3D workflows.
+
+Godot 4 then brought a complete overhaul of key tools, including a redesigned TileMap editor, real-time global illumination (SDFGI), more advanced particles and shaders, a new navigation system with dynamic navmesh baking, and built-in OpenXR support for VR.
+These changes made the engine more powerful, modern, and easier to use for complex projects.
+
+sources:    [Godot 3.0](https://godotengine.org/article/godot-3-0-released/)
+            [Godot 4.0](https://godotengine.org/article/godot-4-0-sets-sail/)
 
 ## Development process
 

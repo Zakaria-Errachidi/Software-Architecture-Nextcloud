@@ -41,17 +41,183 @@ It has had an impact around the world such as in UK, Kenya, India, Vietnam, Loui
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+Scratch was conceived and designed through collaborative National Science Foundation grants awarded to Mitchel Resnick and Yasmin Kafai in 2003.
+
+Mitchel Resnick (mres on Scratch) and Andrés Monroy-Hernández (andresmh on Scratch) created
+Scratch so that people (especially children) all over the world could learn how to code.
+
+Sources :
+
+- [Page from the Scratch Wiki](https://en.scratch-wiki.info/wiki/Who_created_Scratch%3F)
+- [Wikipedia page on Scratch](https://en.wikipedia.org/wiki/Scratch_(programming_language))
+
+### Who are the main current contributors?
+
+The **main current contributors** of the Scratch Team (ST) are the staff members who maintain and develop the Scratch website, the editor, and community resources.  
+According to the Scratch Wiki, the current active members include (as of 2025):
+
+- **Achal** (*cosmosaura*)  
+- **Addae** (*themorningsun*)  
+- **Aishat** (*LeopardFlash*)  
+- **Amielle** (*originalwow*)  
+- **Annie** (*achouse*)  
+- **Ben** (*wheelsonfire*)  
+- **Chris** (*chrisg*)  
+- **Colby** (*codubee*)  
+- **Craig** (*noncanonical*)  
+- **Cindy** (*floralsunset*)  
+
+These members are part of the **Scratch Team** at the MIT Media Lab, responsible for:
+
+- Developing and maintaining the Scratch website and editor  
+- Supporting and moderating the online community  
+- Creating educational resources and outreach programs  
+
+A complete and updated list on [Scratch Team page on the Scratch Wiki](https://en.scratch-wiki.info/wiki/Scratch_Team).
+Source :
+
+- [Page from Scratch](https://scratch-contributors.github.io/)
+
+### Who are the main users?
+
+Scratch’s primary users are children aged 8 to 16, but the platform also attracts:
+
+- **Teachers and educators**, who use Scratch to teach programming, math, or art concepts.  
+- **Parents and mentors**, who introduce their children to basic coding logic.  
+- **Students**, who build creative projects, animations, or small games.  
+
+Source :
+
+- [Page from Scratch](https://scratch.mit.edu/help/parents/)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The Scratch community is based on several formats:
+
+- The main one is the [website](https://scratch.mit.edu/), where all available resources can be found.
+- There is also a [workshop](https://scratch.mit.edu/explore/projects/all) where you can find all the users’ creations.
+- Then, there is a [forum](https://scratch.mit.edu/discuss/) where users can help each other.
+- There’s also a [YouTube channel](https://www.youtube.com/@ProfesseurScratch) with many tutorials.
 
 ## Evolution of the project
 
-- Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-- Main technical changes over time
-- Main functional changes over time
+### Project timeline (with key dates)
+
+- **October 2003** The first known version of Scratch, Scratch 11Oct03, is released.
+- **October 2005** The first known Scratch project is created.
+- **March 2007** The Scratch Forums were released.
+- **May 2007** The first stable public version of Scratch, 1.0, was released, along with the Scratch Website.
+- **December 2008** The first Scratch Day, an event to celebrate Scratch's release and accomplishments, was hosted.
+- **December 2012** The official project with the three millionth ID was shared on the Scratch Website.
+- **May 2013**  Scratch 2.0 was released to the public.
+- **January 2015** The five millionth account was created.
+- **July 2015** The Scratch Website reached 10 million projects.
+- **March 2018** The number of shared projects exceeded 30 million.
+- **January 2019** Scratch 3.0 was released, and it was officially put on the main Scratch Website.
+- **November 2021** The project with the 600 millionth ID was shared.
+- **April 2024** The official project with an ID of one billion was made and shared.
+
+Sources : [https://en.scratch-wiki.info/wiki/Scratch_Timeline](Timeline from the Scratch Wiki)
+
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
+The source code of Scratch has gone through major rewrites, each corresponding to a new generation of the software:
+
+#### Scratch 1.x (2003–2013)
+
+- Developed in **Squeak (Smalltalk)**
+- Distributed as a **desktop-only offline editor**
+- Limited online interaction (project sharing only)
+
+Sources : [https://en.scratch-wiki.info/wiki/Scratch_1.0](Scratch Wiki)
+
+#### Scratch 2.0 (2013–2019)
+
+- Fully rewritten in **Adobe Flash / ActionScript 3**
+- Introduction of the **web-based editor**
+- New features such as:
+    - **Cloud variables**
+    - **New block editor**
+- Partially open-source, with Flash preventing full publication
+
+Sources : [https://en.scratch-wiki.info/wiki/Scratch_2.0](Scratch Wiki)
+
+#### Scratch 3.0 (2019–present)
+
+- Completely rewritten using modern web technologies:
+    - **JavaScript**
+    - **React**
+    - **Blockly** (custom fork: *scratch-blocks*)
+    - **WebGL** via *scratch-render*
+- Organized into a modular open-source architecture:
+    - **scratch-vm** (Virtual Machine)
+    - **scratch-gui** (Interface)
+    - **scratch-blocks** (Block editor)
+    - **scratch-render**, **scratch-audio**, **scratch-l10n**, etc.
+- Entirely open-source under BSD-3 license
+- Active GitHub development using:
+    - Continuous Integration
+    - Automated testing
+    - Frequent fixes and internationalization updates
+
+Sources : [https://github.com/scratchfoundation](Scratch Repositories)
+
+### Main technical changes over time
+
+Over the years, Scratch has undergone several major technical evolutions that have shaped how learners create and share projects:
+
+1. **Transition from Scratch 1.x to Scratch 2.0 (2013)**  
+   - Rewriting the editor in Adobe Flash.  
+   - Introduction of the online project editor.  
+   - More advanced blocks and improved asset management.
+
+2. **Shift to Scratch 3.0 (2019)**  
+   - Complete rebuild using HTML5, JavaScript, and WebGL to replace Flash.  
+   - Support for tablets and touch interfaces.  
+   - Modular “extensions” system allowing interaction with hardware (micro:bit, LEGO, Makey Makey…) and online services.
+
+3. **Growth of cloud features**  
+   - Cloud variables enabling real-time interactions between users' projects.  
+   - Strengthened moderation and data policies to support a large online community.
+
+4. **Improved performance and accessibility**  
+   - Better rendering with WebGL.  
+   - Updated sounds, vector graphics support, and enhanced interface accessibility.
+
+5. **Expansion of the Scratch ecosystem**  
+   - New APIs for educators and researchers.  
+   - Continued development of ScratchJr and offline editors to broaden access across devices.
+
+Across these changes, Scratch has remained faithful to its core mission: making programming accessible, playful, and creative for young learners worldwide.
+
+Sources : [Scratch update history](https://en.scratch-wiki.info/wiki/Scratch_Update_History)
+
+### Main functional changes over time (Scratch)
+
+#### Scratch 1.x (2007–2012)
+
+- First local version based on Flash.
+- Introduction of visual blocks, sprites, costumes, and sounds.
+
+#### Scratch 2.0 (2013–2018)
+
+- Modernized online editor.
+- Addition of lists, cloning, and early extensions.
+- Improved sharing platform.
+
+#### Scratch 3.0 (2019–present)
+
+- Transition to HTML5, tablet-compatible.
+- More accessible interface and many new extensions.
+- Expanded graphic and audio libraries.
+
+Sources :
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Scratch_)
+- [SparkFun Education](https://blog.sparkfuneducation.com/the-changing-faces-of-scratch)
+- [Education North Tyneside](https://education.northtyneside.gov.uk/scratch-how-a-colourful-cat-changed-coding-forever)
 
 ## Development process
 
