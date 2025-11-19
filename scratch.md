@@ -254,7 +254,7 @@ Sources :
 - [Article on The Complete History of Scratch Versions](https://itsmybot.com/complete-history-of-scratch-versions/)
 - [Forum discussion on hypothetical 4.0 release](https://scratch.mit.edu/discuss/topic/786316/?page=1#post-8204467)
 
-### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
 ### Who decides what's in a release?
 
