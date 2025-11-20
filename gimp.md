@@ -182,7 +182,14 @@ Continued improvements such as expanded GEGL features, new tools, and better per
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
+### Who decides what's in a release?
+There is a “Maintainer Corner” page on GIMP’s developer site that explains that maintainers have important responsibilities such as deciding the version, managing dependencies, API versions, making releases, etc.
+They also manage the development milestones and the NEWS file, which is used to write the release notes.  
+GIMP being a free and open‑source project allows much of the code coming from volunteer contributors. In its FAQ, GIMP states: “we are a diverse group of volunteers from all over the world.”  
+Contributions may come from people who propose patches, new features, bug fixes, and more.
+
+[Maintainer] https://testing.developer.gimp.org/core/maintainer
+[FAQ] https://www.gimp.org/docs/userfaq.html
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
