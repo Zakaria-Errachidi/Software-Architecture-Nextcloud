@@ -182,7 +182,7 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 
 ## Development process
 
--The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
+*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
@@ -191,11 +191,11 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 
 ## Contributing to the software
 
--There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
+*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
 
--This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
+*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
 
 ## Conclusion
 
--Your opinion about the software, its design, its evolution, etc.
+*Your opinion about the software, its design, its evolution, etc.
 Was it easy to contribute?*
