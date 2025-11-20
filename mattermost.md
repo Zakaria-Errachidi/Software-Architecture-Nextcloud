@@ -105,7 +105,7 @@ The month that have seen the most commits is November 2022 with 390 commits with
 The month with the most added lines of codes is and by a lot march 2021 with 68, 842 lines the following month is at "only" 29,574 lines and is July of 2022.
 October 2022 was the month with the most contributors, it been 62, after that are two month with both 58 contributors which are October 2019 and October 2021.
 
-<https://openhub.net/p/Mattermost>
+Sources : [openhub](https://openhub.net/p/Mattermost)
 
 ### Main technical changes over time
 
@@ -140,6 +140,15 @@ Mattermost had a lot of changes on its technical side, since its first public re
 | 2025-03-14    | [Server v10.6.0](https://github.com/mattermost/mattermost/tree/v10.6.0)           | Minimum supported version of PostgreSQL is now v13+. End of support for PostgreSQL v11 and v12.  |
 | 2025-10-16    | [Server v11.0.1](https://github.com/mattermost/mattermost/tree/v11.0.1)           | Minimum supported version of PostgreSQL is now v14+. End of support for PostgreSQL v13.  |
 | 2025-11-14    | [Server v11.1.0](https://github.com/mattermost/mattermost/tree/v11.1.0)           | Mattermost Web application now using React 18 instead of React 17.    |
+
+Sources :
+
+- [Mattermost's Server legacy changelog](https://docs.mattermost.com/product-overview/unsupported-legacy-releases.html)
+- [Mattermost's Server v10 changelog](https://docs.mattermost.com/product-overview/mattermost-v10-changelog.html)
+- [Mattermost's Server v11 changelog](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
+- [Mattermost's Server v11 changelog](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
+- [Mattermost's Desktop application changelog](https://docs.mattermost.com/product-overview/desktop-app-changelog.html)
+- [Mattermost's Mobile application changelog](https://docs.mattermost.com/product-overview/mobile-app-changelog.html)
 
 ### Main functional changes over time
 
