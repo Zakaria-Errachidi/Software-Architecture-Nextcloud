@@ -1,6 +1,6 @@
 # Nextcloud
 
-_Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud_
+*Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud*
 
 ## Context
 
@@ -78,16 +78,16 @@ Nextcloud does not publish an exact, up-to-date number of total users, mainly be
 #### Available Data
 
 - **2018**: over **20 million users** across tens of thousands of servers.  
-  _([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
+  *([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))*
 
 - **2020–2021**: Nextcloud announced that its user base “grew more than 10-fold in a single year” due to several deployments with millions of users each.  
-  _([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))_
+  *([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))*
 
 - **August 2022**: more than **22 million users** reported by third-party sources.  
-  _([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))_
+  *([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))*
 
 - **2024**: approximately **400,000–500,000 Nextcloud servers** online worldwide.  
-  _([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
+  *([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))*
 
 #### Global Estimate and Key Takeaways
 
@@ -214,7 +214,7 @@ Even though Nextcloud is relatively recent (launched in 2016 as a fork of ownClo
 #### **1. Codebase Growth**
 
 According to OpenHub, Nextcloud has **over 9 million lines of code** across its repositories (server + apps).  
-_(Approximation based on aggregated repositories tracked on OpenHub)_
+*(Approximation based on aggregated repositories tracked on OpenHub)*
 
 The codebase has grown steadily every year, particularly due to:
 
@@ -407,4 +407,3 @@ Over time, Nextcloud’s functional evolution has been marked by:
 
 *Your opinion about the software, its design, its evolution, etc.
 Was it easy to contribute?*
-
