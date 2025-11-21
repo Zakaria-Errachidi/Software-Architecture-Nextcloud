@@ -308,17 +308,17 @@ Overall, the development cycle is short, fast, and steady — about one month pe
 
 This development cycle is considered agile. Here’s why:
 
-   - They use short, repeatable iterations (one month), very similar to Agile sprints.
+    - They use short, repeatable iterations (one month), very similar to Agile sprints.
 
-   - Each cycle starts with planning, where they discuss what will be worked on next.
+    - Each cycle starts with planning, where they discuss what will be worked on next.
 
-   - They rely heavily on continuous integration and continuous delivery, because new builds are produced frequently, often daily.
+    - They rely heavily on continuous integration and continuous delivery, because new builds are produced frequently, often daily.
 
-   - The team constantly takes into account community feedback from GitHub issues, which helps them refine or prioritize work.
+    - The team constantly takes into account community feedback from GitHub issues, which helps them refine or prioritize work.
 
-   - Their “Endgame” week functions like an Agile stabilization and review phase, focusing on testing and quality.
+    - Their “Endgame” week functions like an Agile stabilization and review phase, focusing on testing and quality.
 
-   - The overall approach is iterative and flexible, adjusting to issues and user needs rather than following a rigid long-term plan.
+    - The overall approach is iterative and flexible, adjusting to issues and user needs rather than following a rigid long-term plan.
 
 Even though they don’t follow a textbook version of Scrum or Kanban, their workflow clearly embodies the values and habits of Agile development.
 
