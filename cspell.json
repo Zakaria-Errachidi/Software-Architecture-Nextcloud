@@ -135,7 +135,7 @@
         "Blockly",
         "gdscript",
         "appbrain",
-        "ROUAMI", 
+        "ROUAMI",
         "ATMANI",
         "KOROGHLI",
         "hayat",
@@ -243,8 +243,13 @@
         "Schießle",
         "Borchardt",
         "Transifex",
+        "Bundescloud",
+        "sandboxing",
         "CNIL",
         "MGCB",
+        "ONLYOFFICE",
+        "Docu",
+        "fullscreen",
         "Godot"
     ],
     "flagWords": []
