@@ -190,7 +190,14 @@ Contributions may come from people who propose patches, new features, bug fixes,
 
 [Maintainer] https://testing.developer.gimp.org/core/maintainer
 [FAQ] https://www.gimp.org/docs/userfaq.html
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+The GIMP (GNU Image Manipulation Program) project is distributed under the GNU GPL version 3 or later license. This open-source license defines the legal framework within which all contributions to the project are made.
+When a developer contributes code to GIMP, their contribution is automatically subject to the terms of this same GPL-3+ license. Contributors retain intellectual property ownership of their code, but simultaneously grant GIMP and all users of the software the rights of use, modification, and distribution provided by the GPL license.
+According to the project's official documentation, particularly the "Get Involved" page and the FAQ, there is no requirement to sign a Contributor License Agreement (CLA) to participate in development. Furthermore, no transfer or assignment of copyright to a centralized entity is required.
+The GIMP project is administered by a diverse community of volunteers, with no single company or foundation holding all copyrights. This decentralized structure means that intellectual property remains distributed among the various contributors, with each retaining rights to their own contributions while adhering to the obligations of the GPL license.
+[Gimp](https://www.hashicorp.com/fr/cla)
+[FAQ](https://www.gimp.org/docs/userfaq.html?)
 
 ## Contributing to the software
 
