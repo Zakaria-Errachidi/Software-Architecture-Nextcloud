@@ -8,9 +8,11 @@
 
 ### What is the purpose of the software?
 
-It is a free and open-source software for photo editing, image composition, and digital artwork creation. It allows users to edit photos, create drawings, make photo montages, and produce graphic elements for the web or print. [source](https://www.gimp.org/downloads)
+It is a free and open-source software for photo editing, image composition, and digital artwork creation. It allows users to edit photos, create drawings, make photo montages, and produce graphic elements for the web or print.
 It is the free and open-source alternative to Adobe Photoshop.
 GIMP is used by graphic designers, photographers, illustrators, and developers alike for image processing.
+
+[gimp](https://www.gimp.org/downloads)
 
 ### What are the main technologies used?
 
@@ -18,7 +20,7 @@ It is mainly written in the C programming language, with additional support for 
 The graphical interface is built using GTK (GIMP Toolkit).
 Supported platforms include Windows, macOS, and Linux.
 
-Sources : [source1](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [source2](https://fr.wikipedia.org/wiki/GDK) / [source3](https://www.gimp.org/downloads/)
+Sources : [developer](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [wikipedia](https://fr.wikipedia.org/wiki/GDK) / [gimp](https://www.gimp.org/downloads/)
 
 ### Approximate number of users (if possible)
 
@@ -33,7 +35,7 @@ Therefore, based on the available data, individual usage of GIMP could amount to
 - GIMP has been widely adopted by professionals and independent creators.
 For example, Carl Hermansen, a designer and business manager, shared how GIMP allowed him to create graphic materials for brands, social media ads, logos, banners, websites, clothing, skateboard decks, photo albums, floor plans, event posters, business cards, portfolios, coupons, ‘open/closed’ signs, and much more.
 He emphasizes that GIMP allowed him to stay creative while balancing his business responsibilities and that he was able to turn his artistic interests into income — a step he might not have taken if he had to purchase a MacBook and the full Adobe suite.He also credits GIMP with introducing him to the world of free software, despite having no background in computer science or programming.He even conducted basic GIMP tutorials for friends, including a real estate agent seeking to improve social media presence, an event coordinator for Engineers Without Borders, and a retail manager who uses it daily to update product information and signage.
-[source](https://opensource.com/article/17/6/gimp-10-ways)
+[opensource](https://opensource.com/article/17/6/gimp-10-ways)
 
 ## Stakeholders
 
@@ -42,7 +44,7 @@ He emphasizes that GIMP allowed him to stay creative while balancing his busines
 The project was initiated in 1995 by Spencer Kimball and Peter Mattis, two students from the University of California, Berkeley.
 They created GIMP as a free and open-source alternative to commercial image editing software such as Adobe Photoshop.
 The project later became part of the GNU Project and is officially known as the GNU Image Manipulation Program.
-[source](https://en.wikipedia.org/wiki/GIMP)
+[wikipedia](https://en.wikipedia.org/wiki/GIMP)
 
 ### Who are the main current contributors?
 
@@ -67,7 +69,7 @@ The main users of GIMP are:
 - **Web designers** for creating icons, UI elements, and web graphics.
 - **Educators and students** using GIMP as a free alternative to paid software for learning image editing.
 - **Open-source enthusiasts** who support free software ecosystems.
-[source](https://retouchinglabs.com/gimp-review)
+[retouchinglabs](https://retouchinglabs.com/gimp-review)
 
 ### How is organized the community? (forums, mailing list, web site, etc)
 
@@ -79,7 +81,7 @@ Matrix/IRC channels for developers and users
 Discord and social media channels for real-time discussions
 Mailing lists: formerly used, but discontinued in October 2022 and replaced by modern discussion forums.
 Community contributions include bug reporting, translations, tutorials, plugin development, and artwork.
-[source](https://www.gimp.org/discuss.html)
+[gimp](https://www.gimp.org/discuss.html)
 
 ## Evolution of the project
 

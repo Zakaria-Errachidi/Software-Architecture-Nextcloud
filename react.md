@@ -130,7 +130,7 @@ The React community is mainly organized around its official website. It offers d
 
 ## Evolution of the project
 
-### Project timeline 
+### Project timeline
 
 **2011 – Creation at Facebook**
 
@@ -208,7 +208,7 @@ React’s source code has evolved significantly through its main versions, each 
 #### Repository Statistics
 
 - **Lines of code:** ~200,000+  
-- **Primary languages:** JavaScript, TypeScript, and some C++ for performance-critical parts. 
+- **Primary languages:** JavaScript, TypeScript, and some C++ for performance-critical parts.
 - **Stars**: 241,000+
 - **Forks**: 49.9k+
 - **Activity level:** multiple commits weekly
@@ -221,7 +221,6 @@ React’s source code has evolved significantly through its main versions, each 
 ### Main technical changes over time
 
 React has evolved significantly since its release in **2013**, introducing new rendering models, APIs, and performance architectures.  
-This document provides a detailed, chronological overview.
 
 #### Initial Release (v0.3–0.9)
 
@@ -232,9 +231,6 @@ This document provides a detailed, chronological overview.
 - **JSX** syntax proposal  
 - One-way data flow “props → UI”
 
-**Impact:**  
-Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS digest cycles.
-
 #### 2014–2015 – React 0.12 → 0.14
 
 **2014 (0.12–0.13)**
@@ -242,13 +238,13 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 - Stability improvements.
 - Better support for large apps.
 
-**October 2015 – React 0.14**
+**2015 – React 0.14**
 
 - Introduced `react-dom` package.
 - Strengthened component model.
 - Legacy context API introduced.
 
-#### April 2016 – React 15.0
+#### 2016 – React 15.0
 
 **Key Points:**  
 
@@ -270,7 +266,7 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 
 - **Error Boundaries**  
 - **Portals**  
-- **Fragments** 
+- **Fragments**  
 - Better server-side rendering
 
 #### 2018 – React 16.x Updates
@@ -294,10 +290,6 @@ Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS dig
 - **JSX syntax**  
 - One-way data flow “props → UI”
 
-**Impact:**  
-
-Revolutionized how UIs are built compared to jQuery, Backbone, and AngularJS digest cycles.
-
 **Sources:**  
 -[React version history](https://en.wikipedia.org/wiki/React_(software))  
 -[React official documentation](https://react.dev)  
@@ -313,7 +305,7 @@ A major shift came with Fiber, adding an asynchronous scheduler, resilient error
 Functional expansion followed with Hooks, moving stateful logic into pure functions and eliminating reliance on class components.
 Later versions consolidated concurrent rendering, automatic batching, and server-side execution paths that offload computation from the client.
 
-sources: 
+sources:  
 [React v16.0 dev blog](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)
 [React v19 dev blog](https://react.dev/blog/2024/12/05/react-19)
 [Introduction aux Hooks](https://fr.legacy.reactjs.org/docs/hooks-intro.html)
