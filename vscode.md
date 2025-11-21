@@ -208,8 +208,7 @@ The evolution of Visual Studio Code’s source code, as tracked by platforms suc
         - Integration of **AI-assisted coding tools**  
     - The continuous increase in **code complexity and functionality** demonstrates the adaptability and maturity of the project in addressing modern software development needs.
 
-- **Summary:**  
-    OpenHub’s data confirms Visual Studio Code as a **leading open-source editor**, supported by a vibrant ecosystem and **constant innovation** through active community contributions.
+[openhub](https://www.openhub.net)
 
 ### Main technical changes over time
 
@@ -289,7 +288,45 @@ All these functional evolutions make VS Code increasingly modular, powerful, and
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+VS Code follows a very regular monthly release cycle. In other words, the team ships a new stable version roughly every four weeks.
+
+Their month is organized into a predictable rhythm:
+
+- **Week 1:** They plan the upcoming iteration and clean up technical debt.
+
+- **Weeks 2–3:** Most of the development happens here new features, improvements, and ongoing work.
+
+- **Week 4 (called the “Endgame”):** This week is dedicated to stabilizing the product, fixing major issues, testing, and preparing the release.
+
+On top of that, they publish Insiders builds every day, so changes are constantly tested by the community before the stable version comes out.
+
+Overall, the development cycle is short, fast, and steady — about one month per release.
+
+#### Can the project’s development process be considered Agile? Why?
+
+This development cycle is considered agile. Here’s why:
+
+  - They use short, repeatable iterations (one month), very similar to Agile sprints.
+
+  - Each cycle starts with planning, where they discuss what will be worked on next.
+
+  - They rely heavily on continuous integration and continuous delivery, because new builds are produced frequently, often daily.
+
+  - The team constantly takes into account community feedback from GitHub issues, which helps them refine or prioritize work.
+
+  - Their “Endgame” week functions like an Agile stabilization and review phase, focusing on testing and quality.
+
+  - The overall approach is iterative and flexible, adjusting to issues and user needs rather than following a rigid long-term plan.
+
+Even though they don’t follow a textbook version of Scrum or Kanban, their workflow clearly embodies the values and habits of Agile development.
+
+***Sources***
+ [Development Process (GitHub)](https://github.com/microsoft/vscode/wiki/Development-Process)
+ [Monthly Release Notes](https://code.visualstudio.com/updates)
+ [VS Code Roadmap](https://github.com/microsoft/vscode/wiki/Roadmap)
+
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 
 ### Who decides what's in a release ?
