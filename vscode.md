@@ -306,21 +306,21 @@ Overall, the development cycle is short, fast, and steady — about one month pe
 
 #### Can the project’s development process be considered Agile? Why?
 
-This development cycle is considered agile. Here’s why:
+- **Agile Development Characteristics**
 
-    - They use short, repeatable iterations (one month), very similar to Agile sprints.
+    - Use of short, repeatable **one-month iterations**, functioning similarly to Agile sprints and enabling continuous progress.
 
-    - Each cycle starts with planning, where they discuss what will be worked on next.
+    - Each development cycle begins with a **planning phase**, where the team defines priorities and selects the work for the upcoming iteration.
 
-    - They rely heavily on continuous integration and continuous delivery, because new builds are produced frequently, often daily.
+    - Strong reliance on **continuous integration and continuous delivery (CI/CD)** practices, with frequent builds—often daily—ensuring rapid validation and deployment of changes.
 
-    - The team constantly takes into account community feedback from GitHub issues, which helps them refine or prioritize work.
+    - Continuous incorporation of **community feedback** gathered through GitHub issues, allowing the team to refine features, reprioritize tasks, and quickly address user needs.
 
-    - Their “Endgame” week functions like an Agile stabilization and review phase, focusing on testing and quality.
+    - A dedicated **“Endgame” stabilization phase** at the end of each iteration, focused on testing, bug fixing, and ensuring overall software quality.
 
-    - The overall approach is iterative and flexible, adjusting to issues and user needs rather than following a rigid long-term plan.
+    - An **iterative and adaptable workflow**, where the team adjusts to bugs, issues, and evolving requirements instead of following a rigid long-term plan.
 
-Even though they don’t follow a textbook version of Scrum or Kanban, their workflow clearly embodies the values and habits of Agile development.
+All these practices reflect the principles of Agile development, even if the project does not strictly follow a formal methodology such as Scrum or Kanban.
 
 ***Sources***
  [Development Process (GitHub)](https://github.com/microsoft/vscode/wiki/Development-Process)
