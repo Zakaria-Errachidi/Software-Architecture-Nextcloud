@@ -302,7 +302,7 @@ Their month is organized into a predictable rhythm:
 
 On top of that, they publish Insiders builds every day, so changes are constantly tested by the community before the stable version comes out.
 
-Overall, the development cycle is short, fast, and steady — about one month per release.
+Overall, the development cycle is short, fast, and steady about one month per release.
 
 #### Can the project’s development process be considered Agile? Why?
 
