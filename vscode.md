@@ -327,7 +327,7 @@ All these practices reflect the principles of Agile development, even if the pro
  [Monthly Release Notes](https://code.visualstudio.com/updates)
  [VS Code Roadmap](https://github.com/microsoft/vscode/wiki/Roadmap)
 
-### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
 Visual Studio Code provides a special version called the Insiders build, which serves as an intermediate development release updated very frequently, usually daily.
 
