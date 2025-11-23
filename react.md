@@ -316,7 +316,10 @@ Later versions consolidated concurrent rendering, automatic batching, and server
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?  
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+Based on the previous study, we can conclude that there is a diversity in the frequency of update releases within React depending on the release type:  
+Minor versions are, on average, released once or several times a year, and they generally offer new features or improvements.  
+Major versions, on the other hand, are much rarer: new major versions appear every 1 to 2 years. Indeed, the developers of this software are trying to reduce the effort required to benefit from new features.  
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
