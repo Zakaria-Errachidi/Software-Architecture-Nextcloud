@@ -181,7 +181,16 @@ Continued improvements such as expanded GEGL features, new tools, and better per
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+GIMP does not follow a fixed time-boxed release cycle. Instead, releases occur when major features are ready and stable. The developers explicitly state that GIMP uses a time-flexible milestone-based release system rather than a strict schedule.
+[about gimp](https://www.gimp.org/about/)
+
+The development model is openly community-driven: contributors submit patches, translations, bug reports and plugin code, and these are reviewed by maintainers through the public GitLab instance.
+[gitlab gnome/gimp](https://gitlab.gnome.org/GNOME/gimp)
+
+Because development is iterative, incremental, community-collaborative, and centered around milestone features rather than long-term waterfall planning, it can be considered partially agile, even if it doesn’t follow a formal Agile methodology like Scrum or Kanban. The project reflects agile characteristics such as continuous contribution, iterative improvements, and public issue tracking—but without fixed sprints or release dates.
+[gnome developers](https://developer.gnome.org/)
 
 ### Availability of Intermediate and Development Releases in GIMP
 
