@@ -114,6 +114,7 @@ Community contributions include bug reporting, translations, tutorials, plugin d
 ### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 
 According to the project’s stats on Open Hub:
+
   • The project has had 56,252 commits by 870 contributors and covers about 913,690 lines of code.
   • In the last 12 months (Nov 2024 – Nov 2025), there were 2,709 commits and ~100 contributors (up ~8 % commits, ~25 % contributors).
   • Main language: C (~95 %) with some others. Managed under Git and hosted via the GNOME/GitLab infrastructure.
@@ -181,7 +182,42 @@ Continued improvements such as expanded GEGL features, new tools, and better per
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+
+### Availability of Intermediate and Development Releases in GIMP
+
+GIMP provides **intermediate and development releases** for testing
+purposes, including **release candidates (RCs)** and **nightly
+development builds**.
+
+## Release Candidates (RCs)
+
+GIMP frequently publishes release candidates before major releases to
+allow community testing.
+
+Examples:
+
+-   **GIMP 3.0 RC1** -- released on *November 6, 2024*.\
+-   **GIMP 3.0 RC2** -- released on *December 27, 2024*.\
+-   **GIMP 3.0 RC3** -- released on *February 10, 2025*.
+
+These RC versions are explicitly intended for users to test new features
+and report issues before the final release.
+
+## Nightly / Development Builds
+
+GIMP also provides **nightly development builds**, generated
+automatically through their Continuous Integration pipeline.
+
+These builds:
+
+-   Are available on the **Development Downloads** page.\
+-   Are **unstable** and intended for **testing only**, not production
+    use.\
+-   Contain work‑in‑progress features that may change before release.
+
+[gimp1](https://www.gimp.org/news/2025/02/10/gimp-3-0-RC3-released/)
+[gimp2](https://www.gimp.org/downloads/devel/)
+
 ### Who decides what's in a release?
 There is a “Maintainer Corner” page on GIMP’s developer site that explains that maintainers have important responsibilities such as deciding the version, managing dependencies, API versions, making releases, etc.
 They also manage the development milestones and the NEWS file, which is used to write the release notes.  
