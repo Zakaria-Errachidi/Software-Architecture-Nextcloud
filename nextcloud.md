@@ -411,7 +411,7 @@ So even if Nextcloud doesn’t officially follow a strict Scrum framework, its w
 
 So the development cycle is regular and quite fast, with one big yearly update and continuous maintenance throughout the year.
 
-### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
 Nextcloud provides **intermediate or development releases** so that developers, testers, and the community can try out new features, find bugs, and give feedback **before the official release**. These releases are **not recommended for production use**.
 
@@ -438,7 +438,8 @@ Nextcloud provides **intermediate or development releases** so that developers, 
 - Occasionally provided for **app developers** or testers to check upcoming changes in features or APIs.
 - **Purpose:** Helps developers **prepare their apps** for the next Nextcloud version.
 
-**Sources:**  
+**Sources:** 
+ 
 - [Nextcloud release channels and how to track them](https://nextcloud.com/blog/nextcloud-release-channels-and-how-to-track-them/)  
 
 ## Who decides what's in a release?
