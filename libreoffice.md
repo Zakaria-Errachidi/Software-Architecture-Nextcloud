@@ -268,9 +268,10 @@ Sources:
 - [The Document Foundation Wiki - LibreOffice](https://wiki.documentfoundation.org/Development/GetInvolved)
 - [Conference LibreOffice](https://conference.libreoffice.org/assets/Conference/Almeria/agilelo.pdf)
 
-
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+
 ### Who decides what's in a release?
+
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
