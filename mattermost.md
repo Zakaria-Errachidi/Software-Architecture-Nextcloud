@@ -214,7 +214,30 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+Mattermost does provide intermediate development releases for testing purposes, but in a structured and controlled way.
+
+#### Release Candidates (RC)
+Before major or security releases are finalized, Mattermost publishes release candidates (RC). These RC builds allow administrators to:
+- test upcoming changes
+- validate compatibility in their environments
+- report problems before the final version is released
+This makes RCs the main publicly available “testing” builds.
+
+#### Extended Support Releases (ESR)
+Mattermost also offers Extended Support Releases, which are long-term stable versions with:
+- fewer updates
+- security and major bug fixes backported over a longer period
+These ESR versions are not development builds, but they allow organizations to plan upgrades and test new ESRs before the older one reaches end of life. This makes RCs the main publicly available “testing” builds.
+
+#### No public nightly builds for the server
+Mattermost does not provide nightly or continuous development snapshots of the server to the public, unlike some open-source projects that publish experimental builds every night.
+Monthly feature releases and RCs are the main way users can test upcoming changes.
+
+#### Desktop application
+For the Desktop app, development builds are made available (e.g., nightly or pre-release versions), so power users can test new features earlier.
+
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
