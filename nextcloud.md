@@ -1,6 +1,6 @@
 # Nextcloud
 
-_Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud_
+*Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud*
 
 ## Context
 
@@ -434,8 +434,12 @@ Nextcloud provides **intermediate or development releases** so that developers, 
 - Occasionally provided for **app developers** or testers to check upcoming changes in features or APIs.
 - **Purpose:** Helps developers **prepare their apps** for the next Nextcloud version.
 
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+**Sources:**  
+- [Nextcloud release channels and how to track them](https://nextcloud.com/blog/nextcloud-release-channels-and-how-to-track-them/)  
+
+## Who decides what's in a release?
+
+## Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
 
