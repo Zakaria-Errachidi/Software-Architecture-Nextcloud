@@ -357,6 +357,7 @@ You keep authorship, since the project is released under MIT, but Meta manages t
 Sources: 
 https://legacy.reactjs.org/docs/how-to-contribute.html
 https://code.facebook.com/cla
+
 ## Contributing to the software
 
 *There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
