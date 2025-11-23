@@ -1,25 +1,87 @@
-# Software name
+# GIMP (GNU Image Manipulation Program)
 
-> This work assumes that the open source software is also
-> openly developed, which means that the software under development,
-> the current issues, ideally the road map, are available to anybody
-> interested (so the project is hosted on a platform such as github or gitlab).
+[GIMP](https://gitlab.gnome.org/GNOME/gimp)
 
-*name of the students working on that analysis.*
+*Er Rabhi Ilies,Ouzani Mohamed,Berrah Yacine, Oulamara Amayas.*
 
 ## Context
 
-- What is the purpose of the software?
-- What are the main technologies used?
-- Approximate number of users (if possible)
-- Success story: one particularly successful use of the software
+### What is the purpose of the software?
+
+It is a free and open-source software for photo editing, image composition, and digital artwork creation. It allows users to edit photos, create drawings, make photo montages, and produce graphic elements for the web or print.
+It is the free and open-source alternative to Adobe Photoshop.
+GIMP is used by graphic designers, photographers, illustrators, and developers alike for image processing.
+
+[gimp](https://www.gimp.org/downloads)
+
+### What are the main technologies used?
+
+It is mainly written in the C programming language, with additional support for Python, Scheme, Script-Fu, and Perl.
+The graphical interface is built using GTK (GIMP Toolkit).
+Supported platforms include Windows, macOS, and Linux.
+
+Sources : [developer](https://developer.gimp.org/resource/writing-a-plug-in/index.html) / [wikipedia](https://fr.wikipedia.org/wiki/GDK) / [gimp](https://www.gimp.org/downloads/)
+
+### Approximate number of users (if possible)
+
+The total number of GIMP (GNU Image Manipulation Program) users is not officially documented. However, according to **Open Hub**, the GIMP project has **4 586 registered users** ([Open Hub, 2025](https://openhub.net.com)).
+
+Furthermore, according to **ElectroIQ**, more than **1,800 companies** use GIMP, although this figure only reflects professional usage and does not account for individual adoption ([ElectroIQ, 2025](https://electroiq.com/stats/photoshop-vs-gimp-statistics.com)).
+
+Therefore, based on the available data, individual usage of GIMP could amount to **tens or even hundreds of thousands of users**, but no official statistics confirm this figure. These estimates nevertheless illustrate the software’s importance and widespread adoption in the field of digital image editing and creation.
+
+### Success story: one particularly successful use of the software
+
+- GIMP has been widely adopted by professionals and independent creators.
+For example, Carl Hermansen, a designer and business manager, shared how GIMP allowed him to create graphic materials for brands, social media ads, logos, banners, websites, clothing, skateboard decks, photo albums, floor plans, event posters, business cards, portfolios, coupons, ‘open/closed’ signs, and much more.
+He emphasizes that GIMP allowed him to stay creative while balancing his business responsibilities and that he was able to turn his artistic interests into income — a step he might not have taken if he had to purchase a MacBook and the full Adobe suite.He also credits GIMP with introducing him to the world of free software, despite having no background in computer science or programming.He even conducted basic GIMP tutorials for friends, including a real estate agent seeking to improve social media presence, an event coordinator for Engineers Without Borders, and a retail manager who uses it daily to update product information and signage.
+[opensource](https://opensource.com/article/17/6/gimp-10-ways)
 
 ## Stakeholders
 
-- Who initiated the project?
-- Who are the main current contributors?
-- Who are the main users?
-- How is organized the community? (forums, mailing list, web site, etc)
+### Who initiated the project?
+
+The project was initiated in 1995 by Spencer Kimball and Peter Mattis, two students from the University of California, Berkeley.
+They created GIMP as a free and open-source alternative to commercial image editing software such as Adobe Photoshop.
+The project later became part of the GNU Project and is officially known as the GNU Image Manipulation Program.
+[wikipedia](https://en.wikipedia.org/wiki/GIMP)
+
+### Who are the main current contributors?
+
+The main contributors to GIMP are volunteer developers and long-time members of the GIMP development team. The project is also supported by the GNOME Foundation and the GNU Project, which provide infrastructure and governance.
+
+Notable long-term contributors include:
+
+- Michael Natterer (mitch) — Core developer and long-time maintainer.
+- Jehan Pagès — Core developer and project coordinator.
+- Øyvind Kolås — Developer of the GEGL library, which powers GIMP’s image processing engine.
+
+These contributors, along with many others from the open-source community, continue to develop and maintain GIMP as a free and open-source graphics editor.
+
+Sources : [Gimp authors](https://www.gimp.org/about/authors.html) / [Gimp and GEGL in 2019](https://www.gimp.org/news/2020/01/04/gimp-and-gegl-in-2019/)
+
+### Who are the main users?
+
+The main users of GIMP are:
+
+- **Graphic designers and digital artists** who use it for photo editing, compositing, and digital art.
+- **Photographers** for color correction, retouching, and image manipulation.
+- **Web designers** for creating icons, UI elements, and web graphics.
+- **Educators and students** using GIMP as a free alternative to paid software for learning image editing.
+- **Open-source enthusiasts** who support free software ecosystems.
+[retouchinglabs](https://retouchinglabs.com/gimp-review)
+
+### How is organized the community? (forums, mailing list, web site, etc)
+
+The GIMP community is highly active and globally distributed. It is organized through several platforms:
+Official website for news, documentation, and downloads → gimp.org
+Discussion forums and chats:
+GIMP Discourse Forum (main community hub)
+Matrix/IRC channels for developers and users
+Discord and social media channels for real-time discussions
+Mailing lists: formerly used, but discontinued in October 2022 and replaced by modern discussion forums.
+Community contributions include bug reporting, translations, tutorials, plugin development, and artwork.
+[gimp](https://www.gimp.org/discuss.html)
 
 ## Evolution of the project
 
