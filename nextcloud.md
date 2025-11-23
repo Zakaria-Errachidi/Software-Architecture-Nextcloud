@@ -214,7 +214,7 @@ Even though Nextcloud is relatively recent (launched in 2016 as a fork of ownClo
 #### **1. Codebase Growth**
 
 According to OpenHub, Nextcloud has **over 9 million lines of code** across its repositories (server + apps).  
-_(Approximation based on aggregated repositories tracked on OpenHub)_
+*(Approximation based on aggregated repositories tracked on OpenHub)*
 
 The codebase has grown steadily every year, particularly due to:
 
@@ -416,21 +416,25 @@ So the development cycle is regular and quite fast, with one big yearly update a
 Nextcloud provides **intermediate or development releases** so that developers, testers, and the community can try out new features, find bugs, and give feedback **before the official release**. These releases are **not recommended for production use**.
 
 #### 1. Daily / Nightly Builds
+
 - Automatically generated **every day** from the latest Nextcloud code.
 - Include the **very latest features and fixes**, but may contain bugs.
 - **Purpose:** Allows developers and testers to **see upcoming features** and test them early.
 - **Not recommended** for production systems.
 
 #### 2. Beta Releases
+
 - Released during the development phase of a new major version (about 10 weeks before final release).
 - More stable than nightly builds, but still **pre-release versions**.
 - **Purpose:** Community members can **test features, report bugs, and improve the final release**.
 
 #### 3. Release Candidates (RCs)
+
 - Versions that are **almost ready for the final release**, coming after betas.
 - **Purpose:** Catch **last-minute bugs or issues** before the stable release.
 
 #### 4. Milestones / Pre-releases
+
 - Occasionally provided for **app developers** or testers to check upcoming changes in features or APIs.
 - **Purpose:** Helps developers **prepare their apps** for the next Nextcloud version.
 
