@@ -57,13 +57,14 @@ Sources: [Mattermost's official website](https://mattermost.com/open-source/)
 
 ### Who are the main current contributors?
 
-According to the public contribution stats on the official Mattermost GitHub organization, the main current contributors are overwhelmingly engineers employed by Mattermost Inc. The top committers in the last 12 months (commits, PRs, reviews) are almost exclusively members of the core product engineering team at Mattermost Inc. (i.e. people who appear in GitHub with “@mattermost.com” addresses).
-Individual external volunteers continue to exist but they represent a small minority of code volume compared to the internal team. This confirms that the center of contribution today is the company behind the project itself, Mattermost Inc., who maintain the bulk of development, code review and release engineering. \
+According to the public contribution stats on the official Mattermost GitHub organization, the main current contributors are overwhelmingly engineers employed by Mattermost Inc. The top committers in the last 12 months (commits, PRs, reviews) are almost exclusively members of the core product engineering team at Mattermost Inc. (i.e. people who appear in GitHub with “@mattermost.com” addresses). \
+Individual external volunteers continue to exist but they represent a small minority of code volume compared to the internal team. This confirms that the center of contribution today is the company behind the project itself, Mattermost Inc., who maintain the bulk of development, code review and release engineering.
+
 Source : [Mattermost GitHub](https://github.com/mattermost/mattermost)
 
 ### Who are the main users?
 
-Statistically the companies that use Mattermost more are in the Information Technology and Services industry (27%) or in the Computer Software industry (16%), have between 50 and 200 employees (22%) followed by compagnies who have between 10 and 50 employees and compagnies who have more than 10000 (both at 16%), most of them have between 10 and 50 million dollars or between 1 and 10 million dollars in revenue (both 21%) and not so far behind are compagnies who have more than 1 billions in revenues (20%) they are mostly based, and by a large margin, in the USA (38%) and the second country they are most based in is France (11%).
+Statistically the companies that use Mattermost more are in the Information Technology and Services industry (27%) or in the Computer Software industry (16%), have between 50 and 200 employees (22%) followed by companies who have between 10 and 50 employees and companies who have more than 10000 (both at 16%), most of them have between 10 and 50 million dollars or between 1 and 10 million dollars in revenue (both 21%) and not so far behind are companies who have more than 1 billions in revenues (20%) they are mostly based, and by a large margin, in the USA (38%) and the second country they are most based in is France (11%).
 
 Source : [enlyft](https://enlyft.com/tech/products/mattermost)
 

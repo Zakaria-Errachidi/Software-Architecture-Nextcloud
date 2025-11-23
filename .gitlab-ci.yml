@@ -4,9 +4,9 @@ variables:
 
 default:
   tags: 
-    - k8s-etu
+    - k8s-cril
   image: 
-    name: registry.etu-k8s.lan/docker-hub/danteev/texlive
+    name: registry.cril-k8s.lan/docker-hub/danteev/texlive
 
 stages:
   - test
@@ -14,7 +14,7 @@ stages:
   - deploy
 
 cspell_duplicates:
-  image: registry.etu-k8s.lan/docker-hub/leberre/java11gccpython
+  image: registry.cril-k8s.lan/docker-hub/leberre/java11gccpython
   stage: test
   script:
     - python3 find_duplicates.py cspell.json
@@ -23,7 +23,7 @@ cspell_duplicates:
   allow_failure: true
 
 orthographe:
-  image: registry.etu-k8s.lan/docker-hub/dleberre/cspellfr:1.0
+  image: registry.cril-k8s.lan/docker-hub/dleberre/cspellfr:1.0
   stage: test
   script: 
     - cspell --config cspell.json -e **/forgehowto.md -e **/README.md -e **/title.md -e **/intro.md *.md
@@ -33,7 +33,7 @@ orthographe:
   allow_failure: true
   
 linter:
-  image: registry.etu-k8s.lan/docker-hub/tmknom/markdownlint
+  image: registry.cril-k8s.lan/docker-hub/tmknom/markdownlint
   stage: test
   before_script:
     - 'if [ -z "$LINTER_DEST" ]; then export LINTER_DEST="gimp.md godot.md libreoffice.md mattermost.md monogame.md nextcloud.md odoo.md react.md scratch.md vscode.md"; fi'
