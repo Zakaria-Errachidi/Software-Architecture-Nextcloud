@@ -218,8 +218,8 @@ These builds:
 [gimp1](https://www.gimp.org/news/2025/02/10/gimp-3-0-RC3-released/)
 [gimp2](https://www.gimp.org/downloads/devel/)
 
-
 ### Who decides what's in a release?
+
 There is a “Maintainer Corner” page on GIMP’s developer site that explains that maintainers have important responsibilities such as deciding the version, managing dependencies, API versions, making releases, etc.
 They also manage the development milestones and the NEWS file, which is used to write the release notes.  
 GIMP being a free and open‑source project allows much of the code coming from volunteer contributors. In its FAQ, GIMP states: “we are a diverse group of volunteers from all over the world.”  
