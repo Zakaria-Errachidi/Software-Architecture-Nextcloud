@@ -331,7 +331,8 @@ Yes, the React development process can be considered Agile, as it adheres closel
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
-Yes. React provides several intermediate and development releases to allow early testing of new features. These include **nightly builds**, **canary versions**, **release candidates (RC)**, and **experimental builds**.  
+Yes. React provides several intermediate and development releases to allow early testing of new features. These include **nightly builds**, **canary versions**, **release candidates (RC)**, and **experimental builds**.
+  
 They are available through npm prerelease tags and GitHub CI artifacts, and are used to detect regressions, test upcoming APIs, and ensure ecosystem compatibility.
 
 **Sources:**  
