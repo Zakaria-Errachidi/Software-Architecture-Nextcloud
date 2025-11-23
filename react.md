@@ -332,12 +332,12 @@ Yes, the React development process can be considered Agile, as it adheres closel
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
 Yes. React provides several intermediate and development releases to allow early testing of new features. These include **nightly builds**, **canary versions**, **release candidates (RC)**, and **experimental builds**.
-  
+
 They are available through npm prerelease tags and GitHub CI artifacts, and are used to detect regressions, test upcoming APIs, and ensure ecosystem compatibility.
 
 **Sources:**  
 [React GitHub Repository](https://github.com/facebook/react) |  
-[React Documentation – Release Channels](https://react.dev) |  
+[React Documentation](https://react.dev) |  
 [OpenHub React](https://openhub.net/p/facebook-react)
 
 ### Who decides what's in a release?  
@@ -356,16 +356,15 @@ So, both the React core team and the broader community participate, but the core
 [Legacy Reactjs](https://legacy.reactjs.org/docs/how-to-contribute.html)
 
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
-
-Yes. Contributing to React requires signing a Contributor License Agreement.
+Yes. Contributing to React requires signing a Contributor License Agreement. 
 Meta controls this Contributor License Agreement through its own centralized portal.
 
-For intellectual property:  
+For intellectual property:
 Signing the CLA grants Meta broad rights to use your contribution so it can be merged into React.
 You keep authorship, since the project is released under MIT, but Meta manages the project and the IP flow centrally.
 
-**Sources:**  
-[Legacy Reactjs](https://legacy.reactjs.org/docs/how-to-contribute.html)  
+Sources: 
+[Legacy Reactjs](https://legacy.reactjs.org/docs/how-to-contribute.html)
 [Cla](https://code.facebook.com/cla)
 
 ## Contributing to the software
