@@ -214,14 +214,17 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
 Mattermost does provide intermediate development releases for testing purposes, but in a structured and controlled way.
 
 #### Release Candidates (RC)
 
 Before major or security releases are finalized, Mattermost publishes release candidates (RC). These RC builds allow administrators to:
+
 - test upcoming changes
 - validate compatibility in their environments
 - report problems before the final version is released
+
 This makes RCs the main publicly available “testing” builds.
 
 #### Extended Support Releases (ESR)
@@ -229,7 +232,7 @@ This makes RCs the main publicly available “testing” builds.
 Mattermost also offers Extended Support Releases, which are long-term stable versions with:
 
 - fewer updates
-- security and major bug fixes backported over a longer period
+- security and major bug fixes retroported over a longer period
 
 These ESR versions are not development builds, but they allow organizations to plan upgrades and test new ESRs before the older one reaches end of life. This makes RCs the main publicly available “testing” builds.
 
