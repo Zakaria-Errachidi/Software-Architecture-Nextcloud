@@ -355,8 +355,8 @@ Signing the CLA grants Meta broad rights to use your contribution so it can be m
 You keep authorship, since the project is released under MIT, but Meta manages the project and the IP flow centrally.
 
 Sources: 
-https://legacy.reactjs.org/docs/how-to-contribute.html
-https://code.facebook.com/cla
+[Legacy Reactjs](https://legacy.reactjs.org/docs/how-to-contribute.html)
+[Cla](https://code.facebook.com/cla)
 
 ## Contributing to the software
 
