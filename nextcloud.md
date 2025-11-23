@@ -381,9 +381,8 @@ Over time, Nextcloud’s functional evolution has been marked by:
 
 ## Development process
 
-_The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site._
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
   Nextcloud releases one major version every year (called “Hub”), usually around spring or summer.
   Between these major releases, the project also provides:
 
@@ -412,7 +411,7 @@ So even if Nextcloud doesn’t officially follow a strict Scrum framework, its w
 
 So the development cycle is regular and quite fast, with one big yearly update and continuous maintenance throughout the year.
 
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
