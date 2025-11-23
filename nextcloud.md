@@ -438,8 +438,8 @@ Nextcloud provides **intermediate or development releases** so that developers, 
 - Occasionally provided for **app developers** or testers to check upcoming changes in features or APIs.
 - **Purpose:** Helps developers **prepare their apps** for the next Nextcloud version.
 
-**Sources:** 
- 
+**Sources:**
+
 - [Nextcloud release channels and how to track them](https://nextcloud.com/blog/nextcloud-release-channels-and-how-to-track-them/)  
 
 ## Who decides what's in a release?
