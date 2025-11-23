@@ -69,7 +69,6 @@ Sources: [https://mattermost.com/open-source/](https://mattermost.com/open-sourc
 - Evolution of the source code (using sites like [openhub](https://www.openhub.net))
 - Main technical changes over time
 
-
 Sources: [Mattermost's official website](https://mattermost.com/open-source/)
 
 ### Who are the main current contributors?
@@ -208,7 +207,6 @@ Sources: [mattermost site web](https://docs.mattermost.com/product-overview/matt
 
 Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
 
-
 ## Development process
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
@@ -219,6 +217,7 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 Mattermost does provide intermediate development releases for testing purposes, but in a structured and controlled way.
 
 #### Release Candidates (RC)
+
 Before major or security releases are finalized, Mattermost publishes release candidates (RC). These RC builds allow administrators to:
 - test upcoming changes
 - validate compatibility in their environments
@@ -226,16 +225,21 @@ Before major or security releases are finalized, Mattermost publishes release ca
 This makes RCs the main publicly available “testing” builds.
 
 #### Extended Support Releases (ESR)
+
 Mattermost also offers Extended Support Releases, which are long-term stable versions with:
+
 - fewer updates
 - security and major bug fixes backported over a longer period
+
 These ESR versions are not development builds, but they allow organizations to plan upgrades and test new ESRs before the older one reaches end of life. This makes RCs the main publicly available “testing” builds.
 
 #### No public nightly builds for the server
+
 Mattermost does not provide nightly or continuous development snapshots of the server to the public, unlike some open-source projects that publish experimental builds every night.
 Monthly feature releases and RCs are the main way users can test upcoming changes.
 
 #### Desktop application
+
 For the Desktop app, development builds are made available (e.g., nightly or pre-release versions), so power users can test new features earlier.
 
 - Who decides what's in a release?
