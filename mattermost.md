@@ -196,7 +196,15 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 - Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+A [contributor license agreement](https://spinpunch.wufoo.com/forms/r3z8zqm0ew6pcc) is required to be signed before contributing to Mattermost's codebase, like many open-source projects, in order to protect both the company behind the project and the contributor. The Intellectual Property of Mattermost is managed by the eponymous organization "Mattermost, Inc.".
+
+Sources :
+
+- [Mattermost's developer documentation](https://developers.mattermost.com/contribute/expectations/)
+- [Mattermost's contributor agreement](https://mattermost.com/mattermost-contributor-agreement/)
 
 ## Contributing to the software
 
