@@ -331,6 +331,77 @@ Yes, the React development process can be considered Agile, as it adheres closel
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
+React provides several intermediate and development release channels to allow developers to test upcoming features, validate architectural changes, and provide early feedback before stable versions are published.  
+These releases play a crucial role in React’s long-term evolution, enabling experimentation at scale across Meta’s products and the broader open-source ecosystem.
+
+React’s prerelease builds are maintained openly on **GitHub**, under the [facebook/react](https://github.com/facebook/react) repository, and are distributed via npm and CI artifacts for testing purposes.
+
+#### Types of Development Releases
+
+React uses multiple release channels, each designed for different testing scenarios:
+
+- **Nightly Builds**:  
+  Automatically generated from the main branch every day.  
+  Ideal for testing the effect of very recent commits, identifying regressions, and validating internal renderer changes.
+
+- **Canary Releases**:  
+  Used to collaborate closely with framework partners (Next.js, Remix, Expo) to test experimental features such as React Server Components and advanced concurrency models.  
+  Allow gradual adoption before APIs become stable.
+
+- **Release Candidates (RC)**:  
+  Pre-stable versions created before a major or minor release.  
+  Useful for real-world testing in production-like environments.
+
+- **Experimental Builds**:  
+  Contain prototypes of features still under design (e.g., early Suspense drafts, caching layers).  
+  APIs are not final and may change or be removed.
+
+- **Prerelease Tags (alpha, beta)**:  
+  Temporary intermediary phases used during the development of major architectural updates (e.g., React Fiber, Hooks, Concurrent Rendering).
+
+#### Purpose and Use Cases
+
+These development builds exist for several technical reasons:
+
+  Early detection of bugs, regressions, and performance drops.  
+  Allowing maintainers of major libraries (Redux, React Router, Zustand, etc.) to evaluate breaking changes before stable publication.  
+  Real-world testing of new architectural components such as Concurrent React, Fiber scheduling, and Server Components.  
+  Feedback from the community to refine specifications via the React RFC process.  
+  Ensuring compatibility across React’s vast ecosystem of frameworks and tooling.
+
+React’s release strategy is built around safe, incremental adoption, enabling developers to test innovation without disrupting production systems.
+
+#### Access and Distribution Channels
+
+Development releases can be accessed through:
+
+- **npm prerelease tags**, for example:  
+  - `react@next`  
+  - `react@experimental`  
+  - `react@rc`
+- **GitHub Actions artifacts**, generated automatically during CI.  
+- **Partner framework canary channels**, used for early integration testing.  
+- **React Working Group & RFCs**, which explain upcoming changes in detail.
+
+These channels ensure full transparency during React’s development cycle.
+
+#### Tracking Activity and Stability
+
+The activity around React’s prerelease channels reflects its high-velocity development workflow:
+
+- Frequent updates and merges in the main branch.  
+- Continuous Integration pipelines testing all builds (stable, experimental, nightly).  
+- Detailed changelogs accompanying RC versions.  
+- Open discussions and proposals on the React RFC repository.
+
+React’s development releases are an essential part of its stability and long-term evolution.
+
+### Sources  
+[React GitHub Repository](https://github.com/facebook/react) |  
+[React Documentation](https://react.dev/reference/react) |  
+[OpenHub React](https://openhub.net/p/facebook-react) |  
+[React RFCs](https://github.com/reactjs/rfcs)
+
 ### Who decides what's in a release?  
 
 React’s development is open on **GitHub**: both the core team and external contributors submit pull requests, and all go through the same review process.
