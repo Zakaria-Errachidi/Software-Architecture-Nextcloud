@@ -208,7 +208,7 @@ The evolution of Visual Studio Code’s source code, as tracked by platforms suc
         - Integration of **AI-assisted coding tools**  
     - The continuous increase in **code complexity and functionality** demonstrates the adaptability and maturity of the project in addressing modern software development needs.
 
-[openhub](https://www.openhub.net)
+***Source***: [openhub](https://www.openhub.net)
 
 ### Main technical changes over time
 
@@ -322,7 +322,7 @@ Overall, the development cycle is short, fast, and steady about one month per re
 
 All these practices reflect the principles of Agile development, even if the project does not strictly follow a formal methodology such as Scrum or Kanban.
 
-***Sources***
+***Sources***:
  [Development Process (GitHub)](https://github.com/microsoft/vscode/wiki/Development-Process)
  [Monthly Release Notes](https://code.visualstudio.com/updates)
  [VS Code Roadmap](https://github.com/microsoft/vscode/wiki/Roadmap)
@@ -353,7 +353,7 @@ Replacement of Traditional Nightly Builds
 
 The Insiders build replaces traditional nightly builds by offering a more integrated and convenient update and configuration system.
 
-***Sources:***
+***Sources***:
 [Introduction to the Insiders build](https://code.visualstudio.com/blogs/2016/02/01/introducing_insiders_build)
 [Official FAQ about Insiders builds](https://code.visualstudio.com/docs/supporting/FAQ#_insiders-build)
 
@@ -386,7 +386,7 @@ By signing the **CLA**, you grant **Microsoft** and its affiliates **legal right
 
 The official **Microsoft Contribution License Agreement** can be found in the **PDF linked below**. This is the **legal document** you would sign when contributing code to **Visual Studio Code**, and it outlines all the **rights and obligations** described above.
 
-***Sources***
+***Sources***:
  [Microsoft Contribution License Agreement PDF](https://opensource.microsoft.com/pdf/microsoft-contribution-license-agreement.pdf)
  [Visual Studio Code Contributor License Agreement Wiki](https://github.com/microsoft/vscode/wiki/Contributor-License-Agreement)
 
