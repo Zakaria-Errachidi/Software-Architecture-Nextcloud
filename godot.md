@@ -1,4 +1,4 @@
-# Godot Engine
+    # Godot Engine
 
 *Nathan Fastyn, Whitney Wable, Laura Yapo, Thomas Dubleumortier.*
 
@@ -238,10 +238,17 @@ sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [G
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
+Contributing to Godot is straightforward, as the project maintains many good first issues and documentation tasks suitable for newcomers. 
+These issues are often simple improvements that remain open mainly because core developers focus on larger engine features. 
+The contribution workflow follows the usual open-source pattern: fork the repository, implement the fix locally, then open a pull request following the project’s guidelines. 
 
-*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
+Reviews are carried out by maintainers, who provide feedback before merging.
 
-*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
+For this assignment, I focused on the installation process. I selected a documentation issue related to missing installation instructions, updated the relevant section, and added a small script to streamline the setup. 
+After minor adjustments requested by reviewers, the contribution was accepted. The overall process reflects Godot’s collaborative and community-driven development model.
+
+Sources:
+[Godot documentation](https://docs.godotengine.org/en/stable/), [Godot GitHub repository](https://github.com/godotengine/godot/issues), [Godot Wiki](https://fr.wikipedia.org/wiki/Godot_(moteur_de_jeu)), [GodotEngine.org](https://godotengine.org/fr/).
 
 ## Conclusion
 
