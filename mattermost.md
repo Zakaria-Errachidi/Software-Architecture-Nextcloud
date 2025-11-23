@@ -45,7 +45,6 @@ its commercial use.
 From feature tickets to flight plans, information sharing is an essential part of daily operations across the U.S. Department of Defense. But with a highly distributed team and heavy compliance and security demands, sharing communication and documents can become a significant challenge. After using the free Community version of Mattermost for a year and receiving positive feedback from users, Platform One upgraded to Mattermost Enterprise to help support a large-scale modernization of communication and collaboration across the Department.
 
 Mattermost was perfect for that because of it's high availability and scalability, mattermost being open source was also a big plus since they can inspect source code, evaluate security risks, and adapt solutions to meet the DoD’s strict compliance requirements.
-
 Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customers/us-department-of-defense/)
 
 ## Stakeholders
@@ -53,6 +52,7 @@ Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customer
 ### Who initiated the project?
 
 Mattermost was initiated in 2011 by SpinPunch, an online gaming studio founded by Ian Tien. At that time, the team was using an HTML5 game engine and had developed an internal messaging tool to communicate during game development. Facing limitations with existing solutions, they decided to repurpose and improve their own internal messaging tool. In 2015, Ian Tien and his team transformed this tool into a full open-source project, giving birth Mattermost, a team communication platform designed as an open-source alternative to Slack.
+
 Sources: [Mattermost's official website](https://mattermost.com/open-source/)
 
 ### Who are the main current contributors?
@@ -84,10 +84,110 @@ Sources :
 
 ## Evolution of the project
 
-- Project timeline (with key dates)
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
-- Main technical changes over time
-- Main functional changes over time
+### Project timeline (with key dates)
+
+| Date | Key Event | Description |
+|------|-----------|-------------|
+| 2011 | Origin of the project at SpinPunch | Mattermost was originally created as an internal chat tool at SpinPunch, a video game company. [Mattermost.com](https://mattermost.com/open-source) |
+| 06-2015 | Open-source release | The Mattermost project was officially released as open-source. [Mattermost.com](https://mattermost.com/open-source) |
+| 02-10-2015 | Version 1.0 | Release of Mattermost 1.0 (first stable version). [Wikipedia](https://en.wikipedia.org/wiki/Mattermost) |
+| 02-2019 | Series A funding ($20M) | Mattermost raised $20 million to accelerate product development. [Mattermost.com](https://mattermost.com/blog/mattermost-raises-20m-to-help-make-the-world-safer-and-more-productive) |
+| 19-06-2019 | Series B funding ($50M) | YC Continuity led a $50 million Series B round, significantly strengthening the company. [Mattermost.com](https://mattermost.com/blog/yc-leads-50m-series-b-in-mattermost-as-open-source-slack-alternative) |
+
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
+In a Nutshell, Mattermost has had 17,024 commits made by 923 contributors
+representing 781,693 lines of code
+It took an estimated 218 years of effort (COCOMO model) starting with its first commit in December, 2015
+In the lasts 12 month (November 15 2024 — November 15 2025) there was 615 Commits (65 or 11% more than previous 12 months) for 77 Contributors
+(minus 4 or 4% from previous 12 months).
+The month that have seen the most commits is November 2022 with 390 commits with coming right after, February of 2018 with 321 commits.
+The month with the most added lines of codes is and by a lot march 2021 with 68, 842 lines the following month is at "only" 29,574 lines and is July of 2022.
+October 2022 was the month with the most contributors, it been 62, after that are two month with both 58 contributors which are October 2019 and October 2021.
+
+Sources : [openhub](https://openhub.net/p/Mattermost)
+
+### Main technical changes over time
+
+Mattermost had a lot of changes on its technical side, since its first public release in 2015.
+
+| Date          | Release                                                                           | Main changes  |
+|---------------|-----------------------------------------------------------------------------------|---------------|
+| 2015-10-02    | [Server v1.0.0](https://github.com/mattermost/mattermost/tree/v1.0.0)             | First public version of the application. Added Command line tools for IT Admins. Mattermost instances accessible on both mobile and PC via web browser. Its database is hosted either on Postgres or on MySQL. |
+| 2015-11-16    | [Server v1.2.1](https://github.com/mattermost/mattermost/tree/v1.2.1)             | Internet Explorer 11 and Safari 9 are the minimum version required to access the web application through Internet Explorer and Safari. |
+|  2015-12-16   | [iOS App v1.0](https://github.com/mattermost/mattermost-ios-classic/tree/v1.0)    | iOS Mattermost Application available. Last version of this application will be deployed in 2018, now replaced with the Mobile application. |
+| 2016-03-16    | [Android App](https://github.com/mattermost/mattermost-android-classic)           | Android Mattermost Application made available with Mattermost v2.1.0. The application required Android 4.4.2+ but was discontinued with its last released in 2018, now replaced with the Mobile application.  |
+| 2016-05-27    | [Server v3.0.3](https://github.com/mattermost/mattermost/tree/v3.0.3)            | Android and iOS applications must be on their 3.0.0 minimum release to access Mattermost Servers. The version 1 API is no longer supported and the Web Service API is upgraded to version 3. The database has also been drastically changed from version 2.0. |
+| 2016-07-18    | [Desktop v1.3.0](https://github.com/mattermost/desktop/tree/v1.3.0)               | First public version of the official Desktop Mattermost application.  |
+| 2017-04-27    | [Server v3.7.5](https://github.com/mattermost/mattermost/tree/v3.7.5)             | Backwards compatibility with the old CLI tool removed.    |
+| 2017-07-10    | [Mobile v1.0](https://github.com/mattermost/mattermost-mobile/tree/v1.0.39)       | First public version of the official Mobile Mattermost application.   |
+| 2017-17-18    | [Server v3.9.2](https://github.com/mattermost/mattermost/tree/v3.9.2)             | Firefox ESR 45 no longer supported for the web application.   |
+| 2019-10-16    | [Server v5.16.0](https://github.com/mattermost/mattermost/tree/v5.16.0)           | Internet Explorer 11 no longer supported. |
+| 2020-12-16    | [Server v5.30.0](https://github.com/mattermost/mattermost/tree/v5.30.0)           | PostgreSQL 9.4 and below is no longer supported and Mattermost now requires PostgreSQL version 10 or above.    |
+| 2021-01-18    | [Server v5.29.2](https://github.com/mattermost/mattermost/tree/v5.29.2)           | Mattermost Server now requires Go version 1.14.6 to run.  |
+| 2021-10-13    | [Server v6.0.0](https://github.com/mattermost/mattermost/tree/v6.0.0)             | Minimum support for MySQL databases is now version 5.7.12 and above. Support for the Mattermost Desktop App on Windows 7 no longer provided.  Mattermost build on Go language version 1.16.7. |
+| 2022-11-16    | [Server v7.5.0](https://github.com/mattermost/mattermost/tree/v7.5.0)             | Minimum required version for Google Chrome and Microsoft Edge is now v106+.   |
+| 2023-01-16    | [Server v7.7.0](https://github.com/mattermost/mattermost/tree/v7.7.0)             | Minimum MacOS version is now 11+. |
+| 2023-03-16    | [Server v7.9.0](https://github.com/mattermost/mattermost/tree/v7.9.0)             | Firefox minimum version is 102+, Safari minimum version is 16.2+, Windows 10 now is the minimum version for Windows, Chromium and Edge minimum version is 110+.   |
+| 2023-10-16    | [Server v9.1.0](https://github.com/mattermost/mattermost/tree/v9.1.0)             | Chromium minimum supported version is now 116+.   |
+| 2023-11-02    | [Server v9.2.0](https://github.com/mattermost/mattermost/tree/v9.2.0)             | Edge minimum supported version is now 116+.   |
+| 2023-12-15    | [Server v9.3.0](https://github.com/mattermost/mattermost/tree/v9.3.0)             | Firefox minimum supported version is now 115+ and Chromium's is 118+.   |
+| 2024-01-16    | [Server v9.4.0](https://github.com/mattermost/mattermost/tree/v9.4.0)             | Edge minimum supported version is now 118+.   |
+| 2024-05-16    | [Server v9.8.0](https://github.com/mattermost/mattermost/tree/v9.8.0)             | Edge and Chromium minimum supported versions are now 122+.   |
+| 2024-06-14    | [Server v9.9.0](https://github.com/mattermost/mattermost/tree/v9.9.0)             | macOS minimum supported versions is now 12+ and Safari's is now 17+.   |
+| 2024-08-16    | [Server v9.11.0](https://github.com/mattermost/mattermost/tree/v9.11.0)           | Ubuntu Noble support added.  |
+| 2024-09-16    | [Server v10.0.0](https://github.com/mattermost/mattermost/tree/v10.0.0)           | MySQL servers no longer supported    |
+| 2025-03-14    | [Server v10.6.0](https://github.com/mattermost/mattermost/tree/v10.6.0)           | Minimum supported version of PostgreSQL is now v13+. End of support for PostgreSQL v11 and v12.  |
+| 2025-10-16    | [Server v11.0.1](https://github.com/mattermost/mattermost/tree/v11.0.1)           | Minimum supported version of PostgreSQL is now v14+. End of support for PostgreSQL v13.  |
+| 2025-11-14    | [Server v11.1.0](https://github.com/mattermost/mattermost/tree/v11.1.0)           | Mattermost Web application now using React 18 instead of React 17.    |
+
+Sources :
+
+- [Mattermost's Server legacy changelog](https://docs.mattermost.com/product-overview/unsupported-legacy-releases.html)
+- [Mattermost's Server v10 changelog](https://docs.mattermost.com/product-overview/mattermost-v10-changelog.html)
+- [Mattermost's Server v11 changelog](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
+- [Mattermost's Server v11 changelog](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
+- [Mattermost's Desktop application changelog](https://docs.mattermost.com/product-overview/desktop-app-changelog.html)
+- [Mattermost's Mobile application changelog](https://docs.mattermost.com/product-overview/mobile-app-changelog.html)
+
+### Main functional changes over time
+
+Mattermost introduced several functional changes between versions 11.0 and 11.1, including UI improvements, administration features, integration enhancements, removals and bug fixes.
+
+User interface
+
+- Added pop-out thread windows in the Desktop App
+- Desktop app version now shown and copyable
+- Updated pre-packaged plugins (GitHub, GitLab, Jira, Boards, Calls, MS Teams)
+- Removed MS Teams Sync plugin
+- French language support downgraded (Beta → Alpha)
+
+Administration
+
+- Admins can now edit user attributes in the System Console
+- Added advanced attribute-based access control options
+- Updated SAML signature to SHA256; added FIPS-compliant images
+
+Integrations and dialogs
+
+- Added Date and DateTime dialog types
+- Improved interactive dialogs (dynamic refresh, multi-select, forms)
+- New plugin hook: EmailNotificationWillBeSent
+
+Functional deprecations and removals
+
+- Playbooks v1, Bleve Search, and MySQL support removed
+- GitLab SSO removed from Team Edition
+- Deprecated mmctl commands removed
+- Archived channels always visible; related setting removed
+
+Bug fixes
+
+- Fixed messaging permissions between users without shared teams
+- Fixed unnecessary email verification for SAML/LDAP users
+- Fixed thread view crashes and Elasticsearch issues for new users
+
+Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
 
 ## Development process
 
