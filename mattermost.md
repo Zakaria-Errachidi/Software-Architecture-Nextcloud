@@ -217,7 +217,7 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 
 Mattermost does provide intermediate development releases for testing purposes, but in a structured and controlled way.
 
-#### Release Candidates (RC)
+- Release Candidates (RC)
 
 Before major or security releases are finalized, Mattermost publishes release candidates (RC). These RC builds allow administrators to:
 
@@ -227,21 +227,21 @@ Before major or security releases are finalized, Mattermost publishes release ca
 
 This makes RCs the main publicly available “testing” builds.
 
-#### Extended Support Releases (ESR)
+- Extended Support Releases (ESR)
 
 Mattermost also offers Extended Support Releases, which are long-term stable versions with:
 
 - fewer updates
-- security and major bug fixes retroported over a longer period
+- security and major bug fixes applied to earlier releases over a longer period
 
 These ESR versions are not development builds, but they allow organizations to plan upgrades and test new ESRs before the older one reaches end of life. This makes RCs the main publicly available “testing” builds.
 
-#### No public nightly builds for the server
+- No public nightly builds for the server
 
 Mattermost does not provide nightly or continuous development snapshots of the server to the public, unlike some open-source projects that publish experimental builds every night.
 Monthly feature releases and RCs are the main way users can test upcoming changes.
 
-#### Desktop application
+- Desktop application
 
 For the Desktop app, development builds are made available (e.g., nightly or pre-release versions), so power users can test new features earlier.
 
