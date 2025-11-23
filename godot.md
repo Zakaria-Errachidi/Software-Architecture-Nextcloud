@@ -225,7 +225,12 @@ sources:    [Godot 3.0](https://godotengine.org/article/godot-3-0-released/)
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+Godot’s development cycle is relatively fast: the team aims for about three minor releases per year, each following a pattern of roughly three months of feature development and one month of stabilization, with maintenance patches released as needed. Historically, the major version jumps (like from 1.0 to 2.0, or 2.0 to 3.0) took much longer: for example, Godot 1.0 came out in December 2014, 2.0 followed in February 2016, and 3.0 was released in January 2018.
+
+The project’s development process is very agile-like: it uses iterative development, frequent snapshots and betas, and encourages early community feedback, letting features evolve and improve continuously. Because contributors’ availability and community priorities shape which features make it in each cycle, the process remains flexible and responsive. That said, as an open-source, volunteer-driven project, it doesn't use formal sprints or rigid planning like a corporate Scrum team. Nonetheless, the shorter, regular release cycles and the emphasis on feedback and stability reflect core agile values.
+sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [GodotEngine](https://godotengine.org/article/release-management-4-1/)
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
