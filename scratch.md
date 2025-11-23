@@ -256,6 +256,17 @@ Sources :
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
+Yes, but only through GitHub, not through official public release.
+Scratch does not provide nightly builds, beta release, or public release candidates.
+
+However :
+
+- All official repositories contain the active development branches.
+- Developers can clone and run these version locally.
+- Contributors can test features before they are merged by using branches and PR previews.
+
+Thus, intermediate builds exist, but only as source code, not packaged binaries.
+
 ### Who decides what's in a release?
 
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
