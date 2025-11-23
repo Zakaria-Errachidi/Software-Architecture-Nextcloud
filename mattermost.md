@@ -98,8 +98,6 @@ Sources :
 - [Mattermost's support page](https://mattermost.com/support/)
 - [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
 
-## Evolution of the project
-
 ### Project timeline (with key dates)
 
 | Date | Key Event | Description |
@@ -247,6 +245,8 @@ For the Desktop app, development builds are made available (e.g., nightly or pre
 
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+Sources : [Mattermost's official website](https://docs.mattermost.com/product-overview/release-policy.html)
 
 ## Contributing to the software
 
