@@ -378,7 +378,17 @@ The Insiders build replaces traditional nightly builds by offering a more integr
   [Release process microsoft vscode wiki](https://github.com/microsoft/vscode/wiki/Release-Process),
   [Vs code public repository on GitHub](https://github.com/microsoft/vscode)
 
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+Yes, if you want to contribute to **Visual Studio Code**, you generally need to sign a **Contributor License Agreement (CLA)**, but only for **non-trivial contributions**. You can start by **forking** the project, pushing your changes, and opening a pull request, after which an automated **CLA bot** checks your contribution. If your change is tiny, like fixing a typo, it will be labeled **cla-not-required**. For anything more substantial, the bot marks it **cla-required** and guides you through signing the CLA. This is a one-time process, and once signed, all your **future contributions** are automatically labeled **cla-signed**.
+
+By signing the **CLA**, you grant **Microsoft** and its affiliates **legal rights** over your contribution, including the rights to **use, modify, distribute**, and even **sublicense** it. This makes **Microsoft** the **central entity** managing the **intellectual property** of your contributions. If you are contributing on behalf of your **employer**, or if your employer owns the rights to your work, you must obtain their **permission** first, in which case both you and your employer are considered the **contributor**. Finally, while the **CLA document** is released under **CC0**, this applies only to the **legal text**, not to your code.
+
+The official **Microsoft Contribution License Agreement** can be found in the **PDF linked below**. This is the **legal document** you would sign when contributing code to **Visual Studio Code**, and it outlines all the **rights and obligations** described above.
+
+***Sources***
+ [Microsoft Contribution License Agreement PDF](https://opensource.microsoft.com/pdf/microsoft-contribution-license-agreement.pdf)
+ [Visual Studio Code Contributor License Agreement Wiki](https://github.com/microsoft/vscode/wiki/Contributor-License-Agreement)
 
 ## Contributing to the software
 
