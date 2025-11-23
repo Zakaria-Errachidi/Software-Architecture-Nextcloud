@@ -73,12 +73,12 @@ React is maintained and developed as an **open-source project** led by **Meta (F
 
 The main contributors are:
 
-**Meta (Facebook)**: which still maintains and leads the project, managing releases and the overall roadmap.  
-**Open-source contributors from around the world**: including engineers from major companies such as **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
+**Meta**: which still maintains and leads the project, managing releases and the overall roadmap.  
+**Open-source contributors**: including engineers from major companies like **Vercel**, **Shopify**, and **Microsoft**, who contribute code, documentation, and ecosystem tools.  
 **The React Core Team**: composed of Meta engineers and community maintainers responsible for the architecture, releases, and official documentation of React.
 
-These contributors work together via GitHub through an **open development model**, where all discussions, issues, and proposals are public.  
-React uses an **RFC (Request for Comments)** system for proposing and reviewing new features transparently.
+These contributors work together via GitHub through an open development model, where all issues, and proposals are public.  
+React uses an Request for Comments system for proposing and reviewing new features transparently for its development.
 
 **Sources:**  
 [React How to Contribute (Official Docs)](https://legacy.reactjs.org/docs/how-to-contribute.html) |  
@@ -87,11 +87,11 @@ React uses an **RFC (Request for Comments)** system for proposing and reviewing 
 
 ### Who are the main users?
 
-The **main users** of the React framework are a wide range of companies and developers who build dynamic, efficient, and scalable web applications. React is primarily used by:
+The main users of the React framework are a wide range of companies and developers who build dynamic, efficient, and scalable web applications. React is primarily used by:
 
 #### Major Tech Companies
 
-- **Meta (Facebook)** : Creator and primary maintainer of React, used extensively across Facebook, Instagram, and WhatsApp web interfaces.
+- **Meta** : Creator and primary maintainer of React, used extensively across Facebook, Instagram, and WhatsApp web interfaces.
 
 - **Netflix**, **Airbnb**, **Uber**, **Dropbox**, and **Atlassian** : Use React for its performance, reusable components, and flexibility in building large-scale web applications.
 
@@ -101,9 +101,9 @@ More than **1.5 million companies** worldwide use React, from startups to major 
 
 **Sources:**
 
-- [eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development?utm_source=chatgpt.com)
-- [careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/?utm_source=chatgpt.com)
-- [enlyft.com](https://enlyft.com/tech/products/react?utm_source=chatgpt.com)
+- [eliteevince.com](https://www.eliteevince.com/company/blog/top-10-companies-using-reactjs-development/)
+- [careerkarma.com](https://careerkarma.com/blog/companies-that-use-react/)
+- [enlyft.com](https://enlyft.com/tech/products/)
 
 In summary, React’s main users are **companies and developers** who focus on creating high-performance, interactive user interfaces — including both **major tech corporations** and **small to medium businesses** worldwide.
 
@@ -130,10 +130,187 @@ The React community is mainly organized around its official website. It offers d
 
 ## Evolution of the project
 
-- Project timeline (with key dates)  
-- Evolution of the source code (using sites like [openhub](https://www.openhub.net))  
-- Main technical changes over time  
-- Main functional changes over time
+### Project timeline
+
+**2011 – Creation at Facebook**
+
+React was first created by Jordan Walke, a Facebook engineer. He wanted to make building UIs easier and faster. React was first used internally on Facebook’s News Feed.
+
+**2013 – React Goes Public (Open Source)**
+
+React was officially released to the public at JSConf US (May 2013).
+It surprised many developers because of its Virtual DOM and component that were new at the time.
+
+**2015 – React Native Released**
+
+Facebook launched React Native, allowing developers to use React to build mobile apps for iOS and Android.
+
+**2016 – React 15**
+
+React got faster and more stable. This version improved how React updates the DOM.
+
+**2017 – React 16**
+
+A big update called Fiber changed how React handles rendering.
+This made apps smoother and faster. React 16 also added Error Boundaries and Fragments.
+
+**2019 – React 16.8**
+
+Hooks completely changed how people write React code.
+With Hooks, developers can use state and other React features in simple functional components instead of complex class components.
+
+**2020 – React 17**
+
+This version focused on making upgrades easier, not adding new features. It helped prepare for bigger updates coming later.
+
+**2022 – React 18**
+
+A major release with Concurrent Rendering, Automatic Batching, and new Hooks like useTransition. It made apps feel faster and more responsive.
+
+**2023–2024 – React 19**
+
+React started supporting Server Components, letting developers render parts of their app on the server for better performance.
+In **React 19**, new tools like the React Compiler were introduced to automatically make code faster.
+
+**Sources**  
+-[React Official Blog](https://en.wikipedia.org/wiki/React_(software))  
+-[Wikipedia (React software page)](https://react.dev/blog)  
+-[Telerik Blog (React Chronological Timeline)](https://www.telerik.com/blogs/react-chronological-timeline?)  
+-[RisingStack Blog (History of React.js)](https://blog.risingstack.com/the-history-of-react-js-on-a-timeline/)  
+
+### Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+
+React is an active open-source project that has shown continuous evolution since its initial release by Meta in 2013.  
+Over time, its source code has undergone extensive refactoring, optimization, and feature expansion to adapt to modern web development.
+
+React’s repository is hosted on **GitHub**, under the [facebook/react](https://github.com/facebook/react) organization, and shows strong community involvement and frequent updates.
+
+#### Activity and Contributions
+
+React’s source code shows an impressive level of ongoing activity:
+
+  Thousands of commit since the first release.  
+  More than 2,000 individual contributors worldwide, including developers from Meta, Microsoft, Vercel, and Shopify.  
+  Regular merges, bug fixes, and performance improvements are tracked through its GitHub issues and pull requests.  
+  Continuous Integration.
+
+#### Evolution of Major Versions
+
+React’s source code has evolved significantly through its main versions, each introducing major architectural changes:
+
+  **React 0.x – 15.x**: Introduction of the **Virtual DOM** and the concept of **declarative UI components**.  
+  **React 16 (“Fiber”)**: A complete internal rewrite improving rendering performance and modularity.  
+  **React 16.8**: Introduction of **Hooks**, simplifying state management and logic reuse.  
+  **React 17**: Focused on gradual upgrades and compatibility.  
+  **React 18**: Added **Concurrent Rendering**, **Suspense**, and the **Automatic Batching** system.  
+  **Ongoing development**: Work continues on **React Server Components** and **better performance for large-scale applications**.
+
+#### Repository Statistics
+
+- **Lines of code:** ~200,000+  
+- **Primary languages:** JavaScript, TypeScript, and some C++ for performance-critical parts.
+- **Stars**: 241,000+
+- **Forks**: 49.9k+
+- **Activity level:** multiple commits weekly
+
+**Sources:**  
+[OpenHub React](https://openhub.net/p/facebook-react) |  
+[React GitHub Repository](https://github.com/facebook/react) |  
+[React Documentation](https://react.dev)
+
+### Main technical changes over time
+
+React has evolved significantly since its release in **2013**, introducing new rendering models, APIs, and performance architectures.  
+
+#### Initial Release (v0.3–0.9)
+
+**Key Features:**  
+
+- Introduction of **Virtual DOM**  
+- **Component-based architecture**  
+- **JSX** syntax proposal  
+- One-way data flow “props → UI”
+
+#### 2014–2015 – React 0.12 → 0.14
+
+**2014 (0.12–0.13)**
+
+- Stability improvements.
+- Better support for large apps.
+
+**2015 – React 0.14**
+
+- Introduced `react-dom` package.
+- Strengthened component model.
+- Legacy context API introduced.
+
+#### 2016 – React 15.0
+
+**Key Points:**  
+
+- Complete rewrite of rendering engine using improved DOM diffing.  
+- Better SVG support.  
+- More reliable updates.
+
+#### 2017 – React 16.0 “Fiber” Architecture
+
+**Released: September 2017**
+
+**Major Architectural Rewrite:**  
+
+- Added **Fiber Reconciler**.  
+- Enabled **asynchronous rendering** capabilities.  
+- Much more stable error handling.
+
+**New Features:**  
+
+- **Error Boundaries**  
+- **Portals**  
+- **Fragments**  
+- Better server-side rendering
+
+#### 2018 – React 16.x Updates
+
+**March 2018 – React 16.3**
+
+- Introduction of the **new Context API**.
+- New lifecycle methods (`getDerivedStateFromProps`, `getSnapshotBeforeUpdate`).
+- Deprecation of legacy lifecycles.
+
+**October 2018 – React 16.6**
+
+- **`React.memo()`**
+- **`React.lazy()` for code-splitting**
+- **`<Suspense>` (initial support)**
+
+#### Summary of Core Concepts Introduced
+
+- **Virtual DOM**  
+- **Component-based architecture**  
+- **JSX syntax**  
+- One-way data flow “props → UI”
+
+**Sources:**  
+-[React version history](https://en.wikipedia.org/wiki/React_(software))  
+-[React official documentation](https://react.dev)  
+-[Evolution of React](https://dev.to)  
+-[React 19 announcement](https://react.dev)  
+-[GitHub releases](https://github.com/facebook/react/releases)
+
+### Main functional changes over time
+
+Initial phase defined by the Virtual DOM, component encapsulation, and a strict one-way data-flow model.
+Then, stabilization introduced the split between react and react-dom, a structured context mechanism, and tightened lifecycle semantics.
+A major shift came with Fiber, adding an asynchronous scheduler, resilient error handling, and segmented rendering.
+Functional expansion followed with Hooks, moving stateful logic into pure functions and eliminating reliance on class components.
+Later versions consolidated concurrent rendering, automatic batching, and server-side execution paths that offload computation from the client.
+
+sources:  
+[React v16.0 dev blog](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)
+[React v19 dev blog](https://react.dev/blog/2024/12/05/react-19)
+[Introduction aux Hooks](https://fr.legacy.reactjs.org/docs/hooks-intro.html)
+[A deep dive into React Fiber](https://blog.logrocket.com/deep-dive-react-fiber/)
+[Inside React 16 (Fiber)](https://www.letanure.dev/blog/2017-07-20--inside-react16-fiber)
 
 ## Development process
 
