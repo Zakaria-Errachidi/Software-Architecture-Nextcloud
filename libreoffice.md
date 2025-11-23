@@ -254,10 +254,24 @@ Sources:
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+The LibreOffice development cycle follows a time-based model a new major version is released roughly every six months, typically in February and August. Minor updates (bug fixes and security patches) are then delivered regularly for each branch.
+
+As for whether the process can be considered “agile” the answer is yes, to some extent development is iterative and frequent, with strong community feedback and a low barrier to contributing (for example, through ongoing bugs and patches). However, it is not a full implementation of a formal Agile method (such as Scrum with sprints, daily stand-ups, and a centrally managed product backlog), governance is community-driven and less structured than in a typical Agile team.
+
+Sources:
+
+- [The Document Foundation Wiki - LibreOffice](https://wiki.documentfoundation.org/ReleasePlan)
+- [LibreOffice - Wikipedia](https://en.wikipedia.org/wiki/LibreOffice)
+- [LibreOffice Development Blog](https://dev.blog.documentfoundation.org/2022/01/20/libreoffice-developer-community)
+- [The Document Foundation Wiki - LibreOffice](https://wiki.documentfoundation.org/Development/GetInvolved)
+- [Conference LibreOffice](https://conference.libreoffice.org/assets/Conference/Almeria/agilelo.pdf)
+
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+### Who decides what's in a release?
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
 
