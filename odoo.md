@@ -149,6 +149,16 @@ Community feedback, partner input, and customer needs influence decisions, but t
 
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
+- **Yes — a CLA is mandatory.** To contribute to Odoo repositories, you must sign the **Odoo Contributor License Agreement (CLA)**. The requirement and procedure are documented in the official docs and the GitHub workflow. ([Contributor License Agreement — Odoo 19](https://www.odoo.com/documentation/19.0/legal/cla.html), [Contributing guide](https://www.odoo.com/documentation/19.0/contributing/development.html), [Sign-CLA (GitHub)](https://github.com/odoo/odoo/wiki/Sign-CLA))
+
+- **ICLA & CCLA.** Odoo provides two variants: **Individual CLA (ICLA)** and **Corporate CLA (CCLA)**, depending on whether you contribute personally or on behalf of an organization. (PDFs: [ICLA](https://www.odoo.com/files/legal/Odoo-ICLA-v1.0.pdf), [CCLA](https://www.odoo.com/files/legal/Odoo-CCLA-v1.0.pdf))
+
+- **How you sign.** The CLA is signed via a pull request that adds your CLA signature file to the appropriate branch; the PR then shows a CLA check/status. ([Sign-CLA (GitHub)](https://github.com/odoo/odoo/wiki/Sign-CLA))
+
+- **Who manages IP rights.** You **retain copyright** to your contributions, but by signing the CLA you grant Odoo’s **Project Leads (Odoo S.A.)** a broad copyright and patent **license to use, distribute and relicense** your contributions as part of Odoo (e.g., Community and Enterprise). This effectively centralizes IP management with Odoo S.A., while preserving your authorship. (See clause 1–4 in the [ICLA](https://www.odoo.com/files/legal/Odoo-ICLA-v1.0.pdf) / [CCLA](https://www.odoo.com/files/legal/Odoo-CCLA-v1.0.pdf))
+
+- **Note about OCA.** If you contribute to **OCA** (community addons under the Odoo Community Association), the **OCA has its own CLA and governance**, separate from Odoo S.A. ([OCA CLA overview](https://odoo-community.org/about/cla))
+
 ## Contributing to the software
 
 *There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
