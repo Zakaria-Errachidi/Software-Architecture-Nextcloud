@@ -1,6 +1,6 @@
 # Nextcloud
 
-*Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud*
+_Manal Elmoundif, Abderrahmane Guemmar, Zakaria Errachidi, Youness Hamroud_
 
 ## Context
 
@@ -78,16 +78,16 @@ Nextcloud does not publish an exact, up-to-date number of total users, mainly be
 #### Available Data
 
 - **2018**: over **20 million users** across tens of thousands of servers.  
-  *([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))*
+  _([Source: Nextcloud Blog, 2018](https://nextcloud.com/blog/nextcloud-grew-customer-base-7x-added-over-6-6-million-lines-of-code-and-doubled-its-team-in-2017/))_
 
 - **2020–2021**: Nextcloud announced that its user base “grew more than 10-fold in a single year” due to several deployments with millions of users each.  
-  *([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))*
+  _([Source: Nextcloud Blog, 2021](https://nextcloud.com/fr/blog/nextcloud-keeps-growth-up-with-75-more-revenue-and-10x-userbase/))_
 
 - **August 2022**: more than **22 million users** reported by third-party sources.  
-  *([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))*
+  _([Source: CanWork Cloud](https://canwork.cloud/faq-items/over-22-million-users-already-using-nextcloud/))_
 
 - **2024**: approximately **400,000–500,000 Nextcloud servers** online worldwide.  
-  *([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))*
+  _([Source: Nextcloud Blog, 2024](https://nextcloud.com/blog/nextcloud-2024-wrap-up/))_
 
 #### Global Estimate and Key Takeaways
 
@@ -214,7 +214,7 @@ Even though Nextcloud is relatively recent (launched in 2016 as a fork of ownClo
 #### **1. Codebase Growth**
 
 According to OpenHub, Nextcloud has **over 9 million lines of code** across its repositories (server + apps).  
-*(Approximation based on aggregated repositories tracked on OpenHub)*
+_(Approximation based on aggregated repositories tracked on OpenHub)_
 
 The codebase has grown steadily every year, particularly due to:
 
@@ -319,11 +319,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 
 #### Collaboration & Communication Enhancements
 
-- In **Nextcloud Talk**:
-        - “Raise Hand” feature in video calls.
-        - Message status indicators (sent, seen).
-        - Bridge support to external chat/video platforms (Slack, MS Teams, IRC, Matrix, etc.).
-        - Improved call UI: collapsible video bar, screen sharing, better device selection, lower CPU usage.
+- In **Nextcloud Talk**: - “Raise Hand” feature in video calls. - Message status indicators (sent, seen). - Bridge support to external chat/video platforms (Slack, MS Teams, IRC, Matrix, etc.). - Improved call UI: collapsible video bar, screen sharing, better device selection, lower CPU usage.
 
 #### Team & Approval Workflows (Hub 21+)
 
@@ -338,12 +334,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - **Interactive widgets** (Hub 8): embed apps (like calendars, deck boards) as widgets in other apps (Talk chats, text files, etc.).
 - **Team management (“Teams”)**: improved Circles + team overview dashboard, making it easier to manage shared resources (Deck boards, Talk rooms, etc.).
 - **Forms ↔ Tables integration**: data submitted via Nextcloud Forms can be automatically synced into Tables / spreadsheets.
-- In Hub 25 (Autumn):
-        - UI redesign: lighter look, new icons, themes, more tactile feel.
-        - New document / sheet / presentation templates out of the box, plus user-managed custom templates.
-        - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI).
-        - Talk improvements: message threading, live transcription, better status indicators, automation, device management.
-        - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
+- In Hub 25 (Autumn): - UI redesign: lighter look, new icons, themes, more tactile feel. - New document / sheet / presentation templates out of the box, plus user-managed custom templates. - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI). - Talk improvements: message threading, live transcription, better status indicators, automation, device management. - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
 
 #### AI & Assistant Features
 
@@ -390,20 +381,48 @@ Over time, Nextcloud’s functional evolution has been marked by:
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
+_The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site._
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+  Nextcloud releases one major version every year (called “Hub”), usually around spring or summer.
+  Between these major releases, the project also provides:
+
+  minor updates every 1–2 months
+  (small improvements, bug fixes)
+
+  security patches every few weeks
+  (sometimes faster if a vulnerability needs fixing)
+
+  Nextcloud’s development process can be considered agile.
+  Here’s why, in simple terms:
+
+Frequent, iterative releases
+New updates come regularly in small increments — a typical agile pattern.
+
+Strong user and community feedback
+Most issues and feature requests come directly from the community on GitHub, creating a fast feedback loop.
+
+Nightly builds, betas, and release candidates
+These allow early testing and continuous improvement before the final release, which aligns with agile principles.
+
+Collaborative and open development
+The code, discussions, and decisions are public, and anyone can contribute — reflecting the agile philosophy.
+
+So even if Nextcloud doesn’t officially follow a strict Scrum framework, its workflow is clearly agile, thanks to its frequent updates, openness, and strong collaboration.
+
+So the development cycle is regular and quite fast, with one big yearly update and continuous maintenance throughout the year.
+
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
 
-*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
+_There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here._
 
-*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
+_This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation._
 
 ## Conclusion
 
-*Your opinion about the software, its design, its evolution, etc.
-Was it easy to contribute?*
+_Your opinion about the software, its design, its evolution, etc.
+Was it easy to contribute?_
