@@ -196,9 +196,9 @@ allow community testing.
 
 Examples:
 
--   **GIMP 3.0 RC1** -- released on *November 6, 2024*.\
--   **GIMP 3.0 RC2** -- released on *December 27, 2024*.\
--   **GIMP 3.0 RC3** -- released on *February 10, 2025*.
+- **GIMP 3.0 RC1** -- released on *November 6, 2024*.\
+- **GIMP 3.0 RC2** -- released on *December 27, 2024*.\
+- **GIMP 3.0 RC3** -- released on *February 10, 2025*.
 
 These RC versions are explicitly intended for users to test new features
 and report issues before the final release.
@@ -210,13 +210,14 @@ automatically through their Continuous Integration pipeline.
 
 These builds:
 
--   Are available on the **Development Downloads** page.\
--   Are **unstable** and intended for **testing only**, not production
-    use.\
--   Contain work‑in‑progress features that may change before release.
+- Are available on the **Development Downloads** page.\
+- Are **unstable** and intended for **testing only**, not production
+  use.\
+- Contain work‑in‑progress features that may change before release.
 
 [gimp1](https://www.gimp.org/news/2025/02/10/gimp-3-0-RC3-released/)
 [gimp2](https://www.gimp.org/downloads/devel/)
+
 
 ### Who decides what's in a release?
 There is a “Maintainer Corner” page on GIMP’s developer site that explains that maintainers have important responsibilities such as deciding the version, managing dependencies, API versions, making releases, etc.
@@ -224,8 +225,8 @@ They also manage the development milestones and the NEWS file, which is used to 
 GIMP being a free and open‑source project allows much of the code coming from volunteer contributors. In its FAQ, GIMP states: “we are a diverse group of volunteers from all over the world.”  
 Contributions may come from people who propose patches, new features, bug fixes, and more.
 
-[Maintainer] https://testing.developer.gimp.org/core/maintainer
-[FAQ] https://www.gimp.org/docs/userfaq.html
+[Maintainer](https://testing.developer.gimp.org/core/maintainer)
+[FAQ](https://www.gimp.org/docs/userfaq.html)
 
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
