@@ -324,7 +324,7 @@ Major versions, on the other hand, are much rarer: new major versions appear eve
 
 Yes, the React development process can be considered Agile, as it adheres closely to the fundamental practices of agile methods: development is done through iterative steps, the team takes feedback into account and constantly adapts to changes, and React development is not focused only on an isolated team; there is also strong collaboration with a wider community.
 
-**Sources:**
+**Sources:**  
 [Versioning Policy](https://fr.react.dev/community/versioning-policy)  
 [Contribution Guide](https://fr.legacy.reactjs.org/docs/how-to-contribute.html)  
 [Release Channels and Updates](https://fr.legacy.reactjs.org/blog/2019/10/22/react-release-channels.html)  
