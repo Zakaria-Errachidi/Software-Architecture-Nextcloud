@@ -317,10 +317,18 @@ Later versions consolidated concurrent rendering, automatic batching, and server
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-Based on the previous study, we can conclude that there is a diversity in the frequency of update releases within React depending on the release type:  
-Minor versions are, on average, released once or several times per year, and they generally offer new features or improvements.  
-Major versions, on the other hand, are much rarer: new major versions appear every 1 to 2 years. Indeed, the developers of this software are trying to reduce the effort required to benefit from new features.  
+Based on the previous study, we can conclude that there is a diversity in the frequency of update releases within React depending on the release type:
+
+Minor versions are, on average, released once or several times per year, and they generally offer new features or improvements.
+
+Major versions, on the other hand, are much rarer: new major versions appear every 1 to 2 years. Indeed, the developers of this software are trying to reduce the effort required to benefit from new features.
+
 Yes, the React development process can be considered Agile, as it adheres closely to the fundamental practices of agile methods: development is done through iterative steps, the team takes feedback into account and constantly adapts to changes, and React development is not focused only on an isolated team; there is also strong collaboration with a wider community.
+
+**Sources:** 
+[Versioning Policy](https://fr.react.dev/community/versioning-policy)
+[Contribution Guide](https://fr.legacy.reactjs.org/docs/how-to-contribute.html)
+[Release Channels and Updates](https://fr.legacy.reactjs.org/blog/2019/10/22/react-release-channels.html)
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
