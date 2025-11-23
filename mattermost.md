@@ -193,7 +193,15 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+Mattermost follows a monthly release cycle for its main server versions. A new version is usually published on the 16th of each month, as explained in their official release documentation and blog posts. Their feature release process also follows this monthly rhythm, which shows that updates are delivered frequently and regularly.
+Because of these frequent releases, the Mattermost development process can be considered agile. The project uses iterative planning, where priorities are reviewed and adjusted continuously. Their release planning is done quarterly, but the roadmap is flexible and can change based on community input or new priorities. This ability to adapt, combined with regular time-based releases, shows that Mattermost applies agile principles such as short development cycles, continuous feedback, and incremental delivery.
+
+Sources :
+- [Mattermost's handbook Feature release process](https://handbook.mattermost.com/operations/research-and-development/product/release-process/feature-release.md) 
+- [Mattermost Documentation Server Releases](https://docs.mattermost.com/product-overview/mattermost-server-releases.html)
+
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
