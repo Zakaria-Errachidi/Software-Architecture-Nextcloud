@@ -318,13 +318,13 @@ Later versions consolidated concurrent rendering, automatic batching, and server
 
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?  
 
-### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).  
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
 ### Who decides what's in a release?  
 
-React’s development is open on **GitHub**: both the core team and external contributors submit pull requests, and all go through the same review process. 
+React’s development is open on **GitHub**: both the core team and external contributors submit pull requests, and all go through the same review process.
 
-They also use feature flags to gate potentially breaking or experimental features so that only certain builds (e.g., Experimental) expose them. 
+They also use feature flags to gate potentially breaking or experimental features so that only certain builds (e.g., Experimental) expose them.
 
 The core team has a strong steering role: they decide which features move forward, how to flag them, when to release, etc., but they don’t work in isolation and community contributions are reviewed and discussed.
 
