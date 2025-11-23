@@ -381,37 +381,38 @@ Over time, Nextcloud’s functional evolution has been marked by:
 
 ## Development process
 
-
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-  Nextcloud releases one major version every year (called “Hub”), usually around spring or summer.
-  Between these major releases, the project also provides:
 
-  minor updates every 1–2 months
+Nextcloud releases one major version every year (called “Hub”), usually around spring or summer.
+Between these major releases, the project also provides:
+
+- minor updates every 1–2 months
   (small improvements, bug fixes)
 
-  security patches every few weeks
+- security patches every few weeks
   (sometimes faster if a vulnerability needs fixing)
 
-  Nextcloud’s development process can be considered agile.
-  Here’s why, in simple terms:
+Nextcloud’s development process can be considered agile.
+Here’s why, in simple terms:
 
-Frequent, iterative releases
-New updates come regularly in small increments — a typical agile pattern.
+- Frequent, iterative releases
+  New updates come regularly in small increments — a typical agile pattern.
 
-Strong user and community feedback
-Most issues and feature requests come directly from the community on GitHub, creating a fast feedback loop.
+- Strong user and community feedback
+  Most issues and feature requests come directly from the community on GitHub, creating a fast feedback loop.
 
-Nightly builds, betas, and release candidates
-These allow early testing and continuous improvement before the final release, which aligns with agile principles.
+- Nightly builds, betas, and release candidates
+  These allow early testing and continuous improvement before the final release, which aligns with agile principles.
 
-Collaborative and open development
-The code, discussions, and decisions are public, and anyone can contribute — reflecting the agile philosophy.
+- Collaborative and open development
+  The code, discussions, and decisions are public, and anyone can contribute — reflecting the agile philosophy.
 
 So even if Nextcloud doesn’t officially follow a strict Scrum framework, its workflow is clearly agile, thanks to its frequent updates, openness, and strong collaboration.
 
 So the development cycle is regular and quite fast, with one big yearly update and continuous maintenance throughout the year.
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
