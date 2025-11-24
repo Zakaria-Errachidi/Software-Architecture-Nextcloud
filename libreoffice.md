@@ -274,6 +274,29 @@ Sources:
 
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
+LibreOffice does not require a Contributor License Agreement (CLA) to contribute code.
+
+Instead of transferring rights or signing a centralized agreement, contributors simply certify that they have the right to submit their work and that it can be used under the project’s existing licenses. This is done implicitly when submitting patches.
+
+According to LibreOffice’s official licensing page:
+
+“There is no requirement to assign your copyright to anyone in order to get your code included into LibreOffice.”
+
+The code contributed to LibreOffice is licensed under a dual license scheme :
+
+Mozilla Public License v2.0 (MPL-2.0)
+
+GNU Lesser General Public License v3+ (LGPL-3.0+)
+
+Contributors keep ownership of their intellectual property; they only grant the necessary rights through this dual license. There is therefore no centralized body that owns all contributed IP, unlike projects that use copyright assignment (e.g., FSF software).
+
+The Document Foundation (TDF) plays a role of license steward, ensuring that all contributions comply with the dual-licensing model, but it does not take ownership of the contributors’ code.
+
+Source :
+
+- [The Document Foundation – License Policy](https://wiki.documentfoundation.org/License_Policy)
+- [LibreOffice – Licenses](https://www.libreoffice.org/about-us/licenses)
+
 ## Contributing to the software
 
 *There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
