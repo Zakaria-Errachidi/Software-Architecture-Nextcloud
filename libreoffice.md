@@ -289,7 +289,21 @@ Sources :
 - [Development versions | LibreOffice](https://www.libreoffice.org/download/pre-releases/)
 - [QA — The Document Foundation Wiki](https://wiki.documentfoundation.org/QA)
 
-### Who decides what's in a release?
+## Who decides what's in a release?
+
+LibreOffice follows a time-based release model, which means that releases do not wait for specific features or bug fixes but are based on a predefined schedule. New major versions are released every six months, in February and August.
+
+The **Engineering Steering Committee (ESC)** provides technical guidance on strategic issues and theoretically consists of the best engineers from the community. The ESC's mission is to provide technical advice and resolve technical conflicts.
+
+In case of serious technical problems with a release - for example, if a final Release Candidate has a catastrophic problem - the decision to delay or adjust the release must be made at a meeting of the Engineering Steering Committee.
+
+However, given the community-driven nature of the project, developers choose the features they want to add based on their own needs or those of their clients. The process is therefore more decentralized than in a traditional corporate project.
+
+**Sources:**
+
+- [ReleasePlan - The Document Foundation Wiki](https://wiki.documentfoundation.org/ReleasePlan)
+- [Governance | LibreOffice](https://www.libreoffice.org/about-us/governance/)
+- [Engineering Steering Committee (ESC) - The Document Foundation Wiki](https://wiki.documentfoundation.org/Development/ESC)
 
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
