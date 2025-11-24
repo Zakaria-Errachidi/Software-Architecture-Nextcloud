@@ -269,6 +269,26 @@ Thus, intermediate builds exist, but only as source code, not packaged binaries.
 
 ### Who decides what's in a release?
 
+Scratch is developed and maintained primarily by the Scratch Team at the MIT Media Lab.
+This team is responsible for deciding which features, improvements, and bug fixes go into each release.
+
+The decision-making process is centralized, not community-driven. While external contributions are welcome on GitHub, the roadmap and release priorities are defined internally by the Scratch Team based on:
+
+- Educational goals and child-friendly design principles
+- Technical feasibility
+- Long-term platform strategy
+- Community feedback (issues, forum discussions, educator input)
+- Accessibility and safety requirements
+
+Although Scratch is open source, it does not operate with public roadmaps, voting systems, or community-driven governance. External contributors cannot decide what gets included; instead, the Scratch Team reviews pull requests and chooses which ones align with their vision.
+
+Developers explicitly state that “the Scratch Team has final say on what gets merged” in the GitHub contribution guidelines.
+
+Sources : 
+
+[Scratch GitHub contribution guidelines](https://github.com/scratchfoundation/scratch-editor/blob/develop/.github/CONTRIBUTING.md)
+[Scratch team](https://en.scratch-wiki.info/wiki/Scratch_Team)
+
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
