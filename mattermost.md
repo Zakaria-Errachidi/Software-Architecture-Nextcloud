@@ -264,6 +264,7 @@ Mattermost follows a monthly release cycle for its main server versions. A new v
 Because of these frequent releases, the Mattermost development process can be considered agile. The project uses iterative planning, where priorities are reviewed and adjusted continuously. Their release planning is done quarterly, but the roadmap is flexible and can change based on community input or new priorities. This ability to adapt, combined with regular time-based releases, shows that Mattermost applies agile principles such as short development cycles, continuous feedback, and incremental delivery.
 
 Sources :
+
 - [Mattermost's handbook Feature release process](https://handbook.mattermost.com/operations/research-and-development/product/release-process/feature-release.md)
 - [Mattermost Documentation Server Releases](https://docs.mattermost.com/product-overview/mattermost-server-releases.html)
 
