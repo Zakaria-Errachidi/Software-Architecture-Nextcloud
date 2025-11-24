@@ -284,7 +284,7 @@ Although Scratch is open source, it does not operate with public roadmaps, votin
 
 Developers explicitly state that “the Scratch Team has final say on what gets merged” in the GitHub contribution guidelines.
 
-Sources : 
+Sources :
 
 [Scratch GitHub contribution guidelines](https://github.com/scratchfoundation/scratch-editor/blob/develop/.github/CONTRIBUTING.md)
 [Scratch team](https://en.scratch-wiki.info/wiki/Scratch_Team)
