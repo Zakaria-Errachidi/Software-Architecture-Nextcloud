@@ -11,6 +11,10 @@ It’s trusted by highly sensitive organizations, including the U.S. Navy and co
 
 Sources: [https://mattermost.com/platform-overview/](https://mattermost.com/platform-overview/)
 
+- What are the main technologies used?
+- Approximate number of users (if possible)
+- Success story: one particularly successful use of the software
+
 ### What are the main technologies used?
 
 - Backend: Written in [Go](https://go.dev/), providing high performance and concurrent processing
@@ -53,6 +57,18 @@ Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customer
 
 Mattermost was initiated in 2011 by SpinPunch, an online gaming studio founded by Ian Tien. At that time, the team was using an HTML5 game engine and had developed an internal messaging tool to communicate during game development. Facing limitations with existing solutions, they decided to repurpose and improve their own internal messaging tool. In 2015, Ian Tien and his team transformed this tool into a full open-source project, giving birth Mattermost, a team communication platform designed as an open-source alternative to Slack.
 
+Sources: [https://mattermost.com/open-source/](https://mattermost.com/open-source/)
+
+- Who are the main current contributors?
+- Who are the main users?
+- How is organized the community? (forums, mailing list, web site, etc)
+
+## Evolution of the project
+
+- Project timeline (with key dates)
+- Evolution of the source code (using sites like [openhub](https://www.openhub.net))
+- Main technical changes over time
+
 Sources: [Mattermost's official website](https://mattermost.com/open-source/)
 
 ### Who are the main current contributors?
@@ -81,8 +97,6 @@ Sources :
 
 - [Mattermost's support page](https://mattermost.com/support/)
 - [Mattermost's contributors community rules](https://developers.mattermost.com/contribute/good-decisions/#)
-
-## Evolution of the project
 
 ### Project timeline (with key dates)
 
@@ -187,6 +201,8 @@ Bug fixes
 - Fixed unnecessary email verification for SAML/LDAP users
 - Fixed thread view crashes and Elasticsearch issues for new users
 
+Sources: [mattermost site web](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
+
 Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
 
 ## Development process
@@ -194,7 +210,6 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
 - How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 
 ### Who decides what's in a release?
 
@@ -212,6 +227,43 @@ Sources :
 
 - [Mattermost's developer documentation](https://developers.mattermost.com/contribute/expectations/)
 - [Mattermost's contributor agreement](https://mattermost.com/mattermost-contributor-agreement/)
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+Mattermost does provide intermediate development releases for testing purposes, but in a structured and controlled way.
+
+- Release Candidates (RC)
+
+Before major or security releases are finalized, Mattermost publishes release candidates (RC). These RC builds allow administrators to:
+
+- test upcoming changes
+- validate compatibility in their environments
+- report problems before the final version is released
+
+This makes RCs the main publicly available “testing” builds.
+
+- Extended Support Releases (ESR)
+
+Mattermost also offers Extended Support Releases, which are long-term stable versions with:
+
+- fewer updates
+- security and major bug fixes applied to earlier releases over a longer period
+
+These ESR versions are not development builds, but they allow organizations to plan upgrades and test new ESRs before the older one reaches end of life. This makes RCs the main publicly available “testing” builds.
+
+- No public nightly builds for the server
+
+Mattermost does not provide nightly or continuous development snapshots of the server to the public, unlike some open-source projects that publish experimental builds every night.
+Monthly feature releases and RCs are the main way users can test upcoming changes.
+
+- Desktop application
+
+For the Desktop app, development builds are made available (e.g., nightly or pre-release versions), so power users can test new features earlier.
+
+- Who decides what's in a release?
+- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+Sources : [Mattermost's official website](https://docs.mattermost.com/product-overview/release-policy.html)
 
 ## Contributing to the software
 
