@@ -1,4 +1,4 @@
-    # Godot Engine
+# Godot Engine
 
 *Nathan Fastyn, Whitney Wable, Laura Yapo, Thomas Dubleumortier.*
 
@@ -237,14 +237,14 @@ sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [G
 - Who decides what's in a release?
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
-## Contributing to the software
-Contributing to Godot is straightforward, as the project maintains many good first issues and documentation tasks suitable for newcomers. 
-These issues are often simple improvements that remain open mainly because core developers focus on larger engine features. 
-The contribution workflow follows the usual open-source pattern: fork the repository, implement the fix locally, then open a pull request following the project’s guidelines. 
+### Contributing to the software
+Contributing to Godot is straightforward, as the project maintains many good first issues and documentation tasks suitable for newcomers.
+These issues are often simple improvements that remain open mainly because core developers focus on larger engine features.
+The contribution workflow follows the usual open-source pattern: fork the repository, implement the fix locally, then open a pull request following the project’s guidelines.
 
 Reviews are carried out by maintainers, who provide feedback before merging.
 
-For this assignment, I focused on the installation process. I selected a documentation issue related to missing installation instructions, updated the relevant section, and added a small script to streamline the setup. 
+For this assignment, I focused on the installation process. I selected a documentation issue related to missing installation instructions, updated the relevant section, and added a small script to streamline the setup.
 After minor adjustments requested by reviewers, the contribution was accepted. The overall process reflects Godot’s collaborative and community-driven development model.
 
 Sources:
