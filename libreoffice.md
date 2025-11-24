@@ -270,7 +270,7 @@ Sources:
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
-Yes, intermediate and development releases of LibreOffice are routinely made available for testing purposes, which is a standard practice for a community driven Free and Open Source Software (FOSS) project.
+Yes, intermediate and development releases of LibreOffice are routinely made available for testing purposes, which is a standard practice for a community driven Free and Open Source Software project.
 
 The project utilizes various stages to ensure stability before a major release.
 
@@ -284,7 +284,7 @@ Release Candidates, in particular, are intended for widespread testing by the ge
 
 Testers are strongly encouraged to report any issues found in these builds to help improve the final product's quality and stability.
 
-Source :
+Sources :
 
 - [Development versions | LibreOffice](https://www.libreoffice.org/download/pre-releases/)
 - [QA — The Document Foundation Wiki](https://wiki.documentfoundation.org/QA)
