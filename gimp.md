@@ -192,13 +192,13 @@ The development model is openly community-driven: contributors submit patches, t
 Because development is iterative, incremental, community-collaborative, and centered around milestone features rather than long-term waterfall planning, it can be considered partially agile, even if it doesn’t follow a formal Agile methodology like Scrum or Kanban. The project reflects agile characteristics such as continuous contribution, iterative improvements, and public issue tracking—but without fixed sprints or release dates.
 [Gnome developers](https://developer.gnome.org/)
 
-### Availability of Intermediate and Development Releases in GIMP
+### Are intermediate/development release made available for testing purpose?
 
 GIMP provides **intermediate and development releases** for testing
 purposes, including **release candidates (RCs)** and **nightly
 development builds**.
 
-## Release Candidates (RCs)
+- Release Candidates (RCs)
 
 GIMP frequently publishes release candidates before major releases to
 allow community testing.
@@ -212,7 +212,7 @@ Examples:
 These RC versions are explicitly intended for users to test new features
 and report issues before the final release.
 
-## Nightly / Development Builds
+- Nightly / Development Builds
 
 GIMP also provides **nightly development builds**, generated
 automatically through their Continuous Integration pipeline.
