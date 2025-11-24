@@ -291,6 +291,16 @@ Sources :
 
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
+According to the official Scratch GitHub contribution guidelines, **there is no Contributor License Agreement (CLA) required** before contributing to the Scratch codebase.
+
+By submitting a pull request, contributors implicitly agree that their contribution will be included under the project’s existing open-source license (GPLv2 for the Scratch Editor). No separate legal document needs to be signed.
+
+Regarding intellectual property, **yes, it is centrally managed** in practice.  
+The Scratch codebase is maintained by the **Scratch Foundation**, which oversees the project, its repositories, and the integration of community contributions. Any contribution merged into the project is governed by the project’s license and maintained under the stewardship of this organization.
+
+Sources :
+[Scratch GitHub contribution guidelines](https://github.com/scratchfoundation/scratch-editor/blob/develop/.github/CONTRIBUTING.md)
+
 ## Contributing to the software
 
 *There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
