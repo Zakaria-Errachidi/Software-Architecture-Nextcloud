@@ -481,7 +481,6 @@ This process ensures a balance between company direction and open-source communi
 - [Nextcloud GitHub](https://github.com/nextcloud)  
 - [Nextcloud Changelog](https://nextcloud.com/changelog)  
 
-
 ## Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 Short answer: **No**, Nextcloud does not require a Contributor License Agreement (CLA) for contributions.
