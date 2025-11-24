@@ -223,10 +223,83 @@ Sources :
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+Looking at Scratch’s version history:
+
+- Scratch 1.0, 1.1 and 1.2 was released in 2007.
+- Scratch 1.3 was released in 2008
+- Scratch 1.4 was released in 2009.
+- Scratch 2.0 was released in 2013.
+- Scratch 3.0 was released 2019.
+
+That suggests major version releases happen roughly every 4–6 years, but there's no fixed schedule.
+In fact, some in the community argue that the “pattern” is more coincidental than planned.
+Updates are sporadic and seem to only happen for major changes, for example,
+Scratch became available as a web-based application following the 2.0 release,
+and discarded Flash based technology in the 3.0 release.
+
+Additionally, Scratch is not publicly structured around sprints
+
+Therefore it seems hard to qualify the development process as agile, as the public release cadence is too slow,
+and we don’t have evidence of time-boxed sprints or rapid, public-facing iterations.
+
+However, internally, it's quite likely they use incremental and adaptive practices,
+because they need to respond to changing web technologies and user/community feedback.
+So, they may follow some hybrid model rather than a pure “agile” framework like Scrum
+
+Sources :
+
+- [Scratch version history](https://en.scratch-wiki.info/wiki/Scratch_Versions)
+- [Article on The Complete History of Scratch Versions](https://itsmybot.com/complete-history-of-scratch-versions/)
+- [Forum discussion on hypothetical 4.0 release](https://scratch.mit.edu/discuss/topic/786316/?page=1#post-8204467)
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+Yes, but only through GitHub, not through official public release.
+Scratch does not provide nightly builds, beta release, or public release candidates.
+
+However :
+
+- All official repositories contain the active development branches.
+- Developers can clone and run these version locally.
+- Contributors can test features before they are merged by using branches and PR previews.
+
+Thus, intermediate builds exist, but only as source code, not packaged binaries.
+
+### Who decides what's in a release?
+
+Scratch is developed and maintained primarily by the Scratch Team at the MIT Media Lab.
+This team is responsible for deciding which features, improvements, and bug fixes go into each release.
+
+The decision-making process is centralized, not community-driven. While external contributions are welcome on GitHub, the roadmap and release priorities are defined internally by the Scratch Team based on:
+
+- Educational goals and child-friendly design principles
+- Technical feasibility
+- Long-term platform strategy
+- Community feedback (issues, forum discussions, educator input)
+- Accessibility and safety requirements
+
+Although Scratch is open source, it does not operate with public roadmaps, voting systems, or community-driven governance. External contributors cannot decide what gets included; instead, the Scratch Team reviews pull requests and chooses which ones align with their vision.
+
+Developers explicitly state that “the Scratch Team has final say on what gets merged” in the GitHub contribution guidelines.
+
+Sources :
+
+[Scratch GitHub contribution guidelines](https://github.com/scratchfoundation/scratch-editor/blob/develop/.github/CONTRIBUTING.md)
+[Scratch team](https://en.scratch-wiki.info/wiki/Scratch_Team)
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+According to the official Scratch GitHub contribution guidelines, **there is no Contributor License Agreement (CLA) required** before contributing to the Scratch codebase.
+
+By submitting a pull request, contributors implicitly agree that their contribution will be included under the project’s existing open-source license (GPLv2 for the Scratch Editor). No separate legal document needs to be signed.
+
+Regarding intellectual property, **yes, it is centrally managed** in practice.  
+The Scratch codebase is maintained by the **Scratch Foundation**, which oversees the project, its repositories, and the integration of community contributions. Any contribution merged into the project is governed by the project’s license and maintained under the stewardship of this organization.
+
+Sources :
+[Scratch GitHub contribution guidelines](https://github.com/scratchfoundation/scratch-editor/blob/develop/.github/CONTRIBUTING.md)
 
 ## Contributing to the software
 
