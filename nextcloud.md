@@ -433,6 +433,7 @@ Nextcloud provides **intermediate or development releases** so that developers, 
 Nextcloud uses a mixed governance model combining leadership from **Nextcloud GmbH** with contributions from the open-source community. Release content is determined through collaboration between core maintainers, app developers, and external contributors.
 
 ### Core maintainers and Nextcloud GmbH
+
 Most high-level decisions come from the core maintainers, many of whom work at Nextcloud GmbH.  
 They define:
 - the main roadmap,
@@ -443,6 +444,7 @@ They define:
 They also coordinate large initiatives such as UI redesigns, performance improvements, or security enhancements.
 
 ### Community contributions
+
 Nextcloud is fully developed in the open on GitHub.  
 Community members can propose features or fixes through:
 - pull requests,
@@ -452,6 +454,7 @@ Community members can propose features or fixes through:
 However, merging a feature requires approval from maintainers and successful CI tests to ensure stability.
 
 ### App maintainers
+
 Each official app (Files, Calendar, Talk, Mail, Photos, etc.) has its own maintainers who decide:
 - their feature roadmap,
 - merge approvals,
@@ -460,6 +463,7 @@ Each official app (Files, Calendar, Talk, Mail, Photos, etc.) has its own mainta
 They coordinate with the core team when an API or server change affects their app.
 
 ### Final release integration
+
 A feature is included in a release when:
 - it has been reviewed and approved,
 - CI pipelines pass,
