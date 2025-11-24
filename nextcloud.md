@@ -428,11 +428,11 @@ Nextcloud provides **intermediate or development releases** so that developers, 
 
 - [Nextcloud release channels and how to track them](https://nextcloud.com/blog/nextcloud-release-channels-and-how-to-track-them/)  
 
-## Who decides what's in a release?
+### Who decides what's in a release?
 
 Nextcloud uses a mixed governance model combining leadership from **Nextcloud GmbH** with contributions from the open-source community. Release content is determined through collaboration between core maintainers, app developers, and external contributors.
 
-### Core maintainers and Nextcloud GmbH
+#### Core maintainers and Nextcloud GmbH
 
 Most high-level decisions come from the core maintainers, many of whom work at Nextcloud GmbH.  
 They define:
@@ -444,7 +444,7 @@ They define:
 
 They also coordinate large initiatives such as UI redesigns, performance improvements, or security enhancements.
 
-### Community contributions
+#### Community contributions
 
 Nextcloud is fully developed in the open on GitHub.  
 Community members can propose features or fixes through:
@@ -455,7 +455,7 @@ Community members can propose features or fixes through:
 
 However, merging a feature requires approval from maintainers and successful CI tests to ensure stability.
 
-### App maintainers
+#### App maintainers
 
 Each official app (Files, Calendar, Talk, Mail, Photos, etc.) has its own maintainers who decide:
 
@@ -465,7 +465,7 @@ Each official app (Files, Calendar, Talk, Mail, Photos, etc.) has its own mainta
 
 They coordinate with the core team when an API or server change affects their app.
 
-### Final release integration
+#### Final release integration
 
 A feature is included in a release when:
 
@@ -481,7 +481,7 @@ This process ensures a balance between company direction and open-source communi
 - [Nextcloud GitHub](https://github.com/nextcloud)  
 - [Nextcloud Changelog](https://nextcloud.com/changelog)  
 
-## Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 Short answer: **No**, Nextcloud does not require a Contributor License Agreement (CLA) for contributions.
 
