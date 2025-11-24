@@ -228,10 +228,9 @@ These builds:
 
 GIMP maintains development milestones and version planning via GitLab.
 
--   Milestones for upcoming releases can be found on the GitLab
+- Milestones for upcoming releases can be found on the GitLab
     development tracker.
-
--   Development updates and roadmap details are sometimes posted on the
+- Development updates and roadmap details are sometimes posted on the
     developer site.
 
 [gimp1](https://www.gimp.org/news/2025/02/10/gimp-3-0-RC3-released/)
