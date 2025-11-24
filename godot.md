@@ -238,6 +238,7 @@ sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [G
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ### Contributing to the software
+
 Contributing to Godot is straightforward, as the project maintains many good first issues and documentation tasks suitable for newcomers.
 These issues are often simple improvements that remain open mainly because core developers focus on larger engine features.
 The contribution workflow follows the usual open-source pattern: fork the repository, implement the fix locally, then open a pull request following the project’s guidelines.
