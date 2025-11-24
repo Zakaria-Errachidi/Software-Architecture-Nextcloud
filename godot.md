@@ -233,7 +233,7 @@ The project’s development process is very agile-like: it uses iterative develo
 
 sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [GodotEngine](https://godotengine.org/article/release-management-4-1/)
 
-### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
 ### Who decides what's in a release?
 
