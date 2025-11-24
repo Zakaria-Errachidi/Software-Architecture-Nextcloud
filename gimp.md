@@ -194,9 +194,9 @@ Because development is iterative, incremental, community-collaborative, and cent
 
 ### Are intermediate/development release made available for testing purpose?
 
-GIMP provides **intermediate and development releases** for testing
-purposes, including **release candidates (RCs)** and **nightly
-development builds**.
+GIMP provides intermediate and development releases for testing
+purposes, including release candidates (RCs) and nightly
+development builds.
 
 - Release Candidates (RCs)
 
@@ -223,6 +223,16 @@ These builds:
 - Are **unstable** and intended for **testing only**, not production
   use.\
 - Contain work‑in‑progress features that may change before release.
+
+- Milestones and Roadmap
+
+GIMP maintains development milestones and version planning via GitLab.
+
+-   Milestones for upcoming releases can be found on the GitLab
+    development tracker.
+
+-   Development updates and roadmap details are sometimes posted on the
+    developer site.
 
 [gimp1](https://www.gimp.org/news/2025/02/10/gimp-3-0-RC3-released/)
 [gimp2](https://www.gimp.org/downloads/devel/)
