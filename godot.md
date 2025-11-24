@@ -234,7 +234,15 @@ The project’s development process is very agile-like: it uses iterative develo
 sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [GodotEngine](https://godotengine.org/article/release-management-4-1/)
 
 - Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
+
+### Who decides what's in a release?
+
+Decisions about what goes into a Godot release are made mainly by the maintainers responsible for each area of the engine (called area owners) and the project leadership team.
+Area owners review and approve changes within their domain, while project leaders step in when consensus cannot be reached.
+The community can propose features through pull requests, but the final decision always rests with the maintainers.
+
+sources: [Godot engine governance](https://godotengine.org/governance/), [Godot Docs Release policy](https://docs.godotengine.org/en/stable/about/release_policy.html)
+
 - Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 ## Contributing to the software
