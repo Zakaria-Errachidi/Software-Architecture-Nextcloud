@@ -436,6 +436,7 @@ Nextcloud uses a mixed governance model combining leadership from **Nextcloud Gm
 
 Most high-level decisions come from the core maintainers, many of whom work at Nextcloud GmbH.  
 They define:
+
 - the main roadmap,
 - major new features,
 - architectural changes,
@@ -447,6 +448,7 @@ They also coordinate large initiatives such as UI redesigns, performance improve
 
 Nextcloud is fully developed in the open on GitHub.  
 Community members can propose features or fixes through:
+
 - pull requests,
 - issue discussions,
 - improvement proposals.
@@ -456,6 +458,7 @@ However, merging a feature requires approval from maintainers and successful CI 
 ### App maintainers
 
 Each official app (Files, Calendar, Talk, Mail, Photos, etc.) has its own maintainers who decide:
+
 - their feature roadmap,
 - merge approvals,
 - app-specific releases.
@@ -465,6 +468,7 @@ They coordinate with the core team when an API or server change affects their ap
 ### Final release integration
 
 A feature is included in a release when:
+
 - it has been reviewed and approved,
 - CI pipelines pass,
 - documentation and translations are ready,
@@ -473,6 +477,7 @@ A feature is included in a release when:
 This process ensures a balance between company direction and open-source community participation.
 
 **Sources:**  
+
 - [Nextcloud GitHub](https://github.com/nextcloud)  
 - [Nextcloud Changelog](https://nextcloud.com/changelog)  
 
