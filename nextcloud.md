@@ -364,20 +364,6 @@ Over time, Nextcloud’s functional evolution has been marked by:
 **Sources:**
 
 - [Nextcloud Blog](https://nextcloud.com/blog/welcome-to-nextcloud/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-9-has-arrived/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-talk-12-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-12-brings-more-security-and-a-new-collaboration-features/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-18-hub-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-flow-makes-everyday-tasks-easier/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-18-hub-whats-new/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-21-with-up-to-10x-better-performance-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-talk-comes-with-new-features-in-hub-21/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-23-brings-you-a-new-generation-of-collaboration/)
-- [Nextcloud Blog](https://nextcloud.com/blog/whiteboard-realtime-collaboration-in-hub-23/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-4-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/hub-4-brings-powerful-ai-to-nextcloud/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-6-is-here/)
 
 ## Development process
 
@@ -445,6 +431,19 @@ Nextcloud provides **intermediate or development releases** so that developers, 
 ## Who decides what's in a release?
 
 ## Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+Short answer: **No**, Nextcloud does not require a Contributor License Agreement (CLA) for contributions.
+
+According to Nextcloud’s own blog from their “developer program” launch, they say: "There is no Contributor License Agreement or other legal work or contracts needed. No one has to transfer ownership of the code to another entity."
+  *([Source: Nextcloud Blog](https://nextcloud.com/fr/blog/new-nextcloud-developer-program-work-with-us/))*
+
+In a discussion on their community forum (or meta), they explain their model more precisely: they accept contributions under the same license as the project (“inbound ≡ outbound”).
+  *([Source: Nextcloud community](https://help.nextcloud.com/t/cla-caa-ca-etc-etc-let-s-get-it-right/588))*
+
+Independent analyses also confirm: in a study, Nextcloud is described as “licensed under AGPL-3.0 and does not require a contributor license agreement.”
+  *([Source: assets.innovazione.gov.it](https://assets.innovazione.gov.it/1632481226-cnectopensourcestudyen2862021lmbhsihncec7jedshxkk1jlz079021.pdf))*
+
+So overall, Nextcloud uses a model where contributions are made under the same open-source license (*AGPLv3*), without asking contributors to sign over copyright or sign a separate CLA.
 
 ## Contributing to the software
 
