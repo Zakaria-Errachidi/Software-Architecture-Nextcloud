@@ -430,6 +430,49 @@ Nextcloud provides **intermediate or development releases** so that developers, 
 
 ## Who decides what's in a release?
 
+Nextcloud uses a mixed governance model combining leadership from **Nextcloud GmbH** with contributions from the open-source community. Release content is determined through collaboration between core maintainers, app developers, and external contributors.
+
+### Core maintainers and Nextcloud GmbH
+Most high-level decisions come from the core maintainers, many of whom work at Nextcloud GmbH.  
+They define:
+- the main roadmap,
+- major new features,
+- architectural changes,
+- and release schedules.
+
+They also coordinate large initiatives such as UI redesigns, performance improvements, or security enhancements.
+
+### Community contributions
+Nextcloud is fully developed in the open on GitHub.  
+Community members can propose features or fixes through:
+- pull requests,
+- issue discussions,
+- improvement proposals.
+
+However, merging a feature requires approval from maintainers and successful CI tests to ensure stability.
+
+### App maintainers
+Each official app (Files, Calendar, Talk, Mail, Photos, etc.) has its own maintainers who decide:
+- their feature roadmap,
+- merge approvals,
+- app-specific releases.
+
+They coordinate with the core team when an API or server change affects their app.
+
+### Final release integration
+A feature is included in a release when:
+- it has been reviewed and approved,
+- CI pipelines pass,
+- documentation and translations are ready,
+- and maintainers tag the final release on GitHub.
+
+This process ensures a balance between company direction and open-source community participation.
+
+**Sources:**  
+- [Nextcloud GitHub](https://github.com/nextcloud)  
+- [Nextcloud Changelog](https://nextcloud.com/changelog)  
+
+
 ## Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
 Short answer: **No**, Nextcloud does not require a Contributor License Agreement (CLA) for contributions.
