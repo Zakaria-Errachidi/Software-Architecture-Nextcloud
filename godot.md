@@ -233,7 +233,7 @@ The project’s development process is very agile-like: it uses iterative develo
 
 sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [GodotEngine](https://godotengine.org/article/release-management-4-1/)
 
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
 
 ### Who decides what's in a release?
 
@@ -243,7 +243,13 @@ The community can propose features through pull requests, but the final decision
 
 sources: [Godot engine governance](https://godotengine.org/governance/), [Godot Docs Release policy](https://docs.godotengine.org/en/stable/about/release_policy.html)
 
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+Godot does not require a Contributor License Agreement (CLA) to contribute to the engine, and intellectual property (IP) is not transferred to nor managed by any centralized body.
+
+Godot is created and distributed under the MIT License. It doesn't have a sole owner, as every contributor that submits code to the project does it under this same license and keeps ownership of their contribution, the only requirement is to include the license text somewhere in your game or derivative project.
+
+sources: [Godot engine licence](https://docs.godotengine.org/en/stable/about/complying_with_licenses.html)
 
 ## Contributing to the software
 
