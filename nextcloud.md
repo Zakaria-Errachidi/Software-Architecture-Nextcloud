@@ -319,11 +319,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 
 #### Collaboration & Communication Enhancements
 
-- In **Nextcloud Talk**:
-        - “Raise Hand” feature in video calls.
-        - Message status indicators (sent, seen).
-        - Bridge support to external chat/video platforms (Slack, MS Teams, IRC, Matrix, etc.).
-        - Improved call UI: collapsible video bar, screen sharing, better device selection, lower CPU usage.
+- In **Nextcloud Talk**: - “Raise Hand” feature in video calls. - Message status indicators (sent, seen). - Bridge support to external chat/video platforms (Slack, MS Teams, IRC, Matrix, etc.). - Improved call UI: collapsible video bar, screen sharing, better device selection, lower CPU usage.
 
 #### Team & Approval Workflows (Hub 21+)
 
@@ -338,12 +334,7 @@ Overall, Nextcloud’s technical evolution reflects a continuous focus on perfor
 - **Interactive widgets** (Hub 8): embed apps (like calendars, deck boards) as widgets in other apps (Talk chats, text files, etc.).
 - **Team management (“Teams”)**: improved Circles + team overview dashboard, making it easier to manage shared resources (Deck boards, Talk rooms, etc.).
 - **Forms ↔ Tables integration**: data submitted via Nextcloud Forms can be automatically synced into Tables / spreadsheets.
-- In Hub 25 (Autumn):
-        - UI redesign: lighter look, new icons, themes, more tactile feel.
-        - New document / sheet / presentation templates out of the box, plus user-managed custom templates.
-        - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI).
-        - Talk improvements: message threading, live transcription, better status indicators, automation, device management.
-        - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
+- In Hub 25 (Autumn): - UI redesign: lighter look, new icons, themes, more tactile feel. - New document / sheet / presentation templates out of the box, plus user-managed custom templates. - Whiteboard improvements: shape library, presentation mode, grid alignment, diagram generation (e.g. Mermaid via AI). - Talk improvements: message threading, live transcription, better status indicators, automation, device management. - Calendar: “suggested times” invitations, free/busy API, fullscreen event views.
 
 #### AI & Assistant Features
 
@@ -373,29 +364,137 @@ Over time, Nextcloud’s functional evolution has been marked by:
 **Sources:**
 
 - [Nextcloud Blog](https://nextcloud.com/blog/welcome-to-nextcloud/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-9-has-arrived/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-talk-12-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-12-brings-more-security-and-a-new-collaboration-features/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-18-hub-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-flow-makes-everyday-tasks-easier/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-18-hub-whats-new/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-21-with-up-to-10x-better-performance-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-talk-comes-with-new-features-in-hub-21/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-23-brings-you-a-new-generation-of-collaboration/)
-- [Nextcloud Blog](https://nextcloud.com/blog/whiteboard-realtime-collaboration-in-hub-23/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-4-is-here/)
-- [Nextcloud Blog](https://nextcloud.com/blog/hub-4-brings-powerful-ai-to-nextcloud/)
-- [Nextcloud Blog](https://nextcloud.com/blog/nextcloud-hub-6-is-here/)
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+Nextcloud releases one major version every year (called “Hub”), usually around spring or summer.
+Between these major releases, the project also provides:
+
+- minor updates every 1–2 months
+  (small improvements, bug fixes)
+
+- security patches every few weeks
+  (sometimes faster if a vulnerability needs fixing)
+
+Nextcloud’s development process can be considered agile.
+Here’s why, in simple terms:
+
+- Frequent, iterative releases
+  New updates come regularly in small increments — a typical agile pattern.
+
+- Strong user and community feedback
+  Most issues and feature requests come directly from the community on GitHub, creating a fast feedback loop.
+
+- Nightly builds, betas, and release candidates
+  These allow early testing and continuous improvement before the final release, which aligns with agile principles.
+
+- Collaborative and open development
+  The code, discussions, and decisions are public, and anyone can contribute — reflecting the agile philosophy.
+
+So even if Nextcloud doesn’t officially follow a strict Scrum framework, its workflow is clearly agile, thanks to its frequent updates, openness, and strong collaboration.
+
+So the development cycle is regular and quite fast, with one big yearly update and continuous maintenance throughout the year.
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+Nextcloud provides **intermediate or development releases** so that developers, testers, and the community can try out new features, find bugs, and give feedback **before the official release**. These releases are **not recommended for production use**.
+
+#### 1. Daily / Nightly Builds
+
+- Automatically generated **every day** from the latest Nextcloud code.
+- Include the **very latest features and fixes**, but may contain bugs.
+- **Purpose:** Allows developers and testers to **see upcoming features** and test them early.
+- **Not recommended** for production systems.
+
+#### 2. Beta Releases
+
+- Released during the development phase of a new major version (about 10 weeks before final release).
+- More stable than nightly builds, but still **pre-release versions**.
+- **Purpose:** Community members can **test features, report bugs, and improve the final release**.
+
+#### 3. Release Candidates (RCs)
+
+- Versions that are **almost ready for the final release**, coming after betas.
+- **Purpose:** Catch **last-minute bugs or issues** before the stable release.
+
+#### 4. Milestones / Pre-releases
+
+- Occasionally provided for **app developers** or testers to check upcoming changes in features or APIs.
+- **Purpose:** Helps developers **prepare their apps** for the next Nextcloud version.
+
+**Sources:**
+
+- [Nextcloud release channels and how to track them](https://nextcloud.com/blog/nextcloud-release-channels-and-how-to-track-them/)  
+
+### Who decides what's in a release?
+
+Nextcloud uses a mixed governance model combining leadership from **Nextcloud GmbH** with contributions from the open-source community. Release content is determined through collaboration between core maintainers, app developers, and external contributors.
+
+#### Core maintainers and Nextcloud GmbH
+
+Most high-level decisions come from the core maintainers, many of whom work at Nextcloud GmbH.  
+They define:
+
+- the main roadmap,
+- major new features,
+- architectural changes,
+- and release schedules.
+
+They also coordinate large initiatives such as UI redesigns, performance improvements, or security enhancements.
+
+#### Community contributions
+
+Nextcloud is fully developed in the open on GitHub.  
+Community members can propose features or fixes through:
+
+- pull requests,
+- issue discussions,
+- improvement proposals.
+
+However, merging a feature requires approval from maintainers and successful CI tests to ensure stability.
+
+#### App maintainers
+
+Each official app (Files, Calendar, Talk, Mail, Photos, etc.) has its own maintainers who decide:
+
+- their feature roadmap,
+- merge approvals,
+- app-specific releases.
+
+They coordinate with the core team when an API or server change affects their app.
+
+#### Final release integration
+
+A feature is included in a release when:
+
+- it has been reviewed and approved,
+- CI pipelines pass,
+- documentation and translations are ready,
+- and maintainers tag the final release on GitHub.
+
+This process ensures a balance between company direction and open-source community participation.
+
+**Sources:**  
+
+- [Nextcloud GitHub](https://github.com/nextcloud)  
+- [Nextcloud Changelog](https://nextcloud.com/changelog)  
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+Short answer: **No**, Nextcloud does not require a Contributor License Agreement (CLA) for contributions.
+
+According to Nextcloud’s own blog from their “developer program” launch, they say: "There is no Contributor License Agreement or other legal work or contracts needed. No one has to transfer ownership of the code to another entity."
+  *([Source: Nextcloud Blog](https://nextcloud.com/fr/blog/new-nextcloud-developer-program-work-with-us/))*
+
+In a discussion on their community forum (or meta), they explain their model more precisely: they accept contributions under the same license as the project (“inbound ≡ outbound”).
+  *([Source: Nextcloud community](https://help.nextcloud.com/t/cla-caa-ca-etc-etc-let-s-get-it-right/588))*
+
+Independent analyses also confirm: in a study, Nextcloud is described as “licensed under AGPL-3.0 and does not require a contributor license agreement.”
+  *([Source: assets.innovazione.gov.it](https://assets.innovazione.gov.it/1632481226-cnectopensourcestudyen2862021lmbhsihncec7jedshxkk1jlz079021.pdf))*
+
+So overall, Nextcloud uses a model where contributions are made under the same open-source license (*AGPLv3*), without asking contributors to sign over copyright or sign a separate CLA.
 
 ## Contributing to the software
 
