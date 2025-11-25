@@ -123,10 +123,41 @@ Functionally, Odoo has grown from a classical ERP (accounting, sales, inventory)
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+- The development cycle of Odoo clearly operates on several layers. Officially, Odoo states that it supports the last three major versions and publishes intermediate "Online versions" every two months for SaaS-hosted databases, which already indicates a very regular pace of functional updates. The Upgrade documentation explains that minor versions are "generally released every two months" and that users should upgrade regularly to remain on a supported version.
+For on-premise installations, the Bugfix updates page specifies that the installers for each version are updated daily and include the latest security fixes, which corresponds to a continuous flow of patches. External analyses (for example from Much Consulting) explicitly describe Odoo's release model as "one major version per year, with minor versions 18.1, 18.2, etc. in between", which matches what is observed in practice (v16 in 2022, v17 in 2023, v18 in 2024, v19 in 2025). In short: ~1 major version per year, minor/Online versions roughly every 2 months, and daily bugfix updates on supported branches.
+([Supported versions](https://www.odoo.com/documentation/19.0/administration/supported_versions.html), [Supported versions](https://www.odoo.com/documentation/13.0/fr/administration/maintain/supported_versions.html), [Upgrade](https://www.odoo.com/documentation/19.0/administration/upgrade.html), [Bugfix updates](https://www.odoo.com/documentation/19.0/administration/on_premise/update.html), [Muchconsulting](https://muchconsulting.com/blog/odoo-2/minor-odoo-releases-89), [Muchconsulting](https://muchconsulting.com/blog/odoo-2/odoo-evolution-101))
+
+- Odoo does not publicly say "we use Scrum with X-week sprints", so we cannot officially label the internal methodology, but everything that is documented points toward an agile and DevOps-oriented process. First, the incremental delivery rhythm (one major version per year, minor/Online versions roughly every two months, and daily bugfixes) shows that Odoo delivers value continuously rather than through rare "big bang" releases. Then, the Contributing page describes a GitHub-based workflow with branches and pull requests to fix bugs or add features, supported by dedicated Git guidelines this is typical of modern agile teams.
+On the quality side, the testing documentation explains that most tests are executed automatically on Runbot every time a commit is pushed to GitHub, and Odoo\.sh is presented as a continuous integration platform tightly integrated with GitHub, using a dedicated Runbot instance to run tests and validate branches. All of this aligns closely with agile principles: short iterations, continuous integration, fast feedback loops, and collaboration through version control and code review. It is therefore reasonable to say that Odoo’s development process is agile in practice, even if the exact internal framework (Scrum, Kanban, etc.) is not publicly detailed.
+([Supported versions](https://www.odoo.com/documentation/19.0/administration/supported_versions.html), [Upgrade](https://www.odoo.com/documentation/19.0/administration/upgrade.html), [Contributing Odoo 19](https://www.odoo.com/documentation/19.0/contributing.html), [Contributing Odoo 18](https://www.odoo.com/documentation/18.0/fr/contributing.html), [Git guidelines](https://www.odoo.com/documentation/19.0/contributing/development/git_guidelines.html),
+[Safeguard your code with unit tests](https://www.odoo.com/documentation/19.0/developer/tutorials/unit_tests.html), [Testing Odoo](https://www.odoo.com/documentation/19.0/developer/reference/backend/testing.html), [Odoo.sh](https://www.odoo.com/fr_FR/event/odoosh-everything-you-need-to-know-about-odoos-continuous-integration-platform-5282/))
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+- Odoo does provide intermediate development versions, but not in the form of traditional public beta releases or release candidates. Instead, the development workflow relies on continuously updated branches and automated build systems.
+The master branch and the SaaS branches (e.g., saas-18.x, saas-19.x) are updated frequently and serve as the main sources of pre-release testing.
+These branches are automatically built and tested through platforms such as Runbot and Odoo.sh, which generate development builds and run extensive unit and integration tests on every commit. Although these builds are accessible to developers and partners for experimentation, Odoo does not generally publish labeled “beta” or “RC” versions for the wider public. In practice, intermediate snapshots and daily builds function as the project’s testing versions, enabling early validation long before the annual major release. ([Builds documentation](https://www.odoo.com/documentation/18.0/administration/odoo_sh/getting_started/builds.html), [Odoo build](https://odoo.build/revisions.html), [GitHub Gist](https://gist.github.com/mao-odoo/42d381faa4790f239de0f676868b9e1b))
+
+### Who decides what's in a release?
+
+- The content of each Odoo release is primarily decided by Odoo S.A., the company behind the project.
+While the community contributes bug fixes, modules, and improvements through GitHub, the overall product direction, feature roadmap, and priorities are defined internally by Odoo’s product and engineering teams.
+According to official statements, Odoo follows an incremental development approach without a long-term, fixed roadmap, allowing the company to plan only a few months ahead and deliver features rapidly.
+Community feedback, partner input, and customer needs influence decisions, but there is no formal governance mechanism in which the community collectively votes on features. As a result, Odoo S.A. maintains full control over what enters a release, ensuring consistency across its annual version cycles and SaaS updates. ([Odoo blog](https://www.odoo.com/fr_FR/forum/aide-1/what-is-the-roadmap-for-odoo-18-what-is-the-plan-for-future-versions-of-odoo-in-the-next-5-years-252987), [Le Filament blog](https://blog.le-filament.com/posts/migration-odoo))
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+- **Yes — a CLA is mandatory.** To contribute to Odoo repositories, you must sign the **Odoo Contributor License Agreement (CLA)**. The requirement and procedure are documented in the official docs and the GitHub workflow. ([Contributor License Agreement — Odoo 19](https://www.odoo.com/documentation/19.0/legal/cla.html), [Contributing guide](https://www.odoo.com/documentation/19.0/contributing/development.html), [Sign-CLA (GitHub)](https://github.com/odoo/odoo/wiki/Sign-CLA))
+
+- **ICLA & CCLA.** Odoo provides two variants: **Individual CLA (ICLA)** and **Corporate CLA (CCLA)**, depending on whether you contribute personally or on behalf of an organization. (PDFs: [ICLA](https://www.odoo.com/files/legal/Odoo-ICLA-v1.0.pdf), [CCLA](https://www.odoo.com/files/legal/Odoo-CCLA-v1.0.pdf))
+
+- **How you sign.** The CLA is signed via a pull request that adds your CLA signature file to the appropriate branch; the PR then shows a CLA check/status. ([Sign-CLA (GitHub)](https://github.com/odoo/odoo/wiki/Sign-CLA))
+
+- **Who manages IP rights.** You **retain copyright** to your contributions, but by signing the CLA you grant Odoo’s **Project Leads (Odoo S.A.)** a broad copyright and patent **license to use, distribute and relicense** your contributions as part of Odoo (e.g., Community and Enterprise). This effectively centralizes IP management with Odoo S.A., while preserving your authorship. (See clause 1–4 in the [ICLA](https://www.odoo.com/files/legal/Odoo-ICLA-v1.0.pdf) / [CCLA](https://www.odoo.com/files/legal/Odoo-CCLA-v1.0.pdf))
+
+- **Note about OCA.** If you contribute to **OCA** (community addons under the Odoo Community Association), the **OCA has its own CLA and governance**, separate from Odoo S.A. ([OCA CLA overview](https://odoo-community.org/about/cla))
 
 ## Contributing to the software
 
