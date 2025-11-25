@@ -234,14 +234,15 @@ The project’s development process is very agile-like: it uses iterative develo
 sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [GodotEngine](https://godotengine.org/article/release-management-4-1/)
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
-Yes — Godot publishes intermediate and development builds explicitly for testing and feedback. 
-As stated in the official release policy, pre-release versions (such as alphas, betas, and release candidates) are made available for testing and are not intended for production. 
 
-Moreover, contributors and users are encouraged to test these builds: according to the contribution docs, “Test official pre-release binaries … such as alpha, beta and release candidate (RC) builds.” 
-When it comes to development snapshots (sometimes called “dev builds” or “-dev” tags), Godot provides source and binary versions so users can try the very latest features or changes. 
-These intermediate versions help catch regressions early, collect community feedback, and stabilize upcoming releases. 
+Yes — Godot publishes intermediate and development builds explicitly for testing and feedback.
+As stated in the official release policy, pre-release versions (such as alphas, betas, and release candidates) are made available for testing and are not intended for production.
 
-source: [GodotEngine](https://docs.godotengine.org/en/stable/about/release_policy.html?utm_source=chatgpt.com)
+Moreover, contributors and users are encouraged to test these builds: according to the contribution docs, “Test official pre-release binaries … such as alpha, beta and release candidate (RC) builds.”
+When it comes to development snapshots (sometimes called “dev builds” or “-dev” tags), Godot provides source and binary versions so users can try the very latest features or changes.
+These intermediate versions help catch regressions early, collect community feedback, and stabilize upcoming releases.
+
+source: [GodotEngine](https://docs.godotengine.org/en/stable/about/release_policy.html)
 
 ### Who decides what's in a release?
 
