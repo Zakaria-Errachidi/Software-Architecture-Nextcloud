@@ -254,10 +254,81 @@ Sources:
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+The LibreOffice development cycle follows a time-based model a new major version is released roughly every six months, typically in February and August. Minor updates (bug fixes and security patches) are then delivered regularly for each branch.
+
+As for whether the process can be considered “agile” the answer is yes, to some extent development is iterative and frequent, with strong community feedback and a low barrier to contributing (for example, through ongoing bugs and patches). However, it is not a full implementation of a formal Agile method (such as Scrum with sprints, daily stand-ups, and a centrally managed product backlog), governance is community-driven and less structured than in a typical Agile team.
+
+Sources:
+
+- [The Document Foundation Wiki - LibreOffice](https://wiki.documentfoundation.org/ReleasePlan)
+- [LibreOffice - Wikipedia](https://en.wikipedia.org/wiki/LibreOffice)
+- [LibreOffice Development Blog](https://dev.blog.documentfoundation.org/2022/01/20/libreoffice-developer-community)
+- [The Document Foundation Wiki - LibreOffice](https://wiki.documentfoundation.org/Development/GetInvolved)
+- [Conference LibreOffice](https://conference.libreoffice.org/assets/Conference/Almeria/agilelo.pdf)
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+Yes, intermediate and development releases of LibreOffice are routinely made available for testing purposes, which is a standard practice for a community driven Free and Open Source Software project.
+
+The project utilizes various stages to ensure stability before a major release.
+
+This includes Nightly Builds, which are produced daily and reflect the most recent code changes.
+
+These are primarily used by core developers and advanced testers.
+
+Closer to an official release, Milestone builds (or Alpha/Beta versions) and Release Candidates (RC) are published.
+
+Release Candidates, in particular, are intended for widespread testing by the general community to catch any last minute, critical bugs before the final stable version is rolled out.
+
+Testers are strongly encouraged to report any issues found in these builds to help improve the final product's quality and stability.
+
+Sources :
+
+- [Development versions | LibreOffice](https://www.libreoffice.org/download/pre-releases/)
+- [QA — The Document Foundation Wiki](https://wiki.documentfoundation.org/QA)
+
+## Who decides what's in a release?
+
+LibreOffice follows a time-based release model, which means that releases do not wait for specific features or bug fixes but are based on a predefined schedule. New major versions are released every six months, in February and August.
+
+The **Engineering Steering Committee (ESC)** provides technical guidance on strategic issues and theoretically consists of the best engineers from the community. The ESC's mission is to provide technical advice and resolve technical conflicts.
+
+In case of serious technical problems with a release - for example, if a final Release Candidate has a catastrophic problem - the decision to delay or adjust the release must be made at a meeting of the Engineering Steering Committee.
+
+However, given the community-driven nature of the project, developers choose the features they want to add based on their own needs or those of their clients. The process is therefore more decentralized than in a traditional corporate project.
+
+**Sources:**
+
+- [ReleasePlan - The Document Foundation Wiki](https://wiki.documentfoundation.org/ReleasePlan)
+- [Governance | LibreOffice](https://www.libreoffice.org/about-us/governance/)
+- [Engineering Steering Committee (ESC) - The Document Foundation Wiki](https://wiki.documentfoundation.org/Development/ESC)
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+LibreOffice does not require a Contributor License Agreement (CLA) to contribute code.
+
+Instead of transferring rights or signing a centralized agreement, contributors simply certify that they have the right to submit their work and that it can be used under the project’s existing licenses. This is done implicitly when submitting patches.
+
+According to LibreOffice’s official licensing page:
+
+“There is no requirement to assign your copyright to anyone in order to get your code included into LibreOffice.”
+
+The code contributed to LibreOffice is licensed under a dual license scheme :
+
+Mozilla Public License v2.0 (MPL-2.0)
+
+GNU Lesser General Public License v3+ (LGPL-3.0+)
+
+Contributors keep ownership of their intellectual property; they only grant the necessary rights through this dual license. There is therefore no centralized body that owns all contributed IP, unlike projects that use copyright assignment (e.g., FSF software).
+
+The Document Foundation (TDF) plays a role of license steward, ensuring that all contributions comply with the dual-licensing model, but it does not take ownership of the contributors’ code.
+
+Source :
+
+- [The Document Foundation – License Policy](https://wiki.documentfoundation.org/License_Policy)
+- [LibreOffice – Licenses](https://www.libreoffice.org/about-us/licenses)
 
 ## Contributing to the software
 
