@@ -5,7 +5,9 @@
         "en"
     ],
     "words": [
+        "reprioritize",
         "Kanban",
+        "licence",
         "React",
         "JSX",
         "Virtual",
@@ -142,9 +144,9 @@
         "Qiita",
         "enlyft",
         "Tien",
-	    "FIPS",
-	    "Bleve",
-	    "mmctl",
+        "FIPS",
+        "Bleve",
+        "mmctl",
         "Codespaces",
         "Informatique",
         "Dissirama",
@@ -282,6 +284,7 @@
         "ONLYOFFICE",
         "Docu",
         "fullscreen",
+        "innovazione",
         "Godot"
     ],
     "flagWords": []
