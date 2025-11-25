@@ -225,10 +225,39 @@ sources:    [Godot 3.0](https://godotengine.org/article/godot-3-0-released/)
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+Godot’s development cycle is relatively fast: the team aims for about three minor releases per year, each following a pattern of roughly three months of feature development and one month of stabilization, with maintenance patches released as needed. Historically, the major version jumps (like from 1.0 to 2.0, or 2.0 to 3.0) took much longer: for example, Godot 1.0 came out in December 2014, 2.0 followed in February 2016, and 3.0 was released in January 2018.
+
+The project’s development process is very agile-like: it uses iterative development, frequent snapshots and betas, and encourages early community feedback, letting features evolve and improve continuously. Because contributors’ availability and community priorities shape which features make it in each cycle, the process remains flexible and responsive. That said, as an open-source, volunteer-driven project, it doesn't use formal sprints or rigid planning like a corporate Scrum team. Nonetheless, the shorter, regular release cycles and the emphasis on feedback and stability reflect core agile values.
+
+sources: [Godot wiki](https://en.wikipedia.org/wiki/Godot_%28game_engine%29), [GodotEngine](https://godotengine.org/article/release-management-4-1/)
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+Yes — Godot publishes intermediate and development builds explicitly for testing and feedback. 
+As stated in the official release policy, pre-release versions (such as alphas, betas, and release candidates) are made available for testing and are not intended for production. 
+
+Moreover, contributors and users are encouraged to test these builds: according to the contribution docs, “Test official pre-release binaries … such as alpha, beta and release candidate (RC) builds.” 
+When it comes to development snapshots (sometimes called “dev builds” or “-dev” tags), Godot provides source and binary versions so users can try the very latest features or changes. 
+These intermediate versions help catch regressions early, collect community feedback, and stabilize upcoming releases. 
+
+source: [GodotEngine](https://docs.godotengine.org/en/stable/about/release_policy.html?utm_source=chatgpt.com)
+
+### Who decides what's in a release?
+
+Decisions about what goes into a Godot release are made mainly by the maintainers responsible for each area of the engine (called area owners) and the project leadership team.
+Area owners review and approve changes within their domain, while project leaders step in when consensus cannot be reached.
+The community can propose features through pull requests, but the final decision always rests with the maintainers.
+
+sources: [Godot engine governance](https://godotengine.org/governance/), [Godot Docs Release policy](https://docs.godotengine.org/en/stable/about/release_policy.html)
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+Godot does not require a Contributor License Agreement (CLA) to contribute to the engine, and intellectual property (IP) is not transferred to nor managed by any centralized body.
+
+Godot is created and distributed under the MIT License. It doesn't have a sole owner, as every contributor that submits code to the project does it under this same license and keeps ownership of their contribution, the only requirement is to include the license text somewhere in your game or derivative project.
+
+sources: [Godot engine licence](https://docs.godotengine.org/en/stable/about/complying_with_licenses.html)
 
 ## Contributing to the software
 
