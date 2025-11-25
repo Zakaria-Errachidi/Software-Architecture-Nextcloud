@@ -169,16 +169,52 @@ Integration with modern tools such as Visual Studio Code, Rider, and GitHub Acti
 
 Finally, automation in builds and community-driven updates accelerated releases, ensuring more stability and faster integration of new features.
 
-Sources : [MonoGame blog](https://monogame.net/blog/), [MonoGame documentation](https://docs.monogame.net/articles/index.html), [GitHub releases](https://github.com/MonoGame/MonoGame/releases)
+Sources: [MonoGame blog](https://monogame.net/blog/), [MonoGame documentation](https://docs.monogame.net/articles/index.html), [GitHub releases](https://github.com/MonoGame/MonoGame/releases)
 
 ## Development process
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+The development cycle between MonoGame releases is roughly six months for stable versions, with frequent preview builds released in between.
+
+Yes, the process can be considered agile, because the team delivers updates incrementally, publishes regular preview versions for community feedback, and adapts quickly when external changes require fast patches.
+
+Source: [GitHub releases](https://github.com/MonoGame/MonoGame/releases)
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+Yes, MonoGame gives development versions so people can test new features before they are fully finished.  
+
+The project makes preview releases that developers can download and try. These versions are not final, but they help the community test new tools, find bugs, and give feedback.  
+The [documentation](https://docs.monogame.net/articles/getting_to_know/howto/HowTo_Install_Preview_Release.html) also shows how to install these preview builds with NuGet, so anyone can try them easily.  
+A [blog post](https://monogame.net/blog/2024-08-16-monogame-382/) about version 3.8.2 even explains that preview releases are published often (around every two months), before the stable version comes out.
+This means the team clearly wants users to test and help improve the next releases.  
+
+So MonoGame provides intermediate releases for testing, and the community is encouraged to use them.  
+
+Source: [The official roadmap](https://docs.monogame.net/roadmap/)  
+
+### Who decides what's in a release?
+
+Release decisions for MonoGame are made collectively by the **Board of Directors** of the MonoGame Foundation, a US-based 501(c)(3) non-profit organization established in September 2023.  
+
+The Board is composed of up to eleven members, including the current leadership: Dean Ellis (President), Marko Jeremic (Board Chairman), Dominique Louis (Treasurer), Simon Jackson (Corporate Secretary), Tom Spilman (Banking Matters), and Thomas Altenburger (Board Member). According to the Foundation's bylaws, the Board manages the business and affairs of the Corporation and makes decisions by majority vote when a quorum of four members is present.  
+
+For release planning, the development community contributes through GitHub discussions, pull requests, and issues, but final decisions on what features, fixes, and changes are included in a release rest with the Board and core maintainers. The [roadmap](https://docs.monogame.net/roadmap/) is published publicly, and monthly board meeting minutes are available on the [Foundation blog](https://monogame.net/blog/meeting) for full transparency.  
+
+Contributors are expected to follow the [contributing guidelines](https://github.com/MonoGame/MonoGame/blob/develop/CONTRIBUTING.md), which emphasize that changes introducing new features should be preceded by a logged issue discussing the change, and that breaking changes must be pre-agreed through community discussion.  
+
+Sources: [MonoGame Foundation About](https://monogame.net/about/), [Foundation Bylaws](https://docs.monogame.net/foundation/), [Contributing Guidelines](https://github.com/MonoGame/MonoGame/blob/develop/CONTRIBUTING.md), [Roadmap](https://docs.monogame.net/roadmap/)
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+There is no contributor license agreement to sign before any contribution.
+
+However there is a contribution guideline you don't have to sign but have to respect on order to submit any contribution to the codebase.
+
+The [guidelines](https://github.com/MonoGame/MonoGame/blob/develop/CONTRIBUTING.md) try to englobe everything you are not allowed to do.
 
 ## Contributing to the software
 
