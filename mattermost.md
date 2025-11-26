@@ -11,7 +11,6 @@ It’s trusted by highly sensitive organizations, including the U.S. Navy and co
 
 Sources: [https://mattermost.com/platform-overview/](https://mattermost.com/platform-overview/)
 
-
 ### What are the main technologies used?
 
 - Backend: Written in [Go](https://go.dev/), providing high performance and concurrent processing
@@ -243,7 +242,6 @@ Sources : [Mattermost's official website](https://docs.mattermost.com/product-ov
 15 days before a release a meeting is organized with the leads and the project managers to decide which major features will be out for the release, most of the time the decision is taken because of bugs so the release is just postponed to a future update. Then the the release manager will post the checklist and verify that all items on the checklist are complete. After that the leads finalize the roadmap for the next release so that the marketing team can start drafting blog post, tweet, and email for the release announcement.
 
 Source: [Mattermost documentation](https://mattermost-docssandrospadaro.readthedocs.io/en/latest/process/feature-release.html)
-
 
 ### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
 
