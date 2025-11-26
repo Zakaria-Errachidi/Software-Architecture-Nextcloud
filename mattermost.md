@@ -54,12 +54,6 @@ Sources : [Mattermost's page about the U.S. DoD](https://mattermost.com/customer
 
 Mattermost was initiated in 2011 by SpinPunch, an online gaming studio founded by Ian Tien. At that time, the team was using an HTML5 game engine and had developed an internal messaging tool to communicate during game development. Facing limitations with existing solutions, they decided to repurpose and improve their own internal messaging tool. In 2015, Ian Tien and his team transformed this tool into a full open-source project, giving birth Mattermost, a team communication platform designed as an open-source alternative to Slack.
 
-Sources: [https://mattermost.com/open-source/](https://mattermost.com/open-source/)
-
-
-
-
-
 Sources: [Mattermost's official website](https://mattermost.com/open-source/)
 
 ### Who are the main current contributors?
@@ -194,8 +188,6 @@ Bug fixes
 - Fixed unnecessary email verification for SAML/LDAP users
 - Fixed thread view crashes and Elasticsearch issues for new users
 
-Sources: [mattermost site web](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
-
 Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/mattermost-v11-changelog.html)
 
 ## Development process
@@ -211,9 +203,6 @@ Sources :
 
 - [Mattermost's handbook Feature release process](https://handbook.mattermost.com/operations/research-and-development/product/release-process/feature-release.md)
 - [Mattermost Documentation Server Releases](https://docs.mattermost.com/product-overview/mattermost-server-releases.html)
-
-Sources : [Mattermost's official website](https://docs.mattermost.com/product-overview/release-policy.html)
-
 
 ### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
 
@@ -247,6 +236,7 @@ Monthly feature releases and RCs are the main way users can test upcoming change
 
 For the Desktop app, development builds are made available (e.g., nightly or pre-release versions), so power users can test new features earlier.
 
+Sources : [Mattermost's official website](https://docs.mattermost.com/product-overview/release-policy.html)
 
 ### Who decides what's in a release?
 
