@@ -305,7 +305,7 @@ A major shift came with Fiber, adding an asynchronous scheduler, resilient error
 Functional expansion followed with Hooks, moving stateful logic into pure functions and eliminating reliance on class components.
 Later versions consolidated concurrent rendering, automatic batching, and server-side execution paths that offload computation from the client.
 
-sources:  
+**Sources:**
 [React v16.0 dev blog](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)
 [React v19 dev blog](https://react.dev/blog/2024/12/05/react-19)
 [Introduction aux Hooks](https://fr.legacy.reactjs.org/docs/hooks-intro.html)
@@ -316,10 +316,57 @@ sources:
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?  
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).  
-- Who decides what's in a release?  
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+Based on the previous study, we can conclude that there is a diversity in the frequency of update releases within React depending on the release type:
+Minor versions are, on average, released once or several times per year, and they generally offer new features or improvements.
+Major versions, on the other hand, are much rarer: new major versions appear every 1 to 2 years. Indeed, the developers of this software are trying to reduce the effort required to benefit from new features.
+
+Yes, the React development process can be considered Agile, as it adheres closely to the fundamental practices of agile methods: development is done through iterative steps, the team takes feedback into account and constantly adapts to changes, and React development is not focused only on an isolated team; there is also strong collaboration with a wider community.
+
+**Sources:**  
+[Versioning Policy](https://fr.react.dev/community/versioning-policy)  
+[Contribution Guide](https://fr.legacy.reactjs.org/docs/how-to-contribute.html)  
+[Release Channels and Updates](https://fr.legacy.reactjs.org/blog/2019/10/22/react-release-channels.html)  
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+Yes. React provides several intermediate and development releases to allow early testing of new features. These include **nightly builds**, **canary versions**, **release candidates (RC)**, and **experimental builds**.
+
+They are available through npm prerelease tags and GitHub CI artifacts, and are used to detect regressions, test upcoming APIs, and ensure ecosystem compatibility.
+
+**Sources:**  
+[React GitHub Repository](https://github.com/facebook/react) |  
+[React Documentation](https://react.dev) |  
+[OpenHub React](https://openhub.net/p/facebook-react)
+
+### Who decides what's in a release?  
+
+React’s development is open on **GitHub**: both the core team and external contributors submit pull requests, and all go through the same review process.
+
+They also use feature flags to gate potentially breaking or experimental features so that only certain builds (e.g., Experimental) expose them.
+
+The core team has a strong steering role: they decide which features move forward, how to flag them, when to release, etc., but they don’t work in isolation and community contributions are reviewed and discussed.
+
+Major decisions are coordinated with RFCs in many open-source projects. While React’s docs don’t always explicitly detail every RFC, its open GitHub process means that feature proposals are discussed publicly, and the core team guides what lands.For some features, such as experimental APIs, they rely on RFC + feature-flag + community testing.
+
+So, both the React core team and the broader community participate, but the core team has final authority on which changes are included in stable releases.
+
+**Sources:**  
+[Legacy Reactjs](https://legacy.reactjs.org/docs/how-to-contribute.html)
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+Yes. Contributing to React requires signing a Contributor License Agreement.
+Meta controls this Contributor License Agreement through its own centralized portal.
+
+For intellectual property:
+Signing the CLA grants Meta broad rights to use your contribution so it can be merged into React.
+You keep authorship, since the project is released under MIT, but Meta manages the project and the IP flow centrally.
+
+**Sources:**  
+[Legacy Reactjs](https://legacy.reactjs.org/docs/how-to-contribute.html)  
+[Cla](https://code.facebook.com/cla)
 
 ## Contributing to the software
 
