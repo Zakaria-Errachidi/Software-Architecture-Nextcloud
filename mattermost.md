@@ -111,7 +111,7 @@ Sources : [openhub](https://openhub.net/p/Mattermost)
 
 Mattermost had a lot of changes on its technical side, since its first public release in 2015.
 
-| Date          | Release                                                                           | Main changes  |
+| Date          | Release        | Main changes |
 |---------------|-----------------------------------------------------------------------------------|---------------|
 | 2015-10-02    | [Server v1.0.0](https://github.com/mattermost/mattermost/tree/v1.0.0)             | First public version of the application. Added Command line tools for IT Admins. Mattermost instances accessible on both mobile and PC via web browser. Its database is hosted either on Postgres or on MySQL. |
 | 2015-11-16    | [Server v1.2.1](https://github.com/mattermost/mattermost/tree/v1.2.1)             | Internet Explorer 11 and Safari 9 are the minimum version required to access the web application through Internet Explorer and Safari. |
