@@ -179,8 +179,6 @@ Continued improvements such as expanded GEGL features, new tools, and better per
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
-
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
 GIMP does not follow a fixed time-boxed release cycle. Instead, releases occur when major features are ready and stable. The developers explicitly state that GIMP uses a time-flexible milestone-based release system rather than a strict schedule.
