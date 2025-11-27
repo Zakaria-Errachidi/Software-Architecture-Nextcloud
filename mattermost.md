@@ -193,10 +193,64 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 
 *The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
+
+Mattermost follows a monthly release cycle for its main server versions. A new version is usually published on the 16th of each month, as explained in their official release documentation and blog posts. Their feature release process also follows this monthly rhythm, which shows that updates are delivered frequently and regularly.
+Because of these frequent releases, the Mattermost development process can be considered agile. The project uses iterative planning, where priorities are reviewed and adjusted continuously. Their release planning is done quarterly, but the roadmap is flexible and can change based on community input or new priorities. This ability to adapt, combined with regular time-based releases, shows that Mattermost applies agile principles such as short development cycles, continuous feedback, and incremental delivery.
+
+Sources :
+
+- [Mattermost's handbook Feature release process](https://handbook.mattermost.com/operations/research-and-development/product/release-process/feature-release.md)
+- [Mattermost Documentation Server Releases](https://docs.mattermost.com/product-overview/mattermost-server-releases.html)
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+Mattermost does provide intermediate development releases for testing purposes, but in a structured and controlled way.
+
+- Release Candidates (RC)
+
+Before major or security releases are finalized, Mattermost publishes release candidates (RC). These RC builds allow administrators to:
+
+- test upcoming changes
+- validate compatibility in their environments
+- report problems before the final version is released
+
+This makes RCs the main publicly available “testing” builds.
+
+- Extended Support Releases (ESR)
+
+Mattermost also offers Extended Support Releases, which are long-term stable versions with:
+
+- fewer updates
+- security and major bug fixes applied to earlier releases over a longer period
+
+These ESR versions are not development builds, but they allow organizations to plan upgrades and test new ESRs before the older one reaches end of life. This makes RCs the main publicly available “testing” builds.
+
+- No public nightly builds for the server
+
+Mattermost does not provide nightly or continuous development snapshots of the server to the public, unlike some open-source projects that publish experimental builds every night.
+Monthly feature releases and RCs are the main way users can test upcoming changes.
+
+- Desktop application
+
+For the Desktop app, development builds are made available (e.g., nightly or pre-release versions), so power users can test new features earlier.
+
+Sources : [Mattermost's official website](https://docs.mattermost.com/product-overview/release-policy.html)
+
+### Who decides what's in a release?
+
+15 days before a release a meeting is organized with the leads and the project managers to decide which major features will be out for the release, most of the time the decision is taken because of bugs so the release is just postponed to a future update. Then the the release manager will post the checklist and verify that all items on the checklist are complete. After that the leads finalize the roadmap for the next release so that the marketing team can start drafting blog post, tweet, and email for the release announcement.
+
+Source: [Mattermost documentation](https://mattermost-docssandrospadaro.readthedocs.io/en/latest/process/feature-release.html)
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+A [contributor license agreement](https://spinpunch.wufoo.com/forms/r3z8zqm0ew6pcc) is required to be signed before contributing to Mattermost's codebase, like many open-source projects, in order to protect both the company behind the project and the contributor. The Intellectual Property of Mattermost is managed by the eponymous organization "Mattermost, Inc.".
+
+Sources :
+
+- [Mattermost's developer documentation](https://developers.mattermost.com/contribute/expectations/)
+- [Mattermost's contributor agreement](https://mattermost.com/mattermost-contributor-agreement/)
 
 ## Contributing to the software
 
