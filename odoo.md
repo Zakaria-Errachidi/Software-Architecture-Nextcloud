@@ -121,8 +121,6 @@ Functionally, Odoo has grown from a classical ERP (accounting, sales, inventory)
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
-
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
 - The development cycle of Odoo clearly operates on several layers. Officially, Odoo states that it supports the last three major versions and publishes intermediate "Online versions" every two months for SaaS-hosted databases, which already indicates a very regular pace of functional updates. The Upgrade documentation explains that minor versions are "generally released every two months" and that users should upgrade regularly to remain on a supported version.
