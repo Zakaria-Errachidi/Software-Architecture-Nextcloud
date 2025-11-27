@@ -314,8 +314,6 @@ Later versions consolidated concurrent rendering, automatic batching, and server
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
-
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
 Based on the previous study, we can conclude that there is a diversity in the frequency of update releases within React depending on the release type:
