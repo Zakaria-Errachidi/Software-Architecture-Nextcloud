@@ -111,35 +111,35 @@ Sources : [openhub](https://openhub.net/p/Mattermost)
 
 Mattermost had a lot of changes on its technical side, since its first public release in 2015.
 
-| Date          | Release                                                                           | Main changes  |
-|---------------|-----------------------------------------------------------------------------------|---------------|
-| 2015-10-02    | [Server v1.0.0](https://github.com/mattermost/mattermost/tree/v1.0.0)             | First public version of the application. Added Command line tools for IT Admins. Mattermost instances accessible on both mobile and PC via web browser. Its database is hosted either on Postgres or on MySQL. |
-| 2015-11-16    | [Server v1.2.1](https://github.com/mattermost/mattermost/tree/v1.2.1)             | Internet Explorer 11 and Safari 9 are the minimum version required to access the web application through Internet Explorer and Safari. |
-|  2015-12-16   | [iOS App v1.0](https://github.com/mattermost/mattermost-ios-classic/tree/v1.0)    | iOS Mattermost Application available. Last version of this application will be deployed in 2018, now replaced with the Mobile application. |
-| 2016-03-16    | [Android App](https://github.com/mattermost/mattermost-android-classic)           | Android Mattermost Application made available with Mattermost v2.1.0. The application required Android 4.4.2+ but was discontinued with its last released in 2018, now replaced with the Mobile application.  |
-| 2016-05-27    | [Server v3.0.3](https://github.com/mattermost/mattermost/tree/v3.0.3)            | Android and iOS applications must be on their 3.0.0 minimum release to access Mattermost Servers. The version 1 API is no longer supported and the Web Service API is upgraded to version 3. The database has also been drastically changed from version 2.0. |
-| 2016-07-18    | [Desktop v1.3.0](https://github.com/mattermost/desktop/tree/v1.3.0)               | First public version of the official Desktop Mattermost application.  |
-| 2017-04-27    | [Server v3.7.5](https://github.com/mattermost/mattermost/tree/v3.7.5)             | Backwards compatibility with the old CLI tool removed.    |
-| 2017-07-10    | [Mobile v1.0](https://github.com/mattermost/mattermost-mobile/tree/v1.0.39)       | First public version of the official Mobile Mattermost application.   |
-| 2017-17-18    | [Server v3.9.2](https://github.com/mattermost/mattermost/tree/v3.9.2)             | Firefox ESR 45 no longer supported for the web application.   |
-| 2019-10-16    | [Server v5.16.0](https://github.com/mattermost/mattermost/tree/v5.16.0)           | Internet Explorer 11 no longer supported. |
-| 2020-12-16    | [Server v5.30.0](https://github.com/mattermost/mattermost/tree/v5.30.0)           | PostgreSQL 9.4 and below is no longer supported and Mattermost now requires PostgreSQL version 10 or above.    |
-| 2021-01-18    | [Server v5.29.2](https://github.com/mattermost/mattermost/tree/v5.29.2)           | Mattermost Server now requires Go version 1.14.6 to run.  |
-| 2021-10-13    | [Server v6.0.0](https://github.com/mattermost/mattermost/tree/v6.0.0)             | Minimum support for MySQL databases is now version 5.7.12 and above. Support for the Mattermost Desktop App on Windows 7 no longer provided.  Mattermost build on Go language version 1.16.7. |
-| 2022-11-16    | [Server v7.5.0](https://github.com/mattermost/mattermost/tree/v7.5.0)             | Minimum required version for Google Chrome and Microsoft Edge is now v106+.   |
-| 2023-01-16    | [Server v7.7.0](https://github.com/mattermost/mattermost/tree/v7.7.0)             | Minimum MacOS version is now 11+. |
-| 2023-03-16    | [Server v7.9.0](https://github.com/mattermost/mattermost/tree/v7.9.0)             | Firefox minimum version is 102+, Safari minimum version is 16.2+, Windows 10 now is the minimum version for Windows, Chromium and Edge minimum version is 110+.   |
-| 2023-10-16    | [Server v9.1.0](https://github.com/mattermost/mattermost/tree/v9.1.0)             | Chromium minimum supported version is now 116+.   |
-| 2023-11-02    | [Server v9.2.0](https://github.com/mattermost/mattermost/tree/v9.2.0)             | Edge minimum supported version is now 116+.   |
-| 2023-12-15    | [Server v9.3.0](https://github.com/mattermost/mattermost/tree/v9.3.0)             | Firefox minimum supported version is now 115+ and Chromium's is 118+.   |
-| 2024-01-16    | [Server v9.4.0](https://github.com/mattermost/mattermost/tree/v9.4.0)             | Edge minimum supported version is now 118+.   |
-| 2024-05-16    | [Server v9.8.0](https://github.com/mattermost/mattermost/tree/v9.8.0)             | Edge and Chromium minimum supported versions are now 122+.   |
-| 2024-06-14    | [Server v9.9.0](https://github.com/mattermost/mattermost/tree/v9.9.0)             | macOS minimum supported versions is now 12+ and Safari's is now 17+.   |
-| 2024-08-16    | [Server v9.11.0](https://github.com/mattermost/mattermost/tree/v9.11.0)           | Ubuntu Noble support added.  |
-| 2024-09-16    | [Server v10.0.0](https://github.com/mattermost/mattermost/tree/v10.0.0)           | MySQL servers no longer supported    |
-| 2025-03-14    | [Server v10.6.0](https://github.com/mattermost/mattermost/tree/v10.6.0)           | Minimum supported version of PostgreSQL is now v13+. End of support for PostgreSQL v11 and v12.  |
-| 2025-10-16    | [Server v11.0.1](https://github.com/mattermost/mattermost/tree/v11.0.1)           | Minimum supported version of PostgreSQL is now v14+. End of support for PostgreSQL v13.  |
-| 2025-11-14    | [Server v11.1.0](https://github.com/mattermost/mattermost/tree/v11.1.0)           | Mattermost Web application now using React 18 instead of React 17.    |
+| Date    | Release  | Main changes  |
+|---------|----------|---------------|
+| 2015-10-02 | [Server v1.0.0](https://github.com/mattermost/mattermost/tree/v1.0.0) | First public version of the application. Added Command line tools for IT Admins. Mattermost instances accessible on both mobile and PC via web browser. Its database is hosted either on Postgres or on MySQL. |
+| 2015-11-16 | [Server v1.2.1](https://github.com/mattermost/mattermost/tree/v1.2.1) | Internet Explorer 11 and Safari 9 are the minimum version required to access the web application through Internet Explorer and Safari. |
+| 2015-12-16 | [iOS App v1.0](https://github.com/mattermost/mattermost-ios-classic/tree/v1.0) | iOS Mattermost Application available. Last version of this application will be deployed in 2018, now replaced with the Mobile application. |
+| 2016-03-16 | [Android App](https://github.com/mattermost/mattermost-android-classic) | Android Mattermost Application made available with Mattermost v2.1.0. The application required Android 4.4.2+ but was discontinued with its last released in 2018, now replaced with the Mobile application.  |
+| 2016-05-27 | [Server v3.0.3](https://github.com/mattermost/mattermost/tree/v3.0.3) | Android and iOS applications must be on their 3.0.0 minimum release to access Mattermost Servers. The version 1 API is no longer supported and the Web Service API is upgraded to version 3. The database has also been drastically changed from version 2.0. |
+| 2016-07-18 | [Desktop v1.3.0](https://github.com/mattermost/desktop/tree/v1.3.0) | First public version of the official Desktop Mattermost application.  |
+| 2017-04-27 | [Server v3.7.5](https://github.com/mattermost/mattermost/tree/v3.7.5) | Backwards compatibility with the old CLI tool removed.    |
+| 2017-07-10 | [Mobile v1.0](https://github.com/mattermost/mattermost-mobile/tree/v1.0.39) | First public version of the official Mobile Mattermost application.   |
+| 2017-17-18 | [Server v3.9.2](https://github.com/mattermost/mattermost/tree/v3.9.2) | Firefox ESR 45 no longer supported for the web application.   |
+| 2019-10-16 | [Server v5.16.0](https://github.com/mattermost/mattermost/tree/v5.16.0) | Internet Explorer 11 no longer supported. |
+| 2020-12-16 | [Server v5.30.0](https://github.com/mattermost/mattermost/tree/v5.30.0) | PostgreSQL 9.4 and below is no longer supported and Mattermost now requires PostgreSQL version 10 or above.    |
+| 2021-01-18 | [Server v5.29.2](https://github.com/mattermost/mattermost/tree/v5.29.2) | Mattermost Server now requires Go version 1.14.6 to run.  |
+| 2021-10-13 | [Server v6.0.0](https://github.com/mattermost/mattermost/tree/v6.0.0) | Minimum support for MySQL databases is now version 5.7.12 and above. Support for the Mattermost Desktop App on Windows 7 no longer provided.  Mattermost build on Go language version 1.16.7. |
+| 2022-11-16 | [Server v7.5.0](https://github.com/mattermost/mattermost/tree/v7.5.0) | Minimum required version for Google Chrome and Microsoft Edge is now v106+.   |
+| 2023-01-16 | [Server v7.7.0](https://github.com/mattermost/mattermost/tree/v7.7.0) | Minimum MacOS version is now 11+. |
+| 2023-03-16 | [Server v7.9.0](https://github.com/mattermost/mattermost/tree/v7.9.0) | Firefox minimum version is 102+, Safari minimum version is 16.2+, Windows 10 now is the minimum version for Windows, Chromium and Edge minimum version is 110+.   |
+| 2023-10-16 | [Server v9.1.0](https://github.com/mattermost/mattermost/tree/v9.1.0) | Chromium minimum supported version is now 116+.   |
+| 2023-11-02 | [Server v9.2.0](https://github.com/mattermost/mattermost/tree/v9.2.0) | Edge minimum supported version is now 116+.   |
+| 2023-12-15 | [Server v9.3.0](https://github.com/mattermost/mattermost/tree/v9.3.0) | Firefox minimum supported version is now 115+ and Chromium's is 118+.   |
+| 2024-01-16 | [Server v9.4.0](https://github.com/mattermost/mattermost/tree/v9.4.0) | Edge minimum supported version is now 118+.   |
+| 2024-05-16 | [Server v9.8.0](https://github.com/mattermost/mattermost/tree/v9.8.0) | Edge and Chromium minimum supported versions are now 122+.   |
+| 2024-06-14 | [Server v9.9.0](https://github.com/mattermost/mattermost/tree/v9.9.0) | macOS minimum supported versions is now 12+ and Safari's is now 17+.   |
+| 2024-08-16 | [Server v9.11.0](https://github.com/mattermost/mattermost/tree/v9.11.0) | Ubuntu Noble support added.  |
+| 2024-09-16 | [Server v10.0.0](https://github.com/mattermost/mattermost/tree/v10.0.0) | MySQL servers no longer supported    |
+| 2025-03-14 | [Server v10.6.0](https://github.com/mattermost/mattermost/tree/v10.6.0) | Minimum supported version of PostgreSQL is now v13+. End of support for PostgreSQL v11 and v12.  |
+| 2025-10-16 | [Server v11.0.1](https://github.com/mattermost/mattermost/tree/v11.0.1) | Minimum supported version of PostgreSQL is now v14+. End of support for PostgreSQL v13.  |
+| 2025-11-14 | [Server v11.1.0](https://github.com/mattermost/mattermost/tree/v11.1.0) | Mattermost Web application now using React 18 instead of React 17.    |
 
 Sources :
 
@@ -191,12 +191,64 @@ Sources: [Mattermost site web](https://docs.mattermost.com/product-overview/matt
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
+### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
-- How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
-- Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc).
-- Who decides what's in a release?
-- Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+Mattermost follows a monthly release cycle for its main server versions. A new version is usually published on the 16th of each month, as explained in their official release documentation and blog posts. Their feature release process also follows this monthly rhythm, which shows that updates are delivered frequently and regularly.
+Because of these frequent releases, the Mattermost development process can be considered agile. The project uses iterative planning, where priorities are reviewed and adjusted continuously. Their release planning is done quarterly, but the roadmap is flexible and can change based on community input or new priorities. This ability to adapt, combined with regular time-based releases, shows that Mattermost applies agile principles such as short development cycles, continuous feedback, and incremental delivery.
+
+Sources :
+
+- [Mattermost's handbook Feature release process](https://handbook.mattermost.com/operations/research-and-development/product/release-process/feature-release.md)
+- [Mattermost Documentation Server Releases](https://docs.mattermost.com/product-overview/mattermost-server-releases.html)
+
+### Are intermediate/development release made available for testing purpose? (e.g. nightly builds, milestones, release candidates, etc)
+
+Mattermost does provide intermediate development releases for testing purposes, but in a structured and controlled way.
+
+- Release Candidates (RC)
+
+Before major or security releases are finalized, Mattermost publishes release candidates (RC). These RC builds allow administrators to:
+
+- test upcoming changes
+- validate compatibility in their environments
+- report problems before the final version is released
+
+This makes RCs the main publicly available “testing” builds.
+
+- Extended Support Releases (ESR)
+
+Mattermost also offers Extended Support Releases, which are long-term stable versions with:
+
+- fewer updates
+- security and major bug fixes applied to earlier releases over a longer period
+
+These ESR versions are not development builds, but they allow organizations to plan upgrades and test new ESRs before the older one reaches end of life. This makes RCs the main publicly available “testing” builds.
+
+- No public nightly builds for the server
+
+Mattermost does not provide nightly or continuous development snapshots of the server to the public, unlike some open-source projects that publish experimental builds every night.
+Monthly feature releases and RCs are the main way users can test upcoming changes.
+
+- Desktop application
+
+For the Desktop app, development builds are made available (e.g., nightly or pre-release versions), so power users can test new features earlier.
+
+Sources : [Mattermost's official website](https://docs.mattermost.com/product-overview/release-policy.html)
+
+### Who decides what's in a release?
+
+15 days before a release a meeting is organized with the leads and the project managers to decide which major features will be out for the release, most of the time the decision is taken because of bugs so the release is just postponed to a future update. Then the the release manager will post the checklist and verify that all items on the checklist are complete. After that the leads finalize the roadmap for the next release so that the marketing team can start drafting blog post, tweet, and email for the release announcement.
+
+Source: [Mattermost documentation](https://mattermost-docssandrospadaro.readthedocs.io/en/latest/process/feature-release.html)
+
+### Is there a contributor license agreement to sign before contributing to the codebase? In the positive case, is the IP managed by a centralized body?
+
+A [contributor license agreement](https://spinpunch.wufoo.com/forms/r3z8zqm0ew6pcc) is required to be signed before contributing to Mattermost's codebase, like many open-source projects, in order to protect both the company behind the project and the contributor. The Intellectual Property of Mattermost is managed by the eponymous organization "Mattermost, Inc.".
+
+Sources :
+
+- [Mattermost's developer documentation](https://developers.mattermost.com/contribute/expectations/)
+- [Mattermost's contributor agreement](https://mattermost.com/mattermost-contributor-agreement/)
 
 ## Contributing to the software
 

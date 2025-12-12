@@ -223,8 +223,6 @@ sources:    [Godot 3.0](https://godotengine.org/article/godot-3-0-released/)
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
-
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
 Godot’s development cycle is relatively fast: the team aims for about three minor releases per year, each following a pattern of roughly three months of feature development and one month of stabilization, with maintenance patches released as needed. Historically, the major version jumps (like from 1.0 to 2.0, or 2.0 to 3.0) took much longer: for example, Godot 1.0 came out in December 2014, 2.0 followed in February 2016, and 3.0 was released in January 2018.

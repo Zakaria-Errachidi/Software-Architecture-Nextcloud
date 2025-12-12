@@ -173,8 +173,6 @@ Sources: [MonoGame blog](https://monogame.net/blog/), [MonoGame documentation](h
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
-
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
 The development cycle between MonoGame releases is roughly six months for stable versions, with frequent preview builds released in between.

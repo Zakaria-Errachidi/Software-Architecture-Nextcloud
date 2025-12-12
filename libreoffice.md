@@ -252,8 +252,6 @@ Sources:
 
 ## Development process
 
-*The aim of that section is to understand how is developed the software, and how the community can contribute to its development. Justify all the answers to those questions with links to "official" documentation found on the project's web site.*
-
 ### How long is the development cycle between releases? Can the project dev process be considered as agile? Why?
 
 The LibreOffice development cycle follows a time-based model a new major version is released roughly every six months, typically in February and August. Minor updates (bug fixes and security patches) are then delivered regularly for each branch.
