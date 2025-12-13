@@ -216,9 +216,16 @@ The [guidelines](https://github.com/MonoGame/MonoGame/blob/develop/CONTRIBUTING.
 
 ## Contributing to the software
 
-*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
+This year, the focus of our contributions was on the installation step.  
+However, none of the issues present in the [MonoGame Git repository](https://github.com/monogame/monogame/issues) or in the [MonoGame documentation repository](https://github.com/MonoGame/docs.monogame.github.io/issues) were related to the installation process.
 
-*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
+Therefore, we reviewed the [Getting Stared section](https://docs.monogame.net/articles/getting_started/index.html) of the MonoGame documentation to identify new potential issues but we did not find any.  
+So we expended our focus to the documentation as a whole and discovered that, in the [Tutorials section](https://docs.monogame.net/articles/tutorials/index.html), there was a link to a [french article](https://www.demonixis.net/blog/category/tutoriels/tuto-xna/) that no longer exists.
+
+Since no issue mentioned this problem, we created [one](https://github.com/MonoGame/docs.monogame.github.io/issues/210).  
+Shortly after, we submitted a [pull request](https://github.com/MonoGame/docs.monogame.github.io/pull/211) to resolve this [issue](https://github.com/MonoGame/docs.monogame.github.io/issues/210).
+
+The validation process for the pull request was straightforward. The fix was simple, no discussion was necessary, and the pull request was merged into the main branch after a week.
 
 ## Conclusion
 
