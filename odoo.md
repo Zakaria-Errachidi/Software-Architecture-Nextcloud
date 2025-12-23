@@ -159,11 +159,36 @@ Community feedback, partner input, and customer needs influence decisions, but t
 
 ## Contributing to the software
 
-*There are always some not that hard to fix issues available in open source software. They are usually discarded by lack of interest by the main developer. Find a bug report describing an issue that you are confident to solve. Fix it locally and try to publish it upstream (propose your fix to the dev team. Report your experience here.*
+In order to evaluate the feasibility of contributing to Odoo, the official GitHub issue tracker of the project was examined, with a particular focus on issues that could reasonably be addressed by external contributors.
 
-*This year, we focus on the installation step. Please focus your contributions around either improving the documentation or adding scripts to simplify the installation.*
+The analysis shows that Odoo does not provide labels such as *“good first issue”* or *“easy issue”* to guide newcomers. Instead, issues are primarily categorized by **functional domain** (accounting, stock, ORM, web client, etc.) and by **target version** (e.g. 16.0, 17.0, 19.0), rather than by estimated difficulty or contributor experience level. As a result, identifying a suitable entry point for contribution is not straightforward.
+
+Several open issues were identified as representative examples of the type of problems reported in the Odoo core project:
+
+- **Issue #187142** – cache invalidation problem related to record rules  
+  (source: [GitHub issue #187142](https://github.com/odoo/odoo/issues/187142))
+
+- **Issue #154389** – limitation regarding the translation of analytical percentage fields  
+  (source: [GitHub issue #154389](https://github.com/odoo/odoo/issues/154389))
+
+- **Issue #104202** – undocumented behavior of the `@api.depends` decorator in the ORM  
+  (source: [GitHub issue #104202](https://github.com/odoo/odoo/issues/104202))
+
+These examples illustrate that most issues concern deep technical aspects of the framework or business logic and require a strong understanding of Odoo’s internal architecture. None of them can be considered trivial fixes.
+
+An attempt was also made to identify potential contributions through translation, as this is often a common and accessible entry point in open source projects. However, Odoo translations are not managed through GitHub. They are handled on a dedicated platform, **translate.odoo.com**, which relies on a separate workflow and does not involve pull requests to the main repositories.  
+(source: [Odoo Translations](https://translate.odoo.com/languages/), [Odoo documentation – Translations](https://www.odoo.com/documentation/19.0/developer/reference/translations.html))
+
+Overall, this exploration shows that, although Odoo is open source, its contribution process is relatively hermetic for newcomers. The combination of a large and complex codebase, centralized governance by Odoo S.A., mandatory CLA requirements, and specialized contribution channels makes direct contribution to the core project difficult without long-term involvement. This situation reflects the reality of many industrial-scale open source projects, where openness of the source code does not necessarily imply ease of contribution.
 
 ## Conclusion
 
-*Your opinion about the software, its design, its evolution, etc.
-Was it easy to contribute?*
+From our analysis, Odoo appears to be both a highly mature piece of software and a good example of what a modern open-source ERP can be. Its functional coverage is impressive: starting from a relatively classic ERP core (sales, accounting, inventory, manufacturing), the platform has gradually expanded into website, e-commerce, marketing, HR, and now AI, ESG, and equity management.
+Everything stays coherent thanks to a modular approach: each application is a module that can be enabled or not, and all of them plug into a common foundation (data models, security, workflows).
+From this point of view, the functional design is generally well thought out and makes Odoo particularly attractive for SMEs that want an "all-in-one" solution instead of stitching together multiple specialized tools.
+
+On the technical and architectural side, the evolution is also interesting: migration to Python 3, progressive refactoring of the web client, adoption of OWL, performance improvements (notably from v13 onwards), and a yearly release cadence with support for the last three versions.
+We clearly see a project that tries to stay modern without completely breaking its foundations, which is a difficult balance for an ERP of this size. In return, the codebase is very large, sometimes complex, and the open-core model (Community/Enterprise split, strong central governance by Odoo S.A.) creates a clear boundary between the open core and more advanced features.
+Overall, Odoo remains a striking example of an industrial open-source ERP: powerful, constantly evolving, but with a level of complexity and centralization that reminds us we are dealing with a business product first and foremost.
+
+In addition, the contribution experience highlights an important aspect of Odoo’s open-source model. While the project is publicly available and well documented, its size, architectural complexity, and centralized governance significantly raise the barrier to entry for external contributors. As a result, contributing to the core codebase cannot be considered straightforward, especially for newcomers. This reflects a trade-off in which architectural maturity and industrial scale favor robustness and long-term stability over broad participatory openness.
