@@ -504,11 +504,6 @@ So overall, Nextcloud uses a model where contributions are made under the same o
 
 ## Conclusion
 
-*Your opinion about the software, its design, its evolution, etc.
-Was it easy to contribute?*
-
-## Conclusion
-
 ### 1. A Benchmark for Open Source Sovereignty
 
 Our comprehensive analysis of Nextcloud reveals a project that has far exceeded its original scope. What began as a fork of ownCloud focused on file synchronization has matured into a holistic **Content Collaboration Platform (Nextcloud Hub)**.
@@ -520,3 +515,11 @@ Nextcloud has successfully positioned itself as the primary open-source alternat
 From a software engineering perspective, Nextcloud serves as an exemplary model of a large-scale open-source project. With a codebase exceeding **9 million lines**, the project manages to maintain agility through a structured release cycle (major "Hub" releases annually, interspersed with frequent minor updates).
 
 The project’s architecture, which separates the **Core Server** from a vast **App Ecosystem**, allows for stability without stifling innovation. This modularity ensures that the core remains secure and lightweight, while functionality can be infinitely extended by the community. Furthermore, the governance model—balancing the commercial interests of Nextcloud GmbH with a transparent, open contribution process—ensures the project remains sustainable and continuously active.
+
+### 3. Feedback on the Contribution Experience
+
+Finally, our team’s practical attempt to contribute to the project provided a revealing insight into Nextcloud's stability. While our goal was to identify bugs or documentation errors to submit a Pull Request, the *barrier to entry proved surprisingly high due to the software's quality*.
+
+Throughout our research, we found the codebase to be rigorously maintained and the documentation to be exhaustive and nearly error-free. The "low-hanging fruit" typically available to new contributors (such as obvious bugs, broken links, or typos) were virtually non-existent, having likely been resolved by the project's automated CI/CD pipelines and active community.
+
+Although we did not merge a code patch during this assignment, we view this difficulty as a *positive indicator of the project's health*. It confirms that Nextcloud is a polished, production-grade solution where contributions require deep technical expertise, rather than a fragile project in need of basic repairs.
