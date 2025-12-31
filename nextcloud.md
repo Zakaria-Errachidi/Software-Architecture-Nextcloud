@@ -512,9 +512,9 @@ Nextcloud has successfully positioned itself as the primary open-source alternat
 
 ### 2. Technical Maturity and Project Governance
 
-From a software engineering perspective, Nextcloud serves as an exemplary model of a large-scale open-source project. With a codebase exceeding **9 million lines**, the project manages to maintain agility through a structured release cycle (major "Hub" releases annually, interspersed with frequent minor updates).
+From a technical standpoint, Nextcloud serves as an impressive example of how to manage a large-scale open-source project. With a codebase exceeding **9 million lines**, the project manages to maintain agility through a structured release cycle (major "Hub" releases annually, interspersed with frequent minor updates).
 
-The project’s architecture, which separates the **Core Server** from a vast **App Ecosystem**, allows for stability without stifling innovation. This modularity ensures that the core remains secure and lightweight, while functionality can be infinitely extended by the community. Furthermore, the governance model—balancing the commercial interests of Nextcloud GmbH with a transparent, open contribution process—ensures the project remains sustainable and continuously active.
+The project’s architecture, which separates the **Core Server** from a vast **App Ecosystem**, allows for stability without stifling innovation. This modularity ensures that the core remains secure and lightweight, while functionality can be infinitely extended by the community. Furthermore, the governance model—balancing the commercial interests of Nextcloud GmbH with a transparent, open contribution process—ensures the project remains sustainable.
 
 ### 3. Feedback on the Contribution Experience
 
